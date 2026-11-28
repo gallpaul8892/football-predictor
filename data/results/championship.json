@@ -1173,5 +1173,15 @@
 {"id":"s-27ww8sd01vsfavqddu16puej8","ko":"2026-11-25T19:45:00Z","h":"burnley","hn":"Burnley","a":"birmingham-city","an":"Birmingham City","hs":0,"as":2},
 {"id":"s-28jqnrtuba31i43dbk9f5kb2s","ko":"2026-11-25T19:45:00Z","h":"watford","hn":"Watford","a":"blackburn-rovers","an":"Blackburn Rovers","hs":0,"as":1},
 {"id":"s-2889qsx5zl31936o3pmbyqal0","ko":"2026-11-25T20:00:00Z","h":"stoke-city","hn":"Stoke City","a":"millwall","an":"Millwall","hs":2,"as":1},
-{"id":"s-2b4yiu3wy119f2tpqstsc3h90","ko":"2026-11-27T20:00:00Z","h":"southampton","hn":"Southampton","a":"middlesbrough","an":"Middlesbrough","hs":2,"as":0}
+{"id":"s-2b4yiu3wy119f2tpqstsc3h90","ko":"2026-11-27T20:00:00Z","h":"southampton","hn":"Southampton","a":"middlesbrough","an":"Middlesbrough","hs":2,"as":0},
+{"id":"s-296rijj684sccxyc03mpx5g5w","ko":"2026-11-28T12:30:00Z","h":"blackburn-rovers","hn":"Blackburn Rovers","a":"charlton-athletic","an":"Charlton Athletic","hs":1,"as":0},
+{"id":"s-29us6s37hjpgkmtmjh281x7o4","ko":"2026-11-28T12:30:00Z","h":"lincoln-city","hn":"Lincoln City","a":"wolverhampton-wanderers","an":"Wolverhampton Wanderers","hs":0,"as":0},
+{"id":"s-2ahxgz7r3l47rett7fojj8zro","ko":"2026-11-28T12:30:00Z","h":"preston-north-end","hn":"Preston North End","a":"norwich-city","an":"Norwich City","hs":1,"as":1},
+{"id":"s-28v8p7u3gz4k0wcxfkztn0rh0","ko":"2026-11-28T15:00:00Z","h":"birmingham-city","hn":"Birmingham City","a":"bolton-wanderers","an":"Bolton Wanderers","hs":2,"as":4},
+{"id":"s-29i8fcgrswwi4fqgokg9agglw","ko":"2026-11-28T15:00:00Z","h":"derby-county","hn":"Derby County","a":"watford","an":"Watford","hs":0,"as":0},
+{"id":"s-2a67okc78d04mi57z23n9j8d0","ko":"2026-11-28T15:00:00Z","h":"millwall","hn":"Millwall","a":"burnley","an":"Burnley","hs":0,"as":1},
+{"id":"s-2atf3vts9gy04bv3puw8wuxp0","ko":"2026-11-28T15:00:00Z","h":"queens-park-rangers","hn":"Queens Park Rangers","a":"sheffield-united","an":"Sheffield United","hs":1,"as":1},
+{"id":"s-2brul4jtd56an8wvixqzdsil0","ko":"2026-11-28T15:00:00Z","h":"west-bromwich-albion","hn":"West Bromwich Albion","a":"bristol-city","an":"Bristol City","hs":1,"as":0},
+{"id":"s-2c4210odgqrz1wi3l5td7wa38","ko":"2026-11-28T15:00:00Z","h":"west-ham-united","hn":"West Ham United","a":"stoke-city","an":"Stoke City","hs":1,"as":0},
+{"id":"s-2cfsvak1w2zzagak8et5m67mc","ko":"2026-11-28T15:00:00Z","h":"wrexham","hn":"Wrexham","a":"portsmouth","an":"Portsmouth","hs":1,"as":0}
 ]
