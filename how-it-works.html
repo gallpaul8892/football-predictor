@@ -30,30 +30,31 @@
   <h3>The original rules</h3>
   <p>These are the rules the project started with. Each team earns points for:</p>
   <table class="facts">
-    <tr><th>Recent form</th><td>+1 for every win in their last 10 league games.</td></tr>
-    <tr><th>Home or away form</th><td>+1 for every win in their last 10 games at the same venue. The home side is judged on home games and the away side on away games, because plenty of teams are strong at home and poor on the road.</td></tr>
-    <tr><th>League position</th><td>+1 for every place they sit above their opponent this season.</td></tr>
+    <tr><th>Recent form</th><td>+1 for every win and +½ for every draw in their last 10 league games.</td></tr>
+    <tr><th>Home or away form</th><td>+1 for every win and +½ for every draw in their last 10 games at the same venue. The home side is judged on home games and the away side on away games, because plenty of teams are strong at home and poor on the road.</td></tr>
+    <tr><th>League position</th><td>+1 for every 3 points they're ahead of their opponent in this season's table. That's one point per win's worth of lead. Using the actual points gap rather than places means two teams separated by five places but only a couple of points aren't treated as a mismatch.</td></tr>
     <tr><th>Head-to-head</th><td>+1 for every previous win against this opponent in the stored results.</td></tr>
   </table>
   <p>If the two totals are within one point of each other, the prediction is a draw.</p>
 
   <div class="example">
-    <b>Example.</b> A home side has won 6 of its last 10, 4 of its last 10 at home, sits 5 places above its opponent and has beaten them twice before: 6 + 4 + 5 + 2 = <b>17</b>. The away side has won 3 of its last 10, 1 of its last 10 away, isn't above the opponent and has one previous win: 3 + 1 + 0 + 1 = <b>5</b>. The gap is 12, so it's a home win, and a fairly confident one.
+    <b>Example.</b> A home side has won 6 and drawn 2 of its last 10 (6 + 1 = 7), won 4 and drawn 2 of its last 10 at home (4 + 1 = 5), is 9 points ahead of its opponent in the table (9 ÷ 3 = 3) and has beaten them twice before (2): 7 + 5 + 3 + 2 = <b>17</b>. The away side has won 3 and drawn 2 of its last 10 (4), won 1 and drawn 2 of its last 10 away (2), isn't ahead in the table (0) and has one previous win (1): 4 + 2 + 0 + 1 = <b>7</b>. The gap is 10, so it's a home win, and a fairly confident one.
   </div>
 
   <h3>The tuned model</h3>
   <p>Once a year of results was stored, every reasonable combination of weights was tested against it, to see which version of the rules would have been right most often. Each match was predicted using only results from before kick-off. The best version turned out simpler than the original:</p>
   <ul>
     <li>Only the last <b>5</b> games count for form. Recent form matters more than form from two months ago.</li>
-    <li>Each league place above the opponent is worth <b>half</b> a point.</li>
+    <li>League standing counts as <b>¼ point</b> for every table point the team is ahead of its opponent.</li>
     <li>The home team gets a flat <b>+3</b>. Home advantage was the single biggest factor in the data.</li>
     <li>Home/away form and head-to-head stopped adding anything once those three were in.</li>
+    <li>Only wins count for form here. Giving draws half a point helped the original rules but made the tuned model slightly worse.</li>
     <li>It never predicts a draw. Around a quarter of matches end level, but the data gave no reliable way to spot which ones.</li>
   </ul>
   <p>Both versions run side by side on every fixture, so you can see which one does better week by week.</p>
 
   <h3>Strong favourites ("Bankers")</h3>
-  <p>When the tuned model gives one team a lead of 8 points or more, the match is flagged as a strong favourite. For these, the call is that the favourite <i>won't lose</i>: they win or draw. That's a much narrower question than picking the exact result, and it's the area where a simple model can be right most of the time. Roughly one match in five qualifies.</p>
+  <p>When the tuned model gives one team a lead of 8 points or more, the match is flagged as a strong favourite. For these, the call is that the favourite <i>won't lose</i>: they win or draw. That's a much narrower question than picking the exact result, and it's the area where a simple model can be right most of the time. Roughly one match in seven qualifies.</p>
 
   <h3>Goals</h3>
   <p>Each side's expected goals is the average of its own scoring rate and the opponent's conceding rate over the last 10 games. Add the two together and you get the match total. Above 2.5 is marked <b>Over</b>, below is <b>Under</b>.</p>

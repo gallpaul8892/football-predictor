@@ -26,10 +26,12 @@ function filterPreds(list) {
 
 // ---------------- Upcoming ----------------
 function matchCard(p) {
+  const st = D.latest.settings, dv = st.drawValue ? ` (draw = ${st.drawValue === 0.5 ? '½' : st.drawValue})` : '';
+  const posLabel = st.positionMode === 'points' ? `Table points ahead ÷ ${st.pointsPerUnit}` : 'Places above opponent';
   const br = (s) => `<table>
-    <tr><td>Wins in last ${D.latest.settings.formGames}</td><td>${s.br.form}</td></tr>
-    <tr><td>${s === p.home ? 'Home' : 'Away'} wins</td><td>${s.br.venueForm}</td></tr>
-    <tr><td>Places above opponent</td><td>${s.br.position}</td></tr>
+    <tr><td>Wins in last ${st.formGames}${dv}</td><td>${s.br.form}</td></tr>
+    <tr><td>${s === p.home ? 'Home' : 'Away'} wins${dv}</td><td>${s.br.venueForm}</td></tr>
+    <tr><td>${posLabel}</td><td>${s.br.position}</td></tr>
     <tr><td>Head-to-head wins</td><td>${s.br.h2h}</td></tr>
     <tr><td><b>Total points</b></td><td><b>${s.pts}</b></td></tr>
     <tr><td>Form (oldest → newest)</td><td>${form(s.form)}</td></tr>
@@ -49,7 +51,7 @@ function matchCard(p) {
     </summary>
     <div class="detail"><div><h3>${esc(p.home.name)} (home)</h3>${br(p.home)}</div><div><h3>${esc(p.away.name)} (away)</h3>${br(p.away)}</div>
     <div class="muted">Head-to-head meetings in data: ${p.h2hPlayed}. Expected goals ${p.xg[0]} – ${p.xg[1]}.</div>
-    ${p.tuned ? `<div class="muted">Tuned model points: ${p.tuned.pts[0]} – ${p.tuned.pts[1]} (last 5 wins, half a point per league place above, +3 home bonus).</div>` : ''}</div>
+    ${p.tuned ? `<div class="muted">Tuned model points: ${p.tuned.pts[0]} – ${p.tuned.pts[1]} (wins in last 5, +¼ per table point ahead, +3 home bonus).</div>` : ''}</div>
   </details>`;
 }
 
@@ -202,26 +204,6 @@ function renderRuns() {
   const runs = (D.runs || []).slice().reverse();
   $('#runs').innerHTML = `<h2>Run history</h2><p class="muted">Each run is saved in <code>data/runs/</code> and committed to the repo.</p>` + (runs.length ? `<div class="tbl"><table><thead><tr><th class="l">Run date</th><th>New results</th><th>Graded</th><th>Predicted</th><th>Last 7 days (orig / tuned)</th><th>Bankers 7 days</th><th>All-time (orig / tuned)</th><th>Bankers all-time</th><th>Results stored</th></tr></thead><tbody>${runs.map(r =>
     `<tr><td class="l"><a href="data/runs/${r.date}.json">${r.date}</a></td><td>${r.newResults}</td><td>${r.graded}</td><td>${r.predicted}</td><td>${pct(r.week.pct)} / ${pct(r.week.tunedPct)} <span class="muted">(${r.week.n})</span></td><td>${pct(r.week.bankersPct)} <span class="muted">(${r.week.bankersN ?? 0})</span></td><td>${pct(r.overall.pct)} / ${pct(r.overall.tunedPct)} <span class="muted">(${r.overall.n})</span></td><td>${pct(r.overall.bankersPct)} <span class="muted">(${r.overall.bankersN ?? 0})</span></td><td>${r.totalResults}</td></tr>`).join('')}</tbody></table></div>` : '<div class="empty">No runs yet.</div>');
-}
-
-// ---------------- About ----------------
-function renderAbout() {
-  const s = D.latest?.settings || {};
-  $('#about').innerHTML = `<div class="about"><h2>How the prediction works</h2>
-  <p>Each side of a fixture gets points; the side with more points is the predicted winner. If the gap is ${s.drawMargin ?? 1} or less, it's a draw.</p>
-  <ul>
-    <li><b>Form</b> — +1 for every win in the team's last ${s.formGames ?? 10} league games.</li>
-    <li><b>Home / away form</b> — +1 for every win in the last ${s.formGames ?? 10} ${s.venueFormMode === 'withinLastN' ? 'games that came at the same venue' : 'games at the same venue'} (home wins for the home side, away wins for the away side).</li>
-    <li><b>League position</b> — +1 for every place the team sits above its opponent.</li>
-    <li><b>Head-to-head</b> — +1 for every previous win against this opponent in the stored data (up to 2 years).</li>
-  </ul>
-  <h3>Tuned model</h3>
-  <p>Same factors, different weights, found by testing every combination against a year of results: wins in the last ${s.tuned?.formGames ?? 5} games (+1 each), +${s.tuned?.weights?.position ?? 0.5} per league place above the opponent, +${s.tuned?.homeBonus ?? 3} for playing at home. Home/away form and head-to-head added nothing once those were in, and it never predicts a draw.</p>
-  <h3>★ Bankers</h3>
-  <p>Games where the tuned model's gap is ${s.bankers?.minGap ?? 8}+ points. The call is “favourite wins <i>or draws</i>”. Around 1 in 5 games qualify; in backtesting this was right about 82% of the time.</p>
-  <p><b>Goals:</b> expected goals for each side = (its average scored + opponent's average conceded) ÷ 2, over the last ${s.formGames ?? 10} games. Total above ${s.overUnderLine ?? 2.5} = “Over”.</p>
-  <p>Weights for each factor, the number of games, and the draw margin live in <code>config.json</code>. Change them and re-run the Backtest workflow to see if accuracy improves.</p>
-  <p class="muted">Not yet included: recent news (injuries, managers) — planned as a later AI step.</p></div>`;
 }
 
 function renderAll() { if ($('#replay').classList.contains('on')) window.renderReplay?.(); renderUpcoming(); renderReview(); renderAccuracy(); renderTables(); renderRuns(); }

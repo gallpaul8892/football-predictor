@@ -48,6 +48,8 @@ function history(ctx, team, beforeIso) {
 }
 
 const won = r => r.gf > r.ga;
+// Wins count 1; draws count `drawValue` (0 = original rules, 0.5 = half a win).
+const winScore = (games, drawValue = 0) => games.reduce((t, r) => t + (r.gf > r.ga ? 1 : r.gf === r.ga ? drawValue : 0), 0);
 
 /**
  * League table for a league's season, using results before `beforeIso`.
@@ -108,19 +110,22 @@ function scoreSide(ctx, team, opp, venue, lg, ko, P = config) {
   const recent = past.slice(-N);
 
   // 1. +1 per win in the last N games
-  const formWins = recent.filter(won).length;
+  const formWins = winScore(recent, P.drawValue);
 
   // 2. +1 per win at this venue (home wins if at home, away wins if away)
   const venueGames = P.venueFormMode === 'withinLastN'
     ? recent.filter(r => r.venue === venue)
     : past.filter(r => r.venue === venue).slice(-N);
-  const venueWins = venueGames.filter(won).length;
+  const venueWins = winScore(venueGames, P.drawValue);
 
   // 3. +1 per league place above the opponent
   const table = leagueTable(ctx, lg, ko);
   const me = table.get(team), them = table.get(opp);
   const sameDiv = me && them && me.div === them.div;
-  const placesAbove = sameDiv ? Math.max(0, them.pos - me.pos) : 0;
+  // 'places' (original): +1 per league place above. 'points': +1 per `pointsPerUnit` table points ahead.
+  const placesAbove = !sameDiv ? 0
+    : P.positionMode === 'points' ? Math.max(0, Math.round(((me.Pts - them.Pts) / (P.pointsPerUnit || 3)) * 10) / 10)
+    : Math.max(0, them.pos - me.pos);
 
   // 4. +1 per previous win against this opponent
   const h2h = past.filter(r => r.opp === opp);
@@ -178,7 +183,7 @@ export function predict(ctx, fx) {
     away: { id: away.id, name: away.name, pts: away.points, br: away.breakdown, form: away.form, venue: away.venueRecord, pos: away.pos, gf: r2(away.goals.avgFor), ga: r2(away.goals.avgAgainst) },
     h2hPlayed: home.h2hPlayed,
     pick,
-    margin: Math.abs(diff),
+    margin: r2(Math.abs(diff)),
     xg: [r2(xgH), r2(xgA)],
     goals: r2(total),
     over: total > config.overUnderLine,

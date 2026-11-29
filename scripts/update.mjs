@@ -135,7 +135,7 @@ export async function runUpdate({ skipFetch = false } = {}) {
     today: T,
     window: [T, windowEnd],
     leagues: config.leagues.map(({ key, name, country }) => ({ key, name, country })),
-    settings: { formGames: config.formGames, venueFormMode: config.venueFormMode, drawMargin: config.drawMargin, weights: config.weights, overUnderLine: config.overUnderLine, tuned: config.tuned, bankers: config.bankers },
+    settings: { formGames: config.formGames, venueFormMode: config.venueFormMode, drawMargin: config.drawMargin, drawValue: config.drawValue || 0, positionMode: config.positionMode || 'places', pointsPerUnit: config.pointsPerUnit || 3, weights: config.weights, overUnderLine: config.overUnderLine, tuned: config.tuned, bankers: config.bankers },
     upcoming: allUpcoming,
     review,
     overall: acc.overall,

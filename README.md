@@ -28,9 +28,9 @@ If you add a league to `config.json`, the next Update run pulls its 2 years of h
 
 ## The model (`scripts/lib/model.mjs`)
 Each side gets points. More points = predicted winner. A gap of `drawMargin` (1) or less = draw.
-- **+1** for each win in the last 10 league games
-- **+1** for each win in the last 10 games at the same venue (home wins for the home side, away wins for the away side). Set `venueFormMode: "withinLastN"` to count only home/away wins *within* the last 10 games overall.
-- **+1** for each league place above the opponent (this season's table, worked out from results)
+- **+1** for each win and **+½** for each draw in the last 10 league games
+- **+1** for each win and **+½** for each draw in the last 10 games at the same venue (home wins for the home side, away wins for the away side). Set `venueFormMode: "withinLastN"` to count only home/away wins *within* the last 10 games overall.
+- **+1** for every 3 points ahead of the opponent in this season's table (worked out from results). Set `positionMode: "places"` to go back to +1 per place, and `drawValue: 0` to count wins only
 - **+1** for each previous win against this opponent (in the stored 2 years)
 
 **Goals:** expected goals per side = (its average scored + opponent's average conceded) ÷ 2, over the last 10 games. If the total is above 2.5, the prediction is "Over".
@@ -39,8 +39,8 @@ Each factor has a weight in `config.json`, so you can tune them and check the ba
 
 ## Tuned model and Bankers
 Two extra predictions are made for every fixture next to the original rules:
-- **Tuned model**: the same factors, with weights picked by testing every combination against a year of results. It counts wins in the last 5 games, half a point per league place above the opponent and a +3 home bonus, and it never predicts a draw. Backtest: 47.6% vs 45% for the original rules.
-- **★ Bankers**: games where the tuned model's points gap is 8 or more. The call is "favourite wins *or draws*". About 1 game in 5 qualifies, and these were right 81.6% of the time in the backtest (825 games).
+- **Tuned model**: the same factors, with weights picked by testing every combination against a year of results. It counts wins in the last 5 games, ¼ point per table point ahead of the opponent and a +3 home bonus, and it never predicts a draw. Backtest: 48.7% vs 47.1% for the original rules.
+- **★ Bankers**: games where the tuned model's points gap is 8 or more. The call is "favourite wins *or draws*". About 1 game in 7 qualifies, and these were right 85.5% of the time in the backtest (815 games).
 
 All three are tracked separately on the Accuracy, Backtest, Last 7 days and Replay tabs. The settings are under `tuned` and `bankers` in `config.json`.
 
