@@ -637,5 +637,8 @@
 {"id":"s-5w3963n9m4vinm0vqk4x7mg44","ko":"2026-11-28T14:30:00Z","h":"hamburg","hn":"Hamburger SV","a":"bayern-munich","an":"Bayern Munich","hs":0,"as":0},
 {"id":"s-5we27c1oyptg2gn58dqn7hxck","ko":"2026-11-28T14:30:00Z","h":"koeln","hn":"Köln","a":"elversberg","an":"Elversberg","hs":5,"as":0},
 {"id":"s-5wzksx5m3i0jfuud1mrahkcno","ko":"2026-11-28T14:30:00Z","h":"paderborn","hn":"Paderborn","a":"fc-schalke","an":"Schalke 04","hs":8,"as":1},
-{"id":"s-5uwc1hmjl00xzgw07e650rnys","ko":"2026-11-28T17:30:00Z","h":"vfb-stuttgart","hn":"Stuttgart","a":"eintracht-frankfurt","an":"Eintracht Frankfurt","hs":2,"as":2}
+{"id":"s-5uwc1hmjl00xzgw07e650rnys","ko":"2026-11-28T17:30:00Z","h":"vfb-stuttgart","hn":"Stuttgart","a":"eintracht-frankfurt","an":"Eintracht Frankfurt","hs":2,"as":2},
+{"id":"s-5vhumemh762xw41hp9u8qo4d0","ko":"2026-11-29T14:30:00Z","h":"freiburg","hn":"Freiburg","a":"leipzig","an":"RB Leipzig","hs":2,"as":2},
+{"id":"s-5v73xhm6ojqmwezy25cvz19n8","ko":"2026-11-29T16:30:00Z","h":"hoffenheim","hn":"Hoffenheim","a":"augsburg","an":"Augsburg","hs":0,"as":4},
+{"id":"s-5ullru99uf2jsniy3l7fpoxsk","ko":"2026-11-29T18:30:00Z","h":"borussia-dortmund","hn":"Borussia Dortmund","a":"bayer-leverkusen","an":"Bayer 04 Leverkusen","hs":1,"as":2}
 ]

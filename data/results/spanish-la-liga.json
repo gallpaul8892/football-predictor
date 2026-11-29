@@ -782,5 +782,9 @@
 {"id":"s-8546urm1fb3fbinqg9rey93x0","ko":"2026-11-28T13:00:00Z","h":"real-betis","hn":"Real Betis","a":"rayo-vallecano","an":"Rayo Vallecano","hs":0,"as":1},
 {"id":"s-870wpf6zi87cxoeqrqhlbqgpg","ko":"2026-11-28T15:15:00Z","h":"malaga","hn":"Málaga","a":"athletic-bilbao","an":"Athletic Club","hs":3,"as":4},
 {"id":"s-862gtflvz3nj4z7zotu7z1mac","ko":"2026-11-28T17:30:00Z","h":"elche","hn":"Elche","a":"atletico-madrid","an":"Atlético Madrid","hs":2,"as":3},
-{"id":"s-87chbnhy5fke8c9kcv9s5ekus","ko":"2026-11-28T20:00:00Z","h":"real-madrid","hn":"Real Madrid","a":"deportivo-alaves","an":"Alavés","hs":1,"as":2}
+{"id":"s-87chbnhy5fke8c9kcv9s5ekus","ko":"2026-11-28T20:00:00Z","h":"real-madrid","hn":"Real Madrid","a":"deportivo-alaves","an":"Alavés","hs":1,"as":2},
+{"id":"s-87zh6v76e2qi936aoeivfnod0","ko":"2026-11-29T13:00:00Z","h":"valencia","hn":"Valencia","a":"osasuna","an":"Osasuna","hs":1,"as":1},
+{"id":"s-85r1f21n2z3fl4jjgg6xct3bo","ko":"2026-11-29T15:15:00Z","h":"deportivo-de-la-coruna","hn":"Deportivo de A Coruña","a":"barcelona","an":"Barcelona","hs":1,"as":5},
+{"id":"s-85fnbl36hquwode1zd712eb6c","ko":"2026-11-29T17:30:00Z","h":"celta-vigo","hn":"Celta Vigo","a":"villarreal","an":"Villarreal","hs":1,"as":2},
+{"id":"s-87nxaklkl2792bg2dubasrhn8","ko":"2026-11-29T20:00:00Z","h":"real-sociedad","hn":"Real Sociedad","a":"sevilla","an":"Sevilla","hs":2,"as":4}
 ]
