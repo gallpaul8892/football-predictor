@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "generatedAt": "2026-11-29T07:26:48.080Z",
+ "generatedAt": "2026-11-29T14:17:01.999Z",
  "tables": {
   "premier-league": [
    {
@@ -50,14 +50,14 @@
    },
    {
     "team": "liverpool",
-    "P": 11,
+    "P": 12,
     "W": 6,
-    "D": 3,
+    "D": 4,
     "L": 2,
-    "GF": 18,
-    "GA": 10,
+    "GF": 19,
+    "GA": 11,
     "GD": 8,
-    "Pts": 21,
+    "Pts": 22,
     "pos": 4,
     "divisionSize": 20,
     "div": 1,
@@ -109,6 +109,21 @@
     "name": "Bournemouth"
    },
    {
+    "team": "everton",
+    "P": 12,
+    "W": 4,
+    "D": 5,
+    "L": 3,
+    "GF": 13,
+    "GA": 15,
+    "GD": -2,
+    "Pts": 17,
+    "pos": 8,
+    "divisionSize": 20,
+    "div": 1,
+    "name": "Everton"
+   },
+   {
     "team": "chelsea",
     "P": 12,
     "W": 5,
@@ -118,25 +133,10 @@
     "GA": 23,
     "GD": -1,
     "Pts": 16,
-    "pos": 8,
-    "divisionSize": 20,
-    "div": 1,
-    "name": "Chelsea"
-   },
-   {
-    "team": "everton",
-    "P": 11,
-    "W": 4,
-    "D": 4,
-    "L": 3,
-    "GF": 12,
-    "GA": 14,
-    "GD": -2,
-    "Pts": 16,
     "pos": 9,
     "divisionSize": 20,
     "div": 1,
-    "name": "Everton"
+    "name": "Chelsea"
    },
    {
     "team": "tottenham-hotspur",
@@ -396,6 +396,21 @@
     "name": "Birmingham City"
    },
    {
+    "team": "swansea-city",
+    "P": 18,
+    "W": 9,
+    "D": 3,
+    "L": 6,
+    "GF": 28,
+    "GA": 22,
+    "GD": 6,
+    "Pts": 30,
+    "pos": 7,
+    "divisionSize": 24,
+    "div": 1,
+    "name": "Swansea City"
+   },
+   {
     "team": "queens-park-rangers",
     "P": 18,
     "W": 7,
@@ -405,7 +420,7 @@
     "GA": 20,
     "GD": 7,
     "Pts": 29,
-    "pos": 7,
+    "pos": 8,
     "divisionSize": 24,
     "div": 1,
     "name": "Queens Park Rangers"
@@ -420,7 +435,7 @@
     "GA": 25,
     "GD": 1,
     "Pts": 28,
-    "pos": 8,
+    "pos": 9,
     "divisionSize": 24,
     "div": 1,
     "name": "Blackburn Rovers"
@@ -435,7 +450,7 @@
     "GA": 25,
     "GD": 14,
     "Pts": 27,
-    "pos": 9,
+    "pos": 10,
     "divisionSize": 24,
     "div": 1,
     "name": "West Ham United"
@@ -450,25 +465,10 @@
     "GA": 21,
     "GD": 6,
     "Pts": 27,
-    "pos": 10,
-    "divisionSize": 24,
-    "div": 1,
-    "name": "Sheffield United"
-   },
-   {
-    "team": "swansea-city",
-    "P": 17,
-    "W": 8,
-    "D": 3,
-    "L": 6,
-    "GF": 25,
-    "GA": 22,
-    "GD": 3,
-    "Pts": 27,
     "pos": 11,
     "divisionSize": 24,
     "div": 1,
-    "name": "Swansea City"
+    "name": "Sheffield United"
    },
    {
     "team": "norwich-city",
@@ -561,21 +561,6 @@
     "name": "Bristol City"
    },
    {
-    "team": "cardiff-city",
-    "P": 17,
-    "W": 4,
-    "D": 6,
-    "L": 7,
-    "GF": 28,
-    "GA": 33,
-    "GD": -5,
-    "Pts": 18,
-    "pos": 18,
-    "divisionSize": 24,
-    "div": 1,
-    "name": "Cardiff City"
-   },
-   {
     "team": "millwall",
     "P": 18,
     "W": 5,
@@ -585,10 +570,25 @@
     "GA": 31,
     "GD": -7,
     "Pts": 18,
-    "pos": 19,
+    "pos": 18,
     "divisionSize": 24,
     "div": 1,
     "name": "Millwall"
+   },
+   {
+    "team": "cardiff-city",
+    "P": 18,
+    "W": 4,
+    "D": 6,
+    "L": 8,
+    "GF": 28,
+    "GA": 36,
+    "GD": -8,
+    "Pts": 18,
+    "pos": 19,
+    "divisionSize": 24,
+    "div": 1,
+    "name": "Cardiff City"
    },
    {
     "team": "watford",
@@ -3252,18 +3252,33 @@
    },
    {
     "team": "fiorentina",
-    "P": 12,
+    "P": 13,
     "W": 2,
     "D": 3,
-    "L": 7,
+    "L": 8,
     "GF": 17,
-    "GA": 28,
-    "GD": -11,
+    "GA": 29,
+    "GD": -12,
     "Pts": 9,
     "pos": 16,
     "divisionSize": 20,
     "div": 1,
     "name": "Fiorentina"
+   },
+   {
+    "team": "udinese",
+    "P": 13,
+    "W": 2,
+    "D": 3,
+    "L": 8,
+    "GF": 14,
+    "GA": 26,
+    "GD": -12,
+    "Pts": 9,
+    "pos": 17,
+    "divisionSize": 20,
+    "div": 1,
+    "name": "Udinese"
    },
    {
     "team": "sassuolo",
@@ -3275,7 +3290,7 @@
     "GA": 31,
     "GD": -15,
     "Pts": 8,
-    "pos": 17,
+    "pos": 18,
     "divisionSize": 20,
     "div": 1,
     "name": "Sassuolo"
@@ -3290,7 +3305,7 @@
     "GA": 25,
     "GD": -15,
     "Pts": 8,
-    "pos": 18,
+    "pos": 19,
     "divisionSize": 20,
     "div": 1,
     "name": "Parma"
@@ -3305,25 +3320,10 @@
     "GA": 25,
     "GD": -17,
     "Pts": 7,
-    "pos": 19,
-    "divisionSize": 20,
-    "div": 1,
-    "name": "Venezia"
-   },
-   {
-    "team": "udinese",
-    "P": 12,
-    "W": 1,
-    "D": 3,
-    "L": 8,
-    "GF": 13,
-    "GA": 26,
-    "GD": -13,
-    "Pts": 6,
     "pos": 20,
     "divisionSize": 20,
     "div": 1,
-    "name": "Udinese"
+    "name": "Venezia"
    }
   ],
   "spanish-la-liga": [

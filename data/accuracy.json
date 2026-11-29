@@ -1,15 +1,15 @@
 {
  "overall": {
-  "n": 253,
-  "correct": 126,
-  "ouN": 253,
-  "ouCorrect": 135,
-  "pct": 49.8,
-  "ouPct": 53.4
+  "n": 256,
+  "correct": 127,
+  "ouN": 256,
+  "ouCorrect": 137,
+  "pct": 49.6,
+  "ouPct": 53.5
  },
  "actualDist": {
-  "H": 107,
-  "D": 62,
+  "H": 109,
+  "D": 63,
   "A": 84
  },
  "byLeague": {
@@ -62,12 +62,12 @@
    "ouPct": 40
   },
   "championship": {
-   "n": 35,
-   "correct": 17,
-   "ouN": 35,
-   "ouCorrect": 13,
-   "pct": 48.6,
-   "ouPct": 37.1
+   "n": 36,
+   "correct": 18,
+   "ouN": 36,
+   "ouCorrect": 14,
+   "pct": 50,
+   "ouPct": 38.9
   },
   "league-two": {
    "n": 26,
@@ -78,20 +78,20 @@
    "ouPct": 53.8
   },
   "premier-league": {
-   "n": 14,
+   "n": 15,
    "correct": 6,
-   "ouN": 14,
-   "ouCorrect": 7,
-   "pct": 42.9,
-   "ouPct": 50
+   "ouN": 15,
+   "ouCorrect": 8,
+   "pct": 40,
+   "ouPct": 53.3
   },
   "italian-serie-a": {
-   "n": 14,
+   "n": 15,
    "correct": 10,
-   "ouN": 14,
+   "ouN": 15,
    "ouCorrect": 10,
-   "pct": 71.4,
-   "ouPct": 71.4
+   "pct": 66.7,
+   "ouPct": 66.7
   },
   "scottish-premiership": {
    "n": 13,
@@ -128,12 +128,12 @@
  },
  "byPick": {
   "H": {
-   "n": 119,
-   "correct": 68,
-   "ouN": 119,
-   "ouCorrect": 62,
-   "pct": 57.1,
-   "ouPct": 52.1
+   "n": 120,
+   "correct": 69,
+   "ouN": 120,
+   "ouCorrect": 63,
+   "pct": 57.5,
+   "ouPct": 52.5
   },
   "D": {
    "n": 25,
@@ -144,22 +144,22 @@
    "ouPct": 48
   },
   "A": {
-   "n": 109,
+   "n": 111,
    "correct": 50,
-   "ouN": 109,
-   "ouCorrect": 61,
-   "pct": 45.9,
-   "ouPct": 56
+   "ouN": 111,
+   "ouCorrect": 62,
+   "pct": 45,
+   "ouPct": 55.9
   }
  },
  "byMargin": {
   "7-10": {
-   "n": 45,
-   "correct": 22,
-   "ouN": 45,
-   "ouCorrect": 24,
+   "n": 47,
+   "correct": 23,
+   "ouN": 47,
+   "ouCorrect": 25,
    "pct": 48.9,
-   "ouPct": 53.3
+   "ouPct": 53.2
   },
   "0-1": {
    "n": 25,
@@ -170,12 +170,12 @@
    "ouPct": 48
   },
   "11+": {
-   "n": 117,
+   "n": 118,
    "correct": 64,
-   "ouN": 117,
-   "ouCorrect": 62,
-   "pct": 54.7,
-   "ouPct": 53
+   "ouN": 118,
+   "ouCorrect": 63,
+   "pct": 54.2,
+   "ouPct": 53.4
   },
   "4-6": {
    "n": 44,
@@ -206,12 +206,12 @@
   },
   {
    "week": "2026-11-23",
-   "n": 134,
-   "correct": 61,
-   "ouN": 134,
-   "ouCorrect": 72,
-   "pct": 45.5,
-   "ouPct": 53.7
+   "n": 137,
+   "correct": 62,
+   "ouN": 137,
+   "ouCorrect": 74,
+   "pct": 45.3,
+   "ouPct": 54
   }
  ],
  "byTeam": {
@@ -515,15 +515,15 @@
    "backedPct": 50
   },
   "cardiff-city": {
-   "n": 2,
-   "correct": 1,
-   "ouN": 2,
-   "ouCorrect": 2,
+   "n": 3,
+   "correct": 2,
+   "ouN": 3,
+   "ouCorrect": 3,
    "name": "Cardiff City",
    "lg": "championship",
    "backedN": 1,
    "backedCorrect": 0,
-   "pct": 50,
+   "pct": 66.7,
    "ouPct": 100,
    "backedPct": 0
   },
@@ -1412,17 +1412,17 @@
    "backedPct": 0
   },
   "swansea-city": {
-   "n": 2,
-   "correct": 2,
-   "ouN": 2,
-   "ouCorrect": 2,
+   "n": 3,
+   "correct": 3,
+   "ouN": 3,
+   "ouCorrect": 3,
    "name": "Swansea City",
    "lg": "championship",
-   "backedN": 0,
-   "backedCorrect": 0,
+   "backedN": 1,
+   "backedCorrect": 1,
    "pct": 100,
    "ouPct": 100,
-   "backedPct": null
+   "backedPct": 100
   },
   "west-bromwich-albion": {
    "n": 3,
@@ -2959,9 +2959,9 @@
    "backedPct": 0
   },
   "udinese": {
-   "n": 1,
+   "n": 2,
    "correct": 0,
-   "ouN": 1,
+   "ouN": 2,
    "ouCorrect": 0,
    "name": "Udinese",
    "lg": "italian-serie-a",
@@ -3050,17 +3050,17 @@
    "backedPct": 0
   },
   "liverpool": {
-   "n": 1,
+   "n": 2,
    "correct": 1,
-   "ouN": 1,
-   "ouCorrect": 1,
+   "ouN": 2,
+   "ouCorrect": 2,
    "name": "Liverpool",
    "lg": "premier-league",
-   "backedN": 1,
+   "backedN": 2,
    "backedCorrect": 1,
-   "pct": 100,
+   "pct": 50,
    "ouPct": 100,
-   "backedPct": 100
+   "backedPct": 50
   },
   "manchester-united": {
    "n": 2,
@@ -3219,16 +3219,16 @@
    "backedPct": null
   },
   "fiorentina": {
-   "n": 1,
+   "n": 2,
    "correct": 0,
-   "ouN": 1,
+   "ouN": 2,
    "ouCorrect": 1,
    "name": "Fiorentina",
    "lg": "italian-serie-a",
-   "backedN": 1,
+   "backedN": 2,
    "backedCorrect": 0,
    "pct": 0,
-   "ouPct": 100,
+   "ouPct": 50,
    "backedPct": 0
   },
   "brentford": {
@@ -3245,16 +3245,16 @@
    "backedPct": 100
   },
   "everton": {
-   "n": 1,
+   "n": 2,
    "correct": 0,
-   "ouN": 1,
-   "ouCorrect": 0,
+   "ouN": 2,
+   "ouCorrect": 1,
    "name": "Everton",
    "lg": "premier-league",
    "backedN": 0,
    "backedCorrect": 0,
    "pct": 0,
-   "ouPct": 0,
+   "ouPct": 50,
    "backedPct": null
   },
   "levante": {
@@ -3416,16 +3416,16 @@
  },
  "tuned": {
   "overall": {
-   "n": 253,
-   "correct": 131,
-   "ouN": 253,
-   "ouCorrect": 135,
-   "pct": 51.8,
-   "ouPct": 53.4
+   "n": 256,
+   "correct": 132,
+   "ouN": 256,
+   "ouCorrect": 137,
+   "pct": 51.6,
+   "ouPct": 53.5
   },
   "actualDist": {
-   "H": 107,
-   "D": 62,
+   "H": 109,
+   "D": 63,
    "A": 84
   },
   "byLeague": {
@@ -3478,12 +3478,12 @@
     "ouPct": 40
    },
    "championship": {
-    "n": 35,
-    "correct": 22,
-    "ouN": 35,
-    "ouCorrect": 13,
-    "pct": 62.9,
-    "ouPct": 37.1
+    "n": 36,
+    "correct": 23,
+    "ouN": 36,
+    "ouCorrect": 14,
+    "pct": 63.9,
+    "ouPct": 38.9
    },
    "league-two": {
     "n": 26,
@@ -3494,20 +3494,20 @@
     "ouPct": 53.8
    },
    "premier-league": {
-    "n": 14,
+    "n": 15,
     "correct": 7,
-    "ouN": 14,
-    "ouCorrect": 7,
-    "pct": 50,
-    "ouPct": 50
+    "ouN": 15,
+    "ouCorrect": 8,
+    "pct": 46.7,
+    "ouPct": 53.3
    },
    "italian-serie-a": {
-    "n": 14,
+    "n": 15,
     "correct": 11,
-    "ouN": 14,
+    "ouN": 15,
     "ouCorrect": 10,
-    "pct": 78.6,
-    "ouPct": 71.4
+    "pct": 73.3,
+    "ouPct": 66.7
    },
    "scottish-premiership": {
     "n": 13,
@@ -3544,28 +3544,28 @@
   },
   "byPick": {
    "H": {
-    "n": 163,
-    "correct": 88,
-    "ouN": 163,
-    "ouCorrect": 88,
-    "pct": 54,
-    "ouPct": 54
+    "n": 164,
+    "correct": 89,
+    "ouN": 164,
+    "ouCorrect": 89,
+    "pct": 54.3,
+    "ouPct": 54.3
    },
    "A": {
-    "n": 78,
+    "n": 79,
     "correct": 39,
-    "ouN": 78,
-    "ouCorrect": 40,
-    "pct": 50,
-    "ouPct": 51.3
+    "ouN": 79,
+    "ouCorrect": 41,
+    "pct": 49.4,
+    "ouPct": 51.9
    },
    "D": {
-    "n": 12,
+    "n": 13,
     "correct": 4,
-    "ouN": 12,
+    "ouN": 13,
     "ouCorrect": 7,
-    "pct": 33.3,
-    "ouPct": 58.3
+    "pct": 30.8,
+    "ouPct": 53.8
    }
   },
   "byMargin": {
@@ -3578,20 +3578,20 @@
     "ouPct": 49.2
    },
    "2-3": {
-    "n": 57,
+    "n": 58,
     "correct": 25,
-    "ouN": 57,
-    "ouCorrect": 31,
-    "pct": 43.9,
-    "ouPct": 54.4
+    "ouN": 58,
+    "ouCorrect": 32,
+    "pct": 43.1,
+    "ouPct": 55.2
    },
    "7-10": {
-    "n": 60,
-    "correct": 36,
-    "ouN": 60,
-    "ouCorrect": 30,
-    "pct": 60,
-    "ouPct": 50
+    "n": 61,
+    "correct": 37,
+    "ouN": 61,
+    "ouCorrect": 31,
+    "pct": 60.7,
+    "ouPct": 50.8
    },
    "11+": {
     "n": 30,
@@ -3602,12 +3602,12 @@
     "ouPct": 50
    },
    "0-1": {
-    "n": 41,
+    "n": 42,
     "correct": 20,
-    "ouN": 41,
+    "ouN": 42,
     "ouCorrect": 27,
-    "pct": 48.8,
-    "ouPct": 65.9
+    "pct": 47.6,
+    "ouPct": 64.3
    }
   },
   "byWeek": [
@@ -3622,12 +3622,12 @@
    },
    {
     "week": "2026-11-23",
-    "n": 134,
-    "correct": 67,
-    "ouN": 134,
-    "ouCorrect": 72,
-    "pct": 50,
-    "ouPct": 53.7
+    "n": 137,
+    "correct": 68,
+    "ouN": 137,
+    "ouCorrect": 74,
+    "pct": 49.6,
+    "ouPct": 54
    }
   ],
   "byTeam": {
@@ -3931,15 +3931,15 @@
     "backedPct": 33.3
    },
    "cardiff-city": {
-    "n": 2,
-    "correct": 1,
-    "ouN": 2,
-    "ouCorrect": 2,
+    "n": 3,
+    "correct": 2,
+    "ouN": 3,
+    "ouCorrect": 3,
     "name": "Cardiff City",
     "lg": "championship",
     "backedN": 1,
     "backedCorrect": 0,
-    "pct": 50,
+    "pct": 66.7,
     "ouPct": 100,
     "backedPct": 0
    },
@@ -4828,17 +4828,17 @@
     "backedPct": 0
    },
    "swansea-city": {
-    "n": 2,
-    "correct": 1,
-    "ouN": 2,
-    "ouCorrect": 2,
+    "n": 3,
+    "correct": 2,
+    "ouN": 3,
+    "ouCorrect": 3,
     "name": "Swansea City",
     "lg": "championship",
-    "backedN": 1,
-    "backedCorrect": 0,
-    "pct": 50,
+    "backedN": 2,
+    "backedCorrect": 1,
+    "pct": 66.7,
     "ouPct": 100,
-    "backedPct": 0
+    "backedPct": 50
    },
    "west-bromwich-albion": {
     "n": 3,
@@ -6375,9 +6375,9 @@
     "backedPct": 0
    },
    "udinese": {
-    "n": 1,
+    "n": 2,
     "correct": 0,
-    "ouN": 1,
+    "ouN": 2,
     "ouCorrect": 0,
     "name": "Udinese",
     "lg": "italian-serie-a",
@@ -6466,17 +6466,17 @@
     "backedPct": 0
    },
    "liverpool": {
-    "n": 1,
+    "n": 2,
     "correct": 1,
-    "ouN": 1,
-    "ouCorrect": 1,
+    "ouN": 2,
+    "ouCorrect": 2,
     "name": "Liverpool",
     "lg": "premier-league",
-    "backedN": 1,
+    "backedN": 2,
     "backedCorrect": 1,
-    "pct": 100,
+    "pct": 50,
     "ouPct": 100,
-    "backedPct": 100
+    "backedPct": 50
    },
    "manchester-united": {
     "n": 2,
@@ -6635,16 +6635,16 @@
     "backedPct": 100
    },
    "fiorentina": {
-    "n": 1,
+    "n": 2,
     "correct": 1,
-    "ouN": 1,
+    "ouN": 2,
     "ouCorrect": 1,
     "name": "Fiorentina",
     "lg": "italian-serie-a",
     "backedN": 0,
     "backedCorrect": 0,
-    "pct": 100,
-    "ouPct": 100,
+    "pct": 50,
+    "ouPct": 50,
     "backedPct": null
    },
    "brentford": {
@@ -6661,16 +6661,16 @@
     "backedPct": 100
    },
    "everton": {
-    "n": 1,
+    "n": 2,
     "correct": 1,
-    "ouN": 1,
-    "ouCorrect": 0,
+    "ouN": 2,
+    "ouCorrect": 1,
     "name": "Everton",
     "lg": "premier-league",
     "backedN": 0,
     "backedCorrect": 0,
-    "pct": 100,
-    "ouPct": 0,
+    "pct": 50,
+    "ouPct": 50,
     "backedPct": null
    },
    "levante": {
@@ -8489,5 +8489,5 @@
    }
   }
  },
- "generatedAt": "2026-11-29T07:26:48.071Z"
+ "generatedAt": "2026-11-29T14:17:01.995Z"
 }

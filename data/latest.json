@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T07:26:48.081Z",
+ "generatedAt": "2026-11-29T14:17:02.000Z",
  "today": "2026-11-29",
  "window": [
   "2026-11-29",
@@ -81,6 +81,9 @@
   "formGames": 10,
   "venueFormMode": "lastNAtVenue",
   "drawMargin": 1,
+  "drawValue": 0.5,
+  "positionMode": "points",
+  "pointsPerUnit": 3,
   "weights": {
    "form": 1,
    "venueForm": 1,
@@ -89,7 +92,7 @@
   },
   "overUnderLine": 2.5,
   "tuned": {
-   "_note": "Weights found by backtesting Nov 2025 - Oct 2026 (47.5% vs 44.9% for the original rules)",
+   "_note": "Weights found by backtesting; table-points position added 29 Nov 2026 (48.7% vs 47.1% for the original rules)",
    "formGames": 5,
    "venueFormMode": "lastNAtVenue",
    "weights": {
@@ -99,230 +102,17 @@
     "h2h": 0
    },
    "homeBonus": 3,
-   "drawMargin": 0
+   "drawMargin": 0,
+   "drawValue": 0,
+   "positionMode": "points",
+   "pointsPerUnit": 2
   },
   "bankers": {
-   "_note": "Tuned-model favourites with a points gap of at least minGap; call = favourite wins OR draws (~82% in backtest)",
+   "_note": "Tuned-model favourites with a points gap of at least minGap; call = favourite wins OR draws (~85% in backtest)",
    "minGap": 8
   }
  },
  "upcoming": [
-  {
-   "id": "s-7xiakneqoovfuzg0gaf124tuc",
-   "lg": "italian-serie-a",
-   "ko": "2026-11-29T11:30:00Z",
-   "day": "2026-11-29",
-   "home": {
-    "id": "udinese",
-    "name": "Udinese",
-    "pts": 3,
-    "br": {
-     "form": 0,
-     "venueForm": 1,
-     "position": 0,
-     "h2h": 2
-    },
-    "form": "LLLLLLDLLD",
-    "venue": "DLWLDLLLLL",
-    "pos": 20,
-    "gf": 0.9,
-    "ga": 2.3
-   },
-   "away": {
-    "id": "fiorentina",
-    "name": "Fiorentina",
-    "pts": 12,
-    "br": {
-     "form": 2,
-     "venueForm": 4,
-     "position": 4,
-     "h2h": 2
-    },
-    "form": "LWDLLLDWDL",
-    "venue": "WDLWLWLLWL",
-    "pos": 16,
-    "gf": 1.7,
-    "ga": 2.1
-   },
-   "h2hPlayed": 4,
-   "pick": "A",
-   "margin": 9,
-   "xg": [
-    1.5,
-    2
-   ],
-   "goals": 3.5,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "D",
-    "margin": 0,
-    "pts": [
-     3,
-     3
-    ],
-    "br": [
-     {
-      "form": 0,
-      "venueForm": 0,
-      "position": 0,
-      "h2h": 2,
-      "home": 3
-     },
-     {
-      "form": 1,
-      "venueForm": 2,
-      "position": 4,
-      "h2h": 2
-     }
-    ]
-   },
-   "madeAt": "2026-11-29T07:26:48.056Z"
-  },
-  {
-   "id": "s-2bgfv57sdanoohwafzrmc56vo",
-   "lg": "championship",
-   "ko": "2026-11-29T12:00:00Z",
-   "day": "2026-11-29",
-   "home": {
-    "id": "swansea-city",
-    "name": "Swansea City",
-    "pts": 16,
-    "br": {
-     "form": 4,
-     "venueForm": 5,
-     "position": 7,
-     "h2h": 0
-    },
-    "form": "WWWLLWLLDL",
-    "venue": "LWDWDWWLWD",
-    "pos": 11,
-    "gf": 1.4,
-    "ga": 1.7
-   },
-   "away": {
-    "id": "cardiff-city",
-    "name": "Cardiff City",
-    "pts": 6,
-    "br": {
-     "form": 4,
-     "venueForm": 1,
-     "position": 0,
-     "h2h": 1
-    },
-    "form": "WLWDWLDWLL",
-    "venue": "WLDLLLLDLL",
-    "pos": 18,
-    "gf": 2.1,
-    "ga": 2.2
-   },
-   "h2hPlayed": 1,
-   "pick": "H",
-   "margin": 10,
-   "xg": [
-    1.8,
-    1.9
-   ],
-   "goals": 3.7,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 6.5,
-    "pts": [
-     7.5,
-     1
-    ],
-    "br": [
-     {
-      "form": 1,
-      "venueForm": 3,
-      "position": 7,
-      "h2h": 0,
-      "home": 3
-     },
-     {
-      "form": 1,
-      "venueForm": 0,
-      "position": 0,
-      "h2h": 1
-     }
-    ]
-   },
-   "madeAt": "2026-11-29T07:26:48.057Z"
-  },
-  {
-   "id": "s-4z662ui6nyfuzjmsmyuwq6dxw",
-   "lg": "premier-league",
-   "ko": "2026-11-29T12:00:00Z",
-   "day": "2026-11-29",
-   "home": {
-    "id": "everton",
-    "name": "Everton",
-    "pts": 8,
-    "br": {
-     "form": 3,
-     "venueForm": 5,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "DDDWDLLWWL",
-    "venue": "WWLDLWDWLW",
-    "pos": 9,
-    "gf": 1,
-    "ga": 1.4
-   },
-   "away": {
-    "id": "liverpool",
-    "name": "Liverpool",
-    "pts": 19,
-    "br": {
-     "form": 6,
-     "venueForm": 5,
-     "position": 5,
-     "h2h": 3
-    },
-    "form": "DWDWLWWLWW",
-    "venue": "LLWLLDWWWW",
-    "pos": 4,
-    "gf": 1.6,
-    "ga": 0.8
-   },
-   "h2hPlayed": 4,
-   "pick": "A",
-   "margin": 11,
-   "xg": [
-    0.9,
-    1.5
-   ],
-   "goals": 2.4,
-   "over": false,
-   "thin": false,
-   "tuned": {
-    "pick": "A",
-    "margin": 1.5,
-    "pts": [
-     5,
-     6.5
-    ],
-    "br": [
-     {
-      "form": 2,
-      "venueForm": 3,
-      "position": 0,
-      "h2h": 0,
-      "home": 3
-     },
-     {
-      "form": 4,
-      "venueForm": 4,
-      "position": 5,
-      "h2h": 3
-     }
-    ]
-   },
-   "madeAt": "2026-11-29T07:26:48.057Z"
-  },
   {
    "id": "s-87zh6v76e2qi936aoeivfnod0",
    "lg": "spanish-la-liga",
@@ -767,11 +557,11 @@
    "home": {
     "id": "freiburg",
     "name": "Freiburg",
-    "pts": 15,
+    "pts": 15.3,
     "br": {
-     "form": 7,
-     "venueForm": 6,
-     "position": 1,
+     "form": 7.5,
+     "venueForm": 6.5,
+     "position": 0.3,
      "h2h": 1
     },
     "form": "WWWDWLLWWW",
@@ -798,7 +588,7 @@
    },
    "h2hPlayed": 3,
    "pick": "H",
-   "margin": 3,
+   "margin": 3.3,
    "xg": [
     1.75,
     2.1
@@ -808,16 +598,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 2.5,
+    "margin": 2.25,
     "pts": [
-     6.5,
+     6.25,
      4
     ],
     "br": [
      {
       "form": 3,
       "venueForm": 4,
-      "position": 1,
+      "position": 0.5,
       "h2h": 1,
       "home": 3
      },
@@ -829,7 +619,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.058Z"
+   "madeAt": "2026-11-29T14:17:01.975Z"
   },
   {
    "id": "s-2foz43pp8azp1tpzckjtgmec4",
@@ -839,10 +629,10 @@
    "home": {
     "id": "heart-of-midlothian",
     "name": "Heart of Midlothian",
-    "pts": 15,
+    "pts": 16.5,
     "br": {
-     "form": 5,
-     "venueForm": 8,
+     "form": 6,
+     "venueForm": 8.5,
      "position": 0,
      "h2h": 2
     },
@@ -855,11 +645,11 @@
    "away": {
     "id": "celtic",
     "name": "Celtic",
-    "pts": 21,
+    "pts": 23.2,
     "br": {
-     "form": 7,
+     "form": 7.5,
      "venueForm": 8,
-     "position": 2,
+     "position": 3.7,
      "h2h": 4
     },
     "form": "WWLWWWDLWW",
@@ -870,7 +660,7 @@
    },
    "h2hPlayed": 7,
    "pick": "A",
-   "margin": 6,
+   "margin": 6.7,
    "xg": [
     1.8,
     2
@@ -879,11 +669,11 @@
    "over": true,
    "thin": false,
    "tuned": {
-    "pick": "H",
-    "margin": 1,
+    "pick": "A",
+    "margin": 0.75,
     "pts": [
      5,
-     4
+     5.75
     ],
     "br": [
      {
@@ -896,12 +686,12 @@
      {
       "form": 3,
       "venueForm": 4,
-      "position": 2,
+      "position": 5.5,
       "h2h": 4
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.058Z"
+   "madeAt": "2026-11-29T14:17:01.975Z"
   },
   {
    "id": "s-85r1f21n2z3fl4jjgg6xct3bo",
@@ -911,10 +701,10 @@
    "home": {
     "id": "deportivo-de-la-coruna",
     "name": "Deportivo de A Coruña",
-    "pts": 4,
+    "pts": 7.5,
     "br": {
-     "form": 2,
-     "venueForm": 2,
+     "form": 4,
+     "venueForm": 3.5,
      "position": 0,
      "h2h": 0
     },
@@ -927,11 +717,11 @@
    "away": {
     "id": "barcelona",
     "name": "Barcelona",
-    "pts": 28,
+    "pts": 24,
     "br": {
      "form": 9,
      "venueForm": 8,
-     "position": 11,
+     "position": 7,
      "h2h": 0
     },
     "form": "WWWWWWLWWW",
@@ -942,7 +732,7 @@
    },
    "h2hPlayed": 0,
    "pick": "A",
-   "margin": 24,
+   "margin": 16.5,
    "xg": [
     1.2,
     2.65
@@ -952,10 +742,10 @@
    "thin": false,
    "tuned": {
     "pick": "A",
-    "margin": 5.5,
+    "margin": 5.25,
     "pts": [
      4,
-     9.5
+     9.25
     ],
     "br": [
      {
@@ -968,12 +758,12 @@
      {
       "form": 4,
       "venueForm": 5,
-      "position": 11,
+      "position": 10.5,
       "h2h": 0
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.058Z"
+   "madeAt": "2026-11-29T14:17:01.976Z"
   },
   {
    "id": "s-4y511icl4rh1gdodgh8yfyuj8",
@@ -983,9 +773,9 @@
    "home": {
     "id": "arsenal",
     "name": "Arsenal",
-    "pts": 20,
+    "pts": 20.5,
     "br": {
-     "form": 8,
+     "form": 8.5,
      "venueForm": 9,
      "position": 2,
      "h2h": 1
@@ -999,10 +789,10 @@
    "away": {
     "id": "manchester-city",
     "name": "Manchester City",
-    "pts": 12,
+    "pts": 14,
     "br": {
-     "form": 6,
-     "venueForm": 5,
+     "form": 6.5,
+     "venueForm": 6.5,
      "position": 0,
      "h2h": 1
     },
@@ -1014,7 +804,7 @@
    },
    "h2hPlayed": 3,
    "pick": "H",
-   "margin": 8,
+   "margin": 6.5,
    "xg": [
     1.35,
     1.35
@@ -1024,16 +814,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 7,
+    "margin": 7.5,
     "pts": [
-     8,
+     8.5,
      1
     ],
     "br": [
      {
       "form": 4,
       "venueForm": 5,
-      "position": 2,
+      "position": 3,
       "h2h": 1,
       "home": 3
      },
@@ -1045,7 +835,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.058Z"
+   "madeAt": "2026-11-29T14:17:01.976Z"
   },
   {
    "id": "s-5v73xhm6ojqmwezy25cvz19n8",
@@ -1055,10 +845,10 @@
    "home": {
     "id": "hoffenheim",
     "name": "Hoffenheim",
-    "pts": 10,
+    "pts": 11,
     "br": {
      "form": 4,
-     "venueForm": 5,
+     "venueForm": 6,
      "position": 0,
      "h2h": 1
     },
@@ -1071,11 +861,11 @@
    "away": {
     "id": "augsburg",
     "name": "Augsburg",
-    "pts": 7,
+    "pts": 8,
     "br": {
-     "form": 3,
-     "venueForm": 3,
-     "position": 1,
+     "form": 4.5,
+     "venueForm": 3.5,
+     "position": 0,
      "h2h": 0
     },
     "form": "WWDLDLDLLW",
@@ -1096,10 +886,10 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 4.5,
+    "margin": 5,
     "pts": [
      6,
-     1.5
+     1
     ],
     "br": [
      {
@@ -1112,12 +902,12 @@
      {
       "form": 1,
       "venueForm": 1,
-      "position": 1,
+      "position": 0,
       "h2h": 0
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.058Z"
+   "madeAt": "2026-11-29T14:17:01.976Z"
   },
   {
    "id": "s-7wlcxwc6oa977cs1p6pdpgdn8",
@@ -1127,11 +917,11 @@
    "home": {
     "id": "roma",
     "name": "Roma",
-    "pts": 27,
+    "pts": 25.2,
     "br": {
-     "form": 7,
-     "venueForm": 8,
-     "position": 11,
+     "form": 8.5,
+     "venueForm": 9,
+     "position": 6.7,
      "h2h": 1
     },
     "form": "WWDDWDWWWW",
@@ -1143,10 +933,10 @@
    "away": {
     "id": "monza",
     "name": "Monza",
-    "pts": 4,
+    "pts": 5,
     "br": {
-     "form": 3,
-     "venueForm": 1,
+     "form": 3.5,
+     "venueForm": 1.5,
      "position": 0,
      "h2h": 0
     },
@@ -1158,7 +948,7 @@
    },
    "h2hPlayed": 1,
    "pick": "H",
-   "margin": 23,
+   "margin": 20.2,
    "xg": [
     2.3,
     1.4
@@ -1168,16 +958,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 11.5,
+    "margin": 11,
     "pts": [
-     12.5,
+     12,
      1
     ],
     "br": [
      {
       "form": 4,
       "venueForm": 4,
-      "position": 11,
+      "position": 10,
       "h2h": 1,
       "home": 3
      },
@@ -1191,9 +981,9 @@
    },
    "banker": {
     "side": "H",
-    "gap": 11.5
+    "gap": 11
    },
-   "madeAt": "2026-11-29T07:26:48.058Z"
+   "madeAt": "2026-11-29T14:17:01.976Z"
   },
   {
    "id": "s-85fnbl36hquwode1zd712eb6c",
@@ -1203,10 +993,10 @@
    "home": {
     "id": "celta-vigo",
     "name": "Celta Vigo",
-    "pts": 7,
+    "pts": 11.5,
     "br": {
-     "form": 2,
-     "venueForm": 4,
+     "form": 5,
+     "venueForm": 5.5,
      "position": 0,
      "h2h": 1
     },
@@ -1219,11 +1009,11 @@
    "away": {
     "id": "villarreal",
     "name": "Villarreal",
-    "pts": 12,
+    "pts": 10.2,
     "br": {
-     "form": 4,
-     "venueForm": 2,
-     "position": 5,
+     "form": 4.5,
+     "venueForm": 4,
+     "position": 0.7,
      "h2h": 1
     },
     "form": "LLWWLDWLWL",
@@ -1233,8 +1023,8 @@
     "ga": 1.3
    },
    "h2hPlayed": 3,
-   "pick": "A",
-   "margin": 5,
+   "pick": "H",
+   "margin": 1.3,
    "xg": [
     1.15,
     1.15
@@ -1243,11 +1033,11 @@
    "over": false,
    "thin": false,
    "tuned": {
-    "pick": "A",
-    "margin": 0.5,
+    "pick": "H",
+    "margin": 1.5,
     "pts": [
      4,
-     4.5
+     2.5
     ],
     "br": [
      {
@@ -1260,12 +1050,12 @@
      {
       "form": 2,
       "venueForm": 2,
-      "position": 5,
+      "position": 1,
       "h2h": 1
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.058Z"
+   "madeAt": "2026-11-29T14:17:01.976Z"
   },
   {
    "id": "s-47yejonkx20xff2rf7yq8o6c4",
@@ -1275,11 +1065,11 @@
    "home": {
     "id": "bwt8yfk8rkcwiwyr0mopd7wqd",
     "name": "Gil Vicente",
-    "pts": 20,
+    "pts": 16.8,
     "br": {
-     "form": 4,
-     "venueForm": 4,
-     "position": 11,
+     "form": 5.5,
+     "venueForm": 5,
+     "position": 5.3,
      "h2h": 1
     },
     "form": "WDLLDWWLDW",
@@ -1291,10 +1081,10 @@
    "away": {
     "id": "22mo7qbsnyi8wtucpvhgvhw2q",
     "name": "Estoril",
-    "pts": 3,
+    "pts": 5,
     "br": {
-     "form": 0,
-     "venueForm": 1,
+     "form": 1,
+     "venueForm": 2,
      "position": 0,
      "h2h": 2
     },
@@ -1306,7 +1096,7 @@
    },
    "h2hPlayed": 3,
    "pick": "H",
-   "margin": 17,
+   "margin": 11.8,
    "xg": [
     1.4,
     0.65
@@ -1316,16 +1106,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 11.5,
+    "margin": 10,
     "pts": [
-     11.5,
+     10,
      0
     ],
     "br": [
      {
       "form": 3,
       "venueForm": 1,
-      "position": 11,
+      "position": 8,
       "h2h": 1,
       "home": 3
      },
@@ -1339,9 +1129,9 @@
    },
    "banker": {
     "side": "H",
-    "gap": 11.5
+    "gap": 10
    },
-   "madeAt": "2026-11-29T07:26:48.059Z"
+   "madeAt": "2026-11-29T14:17:01.977Z"
   },
   {
    "id": "s-5ullru99uf2jsniy3l7fpoxsk",
@@ -1351,11 +1141,11 @@
    "home": {
     "id": "borussia-dortmund",
     "name": "Borussia Dortmund",
-    "pts": 21,
+    "pts": 20.7,
     "br": {
-     "form": 7,
-     "venueForm": 8,
-     "position": 4,
+     "form": 8.5,
+     "venueForm": 8.5,
+     "position": 1.7,
      "h2h": 2
     },
     "form": "WWWWDDWDWW",
@@ -1367,10 +1157,10 @@
    "away": {
     "id": "bayer-leverkusen",
     "name": "Bayer 04 Leverkusen",
-    "pts": 12,
+    "pts": 14,
     "br": {
-     "form": 6,
-     "venueForm": 4,
+     "form": 6.5,
+     "venueForm": 5.5,
      "position": 0,
      "h2h": 2
     },
@@ -1382,7 +1172,7 @@
    },
    "h2hPlayed": 4,
    "pick": "H",
-   "margin": 9,
+   "margin": 6.7,
    "xg": [
     1.7,
     1.55
@@ -1392,16 +1182,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 5,
+    "margin": 4.25,
     "pts": [
-     8,
+     7.25,
      3
     ],
     "br": [
      {
       "form": 3,
       "venueForm": 4,
-      "position": 4,
+      "position": 2.5,
       "h2h": 2,
       "home": 3
      },
@@ -1413,7 +1203,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.059Z"
+   "madeAt": "2026-11-29T14:17:01.977Z"
   },
   {
    "id": "s-7vchenc2hzyot3fxw6ni81ses",
@@ -1423,11 +1213,11 @@
    "home": {
     "id": "como",
     "name": "Como",
-    "pts": 18,
+    "pts": 19.2,
     "br": {
-     "form": 7,
-     "venueForm": 7,
-     "position": 2,
+     "form": 7.5,
+     "venueForm": 8,
+     "position": 1.7,
      "h2h": 2
     },
     "form": "WWLDWWWWLW",
@@ -1439,10 +1229,10 @@
    "away": {
     "id": "juventus",
     "name": "Juventus",
-    "pts": 9,
+    "pts": 12.5,
     "br": {
-     "form": 4,
-     "venueForm": 4,
+     "form": 5.5,
+     "venueForm": 6,
      "position": 0,
      "h2h": 1
     },
@@ -1454,7 +1244,7 @@
    },
    "h2hPlayed": 3,
    "pick": "H",
-   "margin": 9,
+   "margin": 6.7,
    "xg": [
     1.45,
     1.2
@@ -1464,16 +1254,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 5,
+    "margin": 5.25,
     "pts": [
-     8,
+     8.25,
      3
     ],
     "br": [
      {
       "form": 4,
       "venueForm": 4,
-      "position": 2,
+      "position": 2.5,
       "h2h": 2,
       "home": 3
      },
@@ -1485,7 +1275,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.059Z"
+   "madeAt": "2026-11-29T14:17:01.977Z"
   },
   {
    "id": "s-87nxaklkl2792bg2dubasrhn8",
@@ -1495,11 +1285,11 @@
    "home": {
     "id": "real-sociedad",
     "name": "Real Sociedad",
-    "pts": 16,
+    "pts": 15,
     "br": {
-     "form": 6,
-     "venueForm": 4,
-     "position": 4,
+     "form": 6.5,
+     "venueForm": 5.5,
+     "position": 1,
      "h2h": 2
     },
     "form": "DWLWWWWLWL",
@@ -1511,10 +1301,10 @@
    "away": {
     "id": "sevilla",
     "name": "Sevilla",
-    "pts": 8,
+    "pts": 11,
     "br": {
-     "form": 3,
-     "venueForm": 3,
+     "form": 5,
+     "venueForm": 4,
      "position": 0,
      "h2h": 2
     },
@@ -1526,7 +1316,7 @@
    },
    "h2hPlayed": 4,
    "pick": "H",
-   "margin": 8,
+   "margin": 4,
    "xg": [
     1.75,
     1.45
@@ -1536,16 +1326,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 7,
+    "margin": 5.75,
     "pts": [
-     8,
+     6.75,
      1
     ],
     "br": [
      {
       "form": 3,
       "venueForm": 3,
-      "position": 4,
+      "position": 1.5,
       "h2h": 2,
       "home": 3
      },
@@ -1557,7 +1347,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.059Z"
+   "madeAt": "2026-11-29T14:17:01.977Z"
   },
   {
    "id": "s-48wbpo38o1fuwlqq3vfimauc4",
@@ -1567,11 +1357,11 @@
    "home": {
     "id": "fc-porto",
     "name": "Porto",
-    "pts": 22,
+    "pts": 23.5,
     "br": {
      "form": 10,
-     "venueForm": 9,
-     "position": 2,
+     "venueForm": 9.5,
+     "position": 3,
      "h2h": 1
     },
     "form": "WWWWWWWWWW",
@@ -1583,10 +1373,10 @@
    "away": {
     "id": "sporting-lisbon",
     "name": "Sporting CP",
-    "pts": 13,
+    "pts": 16,
     "br": {
-     "form": 7,
-     "venueForm": 6,
+     "form": 8,
+     "venueForm": 8,
      "position": 0,
      "h2h": 0
     },
@@ -1598,7 +1388,7 @@
    },
    "h2hPlayed": 3,
    "pick": "H",
-   "margin": 9,
+   "margin": 7.5,
    "xg": [
     1.7,
     1.35
@@ -1608,16 +1398,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 6,
+    "margin": 7.25,
     "pts": [
-     9,
+     10.25,
      3
     ],
     "br": [
      {
       "form": 5,
       "venueForm": 5,
-      "position": 2,
+      "position": 4.5,
       "h2h": 1,
       "home": 3
      },
@@ -1629,7 +1419,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.059Z"
+   "madeAt": "2026-11-29T14:17:01.977Z"
   },
   {
    "id": "s-7wa42fo5j4i1houlskj8vw9as",
@@ -1639,10 +1429,10 @@
    "home": {
     "id": "lecce",
     "name": "Lecce",
-    "pts": 5,
+    "pts": 6,
     "br": {
-     "form": 2,
-     "venueForm": 3,
+     "form": 2.5,
+     "venueForm": 3.5,
      "position": 0,
      "h2h": 0
     },
@@ -1655,11 +1445,11 @@
    "away": {
     "id": "atalanta",
     "name": "Atalanta",
-    "pts": 10,
+    "pts": 11.7,
     "br": {
-     "form": 2,
-     "venueForm": 3,
-     "position": 3,
+     "form": 3.5,
+     "venueForm": 4.5,
+     "position": 1.7,
      "h2h": 2
     },
     "form": "LLLWLDDLWD",
@@ -1670,7 +1460,7 @@
    },
    "h2hPlayed": 3,
    "pick": "A",
-   "margin": 5,
+   "margin": 5.7,
    "xg": [
     1.65,
     1.95
@@ -1680,10 +1470,10 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 0.5,
+    "margin": 0.75,
     "pts": [
      3,
-     2.5
+     2.25
     ],
     "br": [
      {
@@ -1696,12 +1486,12 @@
      {
       "form": 1,
       "venueForm": 1,
-      "position": 3,
+      "position": 2.5,
       "h2h": 2
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.059Z"
+   "madeAt": "2026-11-29T14:17:01.980Z"
   },
   {
    "id": "s-7v1indse0cqvt4pdx8grfe3v8",
@@ -1711,10 +1501,10 @@
    "home": {
     "id": "cagliari",
     "name": "Cagliari",
-    "pts": 10,
+    "pts": 11,
     "br": {
-     "form": 4,
-     "venueForm": 5,
+     "form": 4.5,
+     "venueForm": 5.5,
      "position": 0,
      "h2h": 1
     },
@@ -1727,11 +1517,11 @@
    "away": {
     "id": "milan",
     "name": "AC Milan",
-    "pts": 19,
+    "pts": 18.7,
     "br": {
-     "form": 6,
-     "venueForm": 5,
-     "position": 7,
+     "form": 7.5,
+     "venueForm": 6.5,
+     "position": 3.7,
      "h2h": 1
     },
     "form": "DDWDWWLWWW",
@@ -1742,7 +1532,7 @@
    },
    "h2hPlayed": 4,
    "pick": "A",
-   "margin": 9,
+   "margin": 7.7,
    "xg": [
     1.1,
     2
@@ -1752,10 +1542,10 @@
    "thin": false,
    "tuned": {
     "pick": "A",
-    "margin": 3.5,
+    "margin": 2.75,
     "pts": [
      4,
-     7.5
+     6.75
     ],
     "br": [
      {
@@ -1768,12 +1558,12 @@
      {
       "form": 4,
       "venueForm": 2,
-      "position": 7,
+      "position": 5.5,
       "h2h": 1
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.059Z"
+   "madeAt": "2026-11-29T14:17:01.980Z"
   },
   {
    "id": "s-86dwa9xjz32hxan7cmjerzb4k",
@@ -1783,11 +1573,11 @@
    "home": {
     "id": "espanyol",
     "name": "Espanyol",
-    "pts": 14,
+    "pts": 11.5,
     "br": {
-     "form": 3,
-     "venueForm": 2,
-     "position": 7,
+     "form": 4.5,
+     "venueForm": 4,
+     "position": 1,
      "h2h": 2
     },
     "form": "DWLLDLLWDW",
@@ -1799,10 +1589,10 @@
    "away": {
     "id": "getafe",
     "name": "Getafe",
-    "pts": 5,
+    "pts": 7,
     "br": {
-     "form": 2,
-     "venueForm": 1,
+     "form": 3.5,
+     "venueForm": 1.5,
      "position": 0,
      "h2h": 2
     },
@@ -1814,7 +1604,7 @@
    },
    "h2hPlayed": 4,
    "pick": "H",
-   "margin": 9,
+   "margin": 4.5,
    "xg": [
     1.3,
     0.85
@@ -1824,16 +1614,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 7.5,
+    "margin": 4.75,
     "pts": [
-     8.5,
+     5.75,
      1
     ],
     "br": [
      {
       "form": 2,
       "venueForm": 0,
-      "position": 7,
+      "position": 1.5,
       "h2h": 2,
       "home": 3
      },
@@ -1845,7 +1635,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.059Z"
+   "madeAt": "2026-11-29T14:17:01.980Z"
   },
   {
    "id": "s-47n0lqzg9l0frgilc5pet82z8",
@@ -1855,10 +1645,10 @@
    "home": {
     "id": "ewsf6evtguu9j7k6js4tlgl89",
     "name": "Casa Pia",
-    "pts": 5,
+    "pts": 7,
     "br": {
-     "form": 2,
-     "venueForm": 1,
+     "form": 3,
+     "venueForm": 2,
      "position": 0,
      "h2h": 2
     },
@@ -1871,11 +1661,11 @@
    "away": {
     "id": "sporting-braga",
     "name": "Sporting Braga",
-    "pts": 19,
+    "pts": 16,
     "br": {
-     "form": 5,
-     "venueForm": 4,
-     "position": 8,
+     "form": 5.5,
+     "venueForm": 5.5,
+     "position": 3,
      "h2h": 2
     },
     "form": "WWLWDLLLWW",
@@ -1886,7 +1676,7 @@
    },
    "h2hPlayed": 4,
    "pick": "A",
-   "margin": 14,
+   "margin": 9,
    "xg": [
     0.75,
     1.5
@@ -1895,11 +1685,11 @@
    "over": false,
    "thin": false,
    "tuned": {
-    "pick": "A",
-    "margin": 1,
+    "pick": "H",
+    "margin": 0.75,
     "pts": [
      5,
-     6
+     4.25
     ],
     "br": [
      {
@@ -1912,12 +1702,12 @@
      {
       "form": 2,
       "venueForm": 2,
-      "position": 8,
+      "position": 4.5,
       "h2h": 2
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.059Z"
+   "madeAt": "2026-11-29T14:17:01.980Z"
   },
   {
    "id": "s-497o9do22cfu6u8inymfbd5w4",
@@ -1927,11 +1717,11 @@
    "home": {
     "id": "benfica",
     "name": "Benfica",
-    "pts": 27,
+    "pts": 24.5,
     "br": {
      "form": 9,
-     "venueForm": 7,
-     "position": 9,
+     "venueForm": 8.5,
+     "position": 5,
      "h2h": 2
     },
     "form": "WWWWWLWWWW",
@@ -1943,10 +1733,10 @@
    "away": {
     "id": "5c0sf1eaipcxvdw9o22of2jdp",
     "name": "Famalicão",
-    "pts": 6,
+    "pts": 10,
     "br": {
-     "form": 3,
-     "venueForm": 3,
+     "form": 4.5,
+     "venueForm": 5.5,
      "position": 0,
      "h2h": 0
     },
@@ -1958,7 +1748,7 @@
    },
    "h2hPlayed": 3,
    "pick": "H",
-   "margin": 21,
+   "margin": 14.5,
    "xg": [
     2.05,
     1.1
@@ -1968,16 +1758,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 8.5,
+    "margin": 7.75,
     "pts": [
-     11.5,
+     10.75,
      3
     ],
     "br": [
      {
       "form": 4,
       "venueForm": 4,
-      "position": 9,
+      "position": 7.5,
       "h2h": 2,
       "home": 3
      },
@@ -1989,11 +1779,7 @@
      }
     ]
    },
-   "banker": {
-    "side": "H",
-    "gap": 8.5
-   },
-   "madeAt": "2026-11-29T07:26:48.059Z"
+   "madeAt": "2026-11-29T14:17:01.980Z"
   },
   {
    "id": "s-2barnoy58womc9pxw3jh8qkgk",
@@ -2003,11 +1789,11 @@
    "home": {
     "id": "leyton-orient",
     "name": "Leyton Orient",
-    "pts": 21,
+    "pts": 14.3,
     "br": {
-     "form": 5,
-     "venueForm": 4,
-     "position": 11,
+     "form": 5.5,
+     "venueForm": 4.5,
+     "position": 3.3,
      "h2h": 1
     },
     "form": "LWLDWLLWWW",
@@ -2019,10 +1805,10 @@
    "away": {
     "id": "peterborough-united",
     "name": "Peterborough United",
-    "pts": 5,
+    "pts": 7.5,
     "br": {
-     "form": 2,
-     "venueForm": 2,
+     "form": 3.5,
+     "venueForm": 3,
      "position": 0,
      "h2h": 1
     },
@@ -2034,7 +1820,7 @@
    },
    "h2hPlayed": 3,
    "pick": "H",
-   "margin": 16,
+   "margin": 6.8,
    "xg": [
     1.55,
     1.05
@@ -2044,16 +1830,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 10.5,
+    "margin": 7.5,
     "pts": [
-     11.5,
+     8.5,
      1
     ],
     "br": [
      {
       "form": 3,
       "venueForm": 4,
-      "position": 11,
+      "position": 5,
       "h2h": 1,
       "home": 3
      },
@@ -2065,11 +1851,7 @@
      }
     ]
    },
-   "banker": {
-    "side": "H",
-    "gap": 10.5
-   },
-   "madeAt": "2026-11-29T07:26:48.060Z"
+   "madeAt": "2026-11-29T14:17:01.980Z"
   },
   {
    "id": "s-12hgjijheo2204kmfto48hgk4",
@@ -2079,11 +1861,11 @@
    "home": {
     "id": "1e0ypoakip3j8mypq2ltkk3w",
     "name": "Harborough Town",
-    "pts": 6,
+    "pts": 8.7,
     "br": {
-     "form": 1,
-     "venueForm": 4,
-     "position": 1,
+     "form": 3,
+     "venueForm": 5,
+     "position": 0.7,
      "h2h": 0
     },
     "form": "LDLWDLDDLL",
@@ -2095,9 +1877,9 @@
    "away": {
     "id": "7kti8xufzgpomf98040szjwig",
     "name": "Radcliffe",
-    "pts": 5,
+    "pts": 5.5,
     "br": {
-     "form": 3,
+     "form": 3.5,
      "venueForm": 2,
      "position": 0,
      "h2h": 0
@@ -2109,8 +1891,8 @@
     "ga": 2.2
    },
    "h2hPlayed": 0,
-   "pick": "D",
-   "margin": 1,
+   "pick": "H",
+   "margin": 3.2,
    "xg": [
     1.4,
     1.5
@@ -2141,7 +1923,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.061Z"
+   "madeAt": "2026-11-29T14:17:01.982Z"
   },
   {
    "id": "s-13qhhv0uym1oeb9po4bp801zo",
@@ -2151,11 +1933,11 @@
    "home": {
     "id": "94hvwr1tqq3o6yp6ex4dhnsb0",
     "name": "Marine",
-    "pts": 12,
+    "pts": 12.8,
     "br": {
-     "form": 5,
-     "venueForm": 4,
-     "position": 2,
+     "form": 6.5,
+     "venueForm": 5,
+     "position": 0.3,
      "h2h": 1
     },
     "form": "WWWDLLWDWD",
@@ -2167,10 +1949,10 @@
    "away": {
     "id": "ak5dt76kb6ops1gue1xtxqspg",
     "name": "Bedford Town",
-    "pts": 5,
+    "pts": 7,
     "br": {
-     "form": 2,
-     "venueForm": 3,
+     "form": 3,
+     "venueForm": 4,
      "position": 0,
      "h2h": 0
     },
@@ -2182,7 +1964,7 @@
    },
    "h2hPlayed": 2,
    "pick": "H",
-   "margin": 7,
+   "margin": 5.8,
    "xg": [
     1.75,
     1.05
@@ -2192,16 +1974,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 6,
+    "margin": 5.25,
     "pts": [
-     6,
+     5.25,
      0
     ],
     "br": [
      {
       "form": 2,
       "venueForm": 3,
-      "position": 2,
+      "position": 0.5,
       "h2h": 1,
       "home": 3
      },
@@ -2213,7 +1995,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.061Z"
+   "madeAt": "2026-11-29T14:17:01.982Z"
   },
   {
    "id": "s-29d9xjl33379jfyafagretqms",
@@ -2223,10 +2005,10 @@
    "home": {
     "id": "barnsley",
     "name": "Barnsley",
-    "pts": 1,
+    "pts": 3.5,
     "br": {
-     "form": 0,
-     "venueForm": 1,
+     "form": 1,
+     "venueForm": 2.5,
      "position": 0,
      "h2h": 0
     },
@@ -2239,11 +2021,11 @@
    "away": {
     "id": "wycombe-wanderers",
     "name": "Wycombe Wanderers",
-    "pts": 16,
+    "pts": 15.7,
     "br": {
-     "form": 3,
-     "venueForm": 2,
-     "position": 9,
+     "form": 5.5,
+     "venueForm": 4.5,
+     "position": 3.7,
      "h2h": 2
     },
     "form": "WDLWDDWLDD",
@@ -2254,7 +2036,7 @@
    },
    "h2hPlayed": 3,
    "pick": "A",
-   "margin": 15,
+   "margin": 12.2,
    "xg": [
     1.2,
     1.85
@@ -2264,10 +2046,10 @@
    "thin": false,
    "tuned": {
     "pick": "A",
-    "margin": 2.5,
+    "margin": 0.75,
     "pts": [
      3,
-     5.5
+     3.75
     ],
     "br": [
      {
@@ -2280,12 +2062,12 @@
      {
       "form": 1,
       "venueForm": 1,
-      "position": 9,
+      "position": 5.5,
       "h2h": 2
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.060Z"
+   "madeAt": "2026-11-29T14:17:01.980Z"
   },
   {
    "id": "s-29ozdqhswbvrtan5flybs11jo",
@@ -2295,10 +2077,10 @@
    "home": {
     "id": "blackpool",
     "name": "Blackpool",
-    "pts": 5,
+    "pts": 8,
     "br": {
-     "form": 1,
-     "venueForm": 4,
+     "form": 2.5,
+     "venueForm": 5.5,
      "position": 0,
      "h2h": 0
     },
@@ -2311,11 +2093,11 @@
    "away": {
     "id": "luton-town",
     "name": "Luton Town",
-    "pts": 29,
+    "pts": 19.2,
     "br": {
-     "form": 6,
-     "venueForm": 6,
-     "position": 16,
+     "form": 7,
+     "venueForm": 6.5,
+     "position": 4.7,
      "h2h": 1
     },
     "form": "LWLWWWWDWD",
@@ -2326,7 +2108,7 @@
    },
    "h2hPlayed": 2,
    "pick": "A",
-   "margin": 24,
+   "margin": 11.2,
    "xg": [
     0.95,
     1.75
@@ -2336,10 +2118,10 @@
    "thin": false,
    "tuned": {
     "pick": "A",
-    "margin": 8,
+    "margin": 3.5,
     "pts": [
      3,
-     11
+     6.5
     ],
     "br": [
      {
@@ -2352,16 +2134,12 @@
      {
       "form": 3,
       "venueForm": 3,
-      "position": 16,
+      "position": 7,
       "h2h": 1
      }
     ]
    },
-   "banker": {
-    "side": "A",
-    "gap": 8
-   },
-   "madeAt": "2026-11-29T07:26:48.060Z"
+   "madeAt": "2026-11-29T14:17:01.980Z"
   },
   {
    "id": "s-2a0i1v2dqioxe8ftupk34b09g",
@@ -2371,11 +2149,11 @@
    "home": {
     "id": "bradford-city",
     "name": "Bradford City",
-    "pts": 14,
+    "pts": 13.8,
     "br": {
-     "form": 3,
-     "venueForm": 4,
-     "position": 6,
+     "form": 6,
+     "venueForm": 5.5,
+     "position": 1.3,
      "h2h": 1
     },
     "form": "WDDWDDLDWD",
@@ -2387,10 +2165,10 @@
    "away": {
     "id": "milton-keynes-dons",
     "name": "MK Dons",
-    "pts": 7,
+    "pts": 11.5,
     "br": {
-     "form": 5,
-     "venueForm": 2,
+     "form": 6.5,
+     "venueForm": 5,
      "position": 0,
      "h2h": 0
     },
@@ -2402,7 +2180,7 @@
    },
    "h2hPlayed": 1,
    "pick": "H",
-   "margin": 7,
+   "margin": 2.3,
    "xg": [
     1.2,
     1.45
@@ -2412,16 +2190,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 4,
+    "margin": 2,
     "pts": [
-     7,
+     5,
      3
     ],
     "br": [
      {
       "form": 1,
       "venueForm": 2,
-      "position": 6,
+      "position": 2,
       "h2h": 1,
       "home": 3
      },
@@ -2433,7 +2211,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.060Z"
+   "madeAt": "2026-11-29T14:17:01.980Z"
   },
   {
    "id": "s-2ac1lpdky29yjj3tln50yk4k4",
@@ -2443,11 +2221,11 @@
    "home": {
     "id": "burton-albion",
     "name": "Burton Albion",
-    "pts": 9,
+    "pts": 11.2,
     "br": {
-     "form": 3,
-     "venueForm": 3,
-     "position": 2,
+     "form": 4,
+     "venueForm": 5.5,
+     "position": 0.7,
      "h2h": 1
     },
     "form": "WLLDDWLLLW",
@@ -2459,10 +2237,10 @@
    "away": {
     "id": "wigan-athletic",
     "name": "Wigan Athletic",
-    "pts": 7,
+    "pts": 9,
     "br": {
-     "form": 4,
-     "venueForm": 1,
+     "form": 5,
+     "venueForm": 2,
      "position": 0,
      "h2h": 2
     },
@@ -2474,7 +2252,7 @@
    },
    "h2hPlayed": 4,
    "pick": "H",
-   "margin": 2,
+   "margin": 2.2,
    "xg": [
     1.25,
     1.4
@@ -2484,16 +2262,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 3,
+    "margin": 2.5,
     "pts": [
-     6,
+     5.5,
      3
     ],
     "br": [
      {
       "form": 2,
       "venueForm": 1,
-      "position": 2,
+      "position": 1,
       "h2h": 1,
       "home": 3
      },
@@ -2505,7 +2283,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.060Z"
+   "madeAt": "2026-11-29T14:17:01.980Z"
   },
   {
    "id": "s-2anjpx102mxhopo1eo8pvhxck",
@@ -2515,10 +2293,10 @@
    "home": {
     "id": "cambridge-united",
     "name": "Cambridge United",
-    "pts": 7,
+    "pts": 10,
     "br": {
-     "form": 3,
-     "venueForm": 4,
+     "form": 5,
+     "venueForm": 5,
      "position": 0,
      "h2h": 0
     },
@@ -2531,11 +2309,11 @@
    "away": {
     "id": "leicester-city",
     "name": "Leicester City",
-    "pts": 11,
+    "pts": 13.2,
     "br": {
-     "form": 5,
-     "venueForm": 4,
-     "position": 2,
+     "form": 6.5,
+     "venueForm": 6,
+     "position": 0.7,
      "h2h": 0
     },
     "form": "DLWWLWDWDW",
@@ -2546,7 +2324,7 @@
    },
    "h2hPlayed": 0,
    "pick": "A",
-   "margin": 4,
+   "margin": 3.2,
    "xg": [
     1.1,
     1.65
@@ -2555,11 +2333,11 @@
    "over": true,
    "thin": false,
    "tuned": {
-    "pick": "D",
-    "margin": 0,
+    "pick": "H",
+    "margin": 0.5,
     "pts": [
      4,
-     4
+     3.5
     ],
     "br": [
      {
@@ -2572,12 +2350,12 @@
      {
       "form": 3,
       "venueForm": 2,
-      "position": 2,
+      "position": 1,
       "h2h": 0
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.060Z"
+   "madeAt": "2026-11-29T14:17:01.981Z"
   },
   {
    "id": "s-2az34gl4eveua9co8zoq0yxhw",
@@ -2587,11 +2365,11 @@
    "home": {
     "id": "huddersfield-town",
     "name": "Huddersfield Town",
-    "pts": 23,
+    "pts": 18.7,
     "br": {
-     "form": 6,
-     "venueForm": 4,
-     "position": 11,
+     "form": 7,
+     "venueForm": 6,
+     "position": 3.7,
      "h2h": 2
     },
     "form": "LWDWWWWDLW",
@@ -2603,10 +2381,10 @@
    "away": {
     "id": "stevenage",
     "name": "Stevenage",
-    "pts": 7,
+    "pts": 10.5,
     "br": {
-     "form": 4,
-     "venueForm": 2,
+     "form": 5.5,
+     "venueForm": 4,
      "position": 0,
      "h2h": 1
     },
@@ -2618,7 +2396,7 @@
    },
    "h2hPlayed": 3,
    "pick": "H",
-   "margin": 16,
+   "margin": 8.2,
    "xg": [
     1.4,
     1
@@ -2628,16 +2406,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 10.5,
+    "margin": 7.75,
     "pts": [
-     11.5,
+     8.75,
      1
     ],
     "br": [
      {
       "form": 3,
       "venueForm": 2,
-      "position": 11,
+      "position": 5.5,
       "h2h": 2,
       "home": 3
      },
@@ -2649,11 +2427,7 @@
      }
     ]
    },
-   "banker": {
-    "side": "H",
-    "gap": 10.5
-   },
-   "madeAt": "2026-11-29T07:26:48.060Z"
+   "madeAt": "2026-11-29T14:17:01.981Z"
   },
   {
    "id": "s-2bm9oljeh4ums2tn94cub89p0",
@@ -2663,10 +2437,10 @@
    "home": {
     "id": "mansfield-town",
     "name": "Mansfield Town",
-    "pts": 9,
+    "pts": 14,
     "br": {
-     "form": 3,
-     "venueForm": 4,
+     "form": 5.5,
+     "venueForm": 6.5,
      "position": 0,
      "h2h": 2
     },
@@ -2679,11 +2453,11 @@
    "away": {
     "id": "stockport-county",
     "name": "Stockport County",
-    "pts": 26,
+    "pts": 18.5,
     "br": {
-     "form": 7,
-     "venueForm": 5,
-     "position": 13,
+     "form": 7.5,
+     "venueForm": 6,
+     "position": 4,
      "h2h": 1
     },
     "form": "WWWWDLWWWL",
@@ -2694,7 +2468,7 @@
    },
    "h2hPlayed": 3,
    "pick": "A",
-   "margin": 17,
+   "margin": 4.5,
    "xg": [
     1,
     1.3
@@ -2704,10 +2478,10 @@
    "thin": false,
    "tuned": {
     "pick": "A",
-    "margin": 5.5,
+    "margin": 2,
     "pts": [
      4,
-     9.5
+     6
     ],
     "br": [
      {
@@ -2720,12 +2494,12 @@
      {
       "form": 3,
       "venueForm": 2,
-      "position": 13,
+      "position": 6,
       "h2h": 1
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.060Z"
+   "madeAt": "2026-11-29T14:17:01.981Z"
   },
   {
    "id": "s-2bxrbz7xrwx4j32uqcru17cwk",
@@ -2735,10 +2509,10 @@
    "home": {
     "id": "notts-county",
     "name": "Notts County",
-    "pts": 5,
+    "pts": 8.5,
     "br": {
-     "form": 2,
-     "venueForm": 3,
+     "form": 3.5,
+     "venueForm": 5,
      "position": 0,
      "h2h": 0
     },
@@ -2751,11 +2525,11 @@
    "away": {
     "id": "afc-wimbledon",
     "name": "AFC Wimbledon",
-    "pts": 9,
+    "pts": 10.3,
     "br": {
-     "form": 2,
-     "venueForm": 2,
-     "position": 2,
+     "form": 3.5,
+     "venueForm": 2.5,
+     "position": 1.3,
      "h2h": 3
     },
     "form": "DDLLLDLWLW",
@@ -2766,7 +2540,7 @@
    },
    "h2hPlayed": 3,
    "pick": "A",
-   "margin": 4,
+   "margin": 1.8,
    "xg": [
     1.25,
     0.9
@@ -2797,7 +2571,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.060Z"
+   "madeAt": "2026-11-29T14:17:01.981Z"
   },
   {
    "id": "s-2c9b3huf27f2p7d8dskhk4ahg",
@@ -2807,11 +2581,11 @@
    "home": {
     "id": "oxford-united",
     "name": "Oxford United",
-    "pts": 16,
+    "pts": 19,
     "br": {
-     "form": 5,
-     "venueForm": 6,
-     "position": 2,
+     "form": 7.5,
+     "venueForm": 7.5,
+     "position": 1,
      "h2h": 3
     },
     "form": "DWDWDWDWWD",
@@ -2823,10 +2597,10 @@
    "away": {
     "id": "sheffield-wednesday",
     "name": "Sheffield Wednesday",
-    "pts": 8,
+    "pts": 11,
     "br": {
-     "form": 3,
-     "venueForm": 4,
+     "form": 5,
+     "venueForm": 5,
      "position": 0,
      "h2h": 1
     },
@@ -2848,16 +2622,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 5,
+    "margin": 4.75,
     "pts": [
-     7,
+     6.75,
      2
     ],
     "br": [
      {
       "form": 3,
       "venueForm": 4,
-      "position": 2,
+      "position": 1.5,
       "h2h": 3,
       "home": 3
      },
@@ -2869,7 +2643,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.060Z"
+   "madeAt": "2026-11-29T14:17:01.981Z"
   },
   {
    "id": "s-2ckef7bou7hzqtatgp0tcoftg",
@@ -2879,10 +2653,10 @@
    "home": {
     "id": "accrington-stanley",
     "name": "Accrington Stanley",
-    "pts": 8,
+    "pts": 14,
     "br": {
-     "form": 3,
-     "venueForm": 3,
+     "form": 6,
+     "venueForm": 6,
      "position": 0,
      "h2h": 2
     },
@@ -2895,11 +2669,11 @@
    "away": {
     "id": "crewe-alexandra",
     "name": "Crewe Alexandra",
-    "pts": 10,
+    "pts": 11,
     "br": {
-     "form": 3,
-     "venueForm": 2,
-     "position": 4,
+     "form": 5,
+     "venueForm": 4,
+     "position": 1,
      "h2h": 1
     },
     "form": "DWWWLLDDDL",
@@ -2909,8 +2683,8 @@
     "ga": 2
    },
    "h2hPlayed": 3,
-   "pick": "A",
-   "margin": 2,
+   "pick": "H",
+   "margin": 3,
    "xg": [
     1.85,
     1.35
@@ -2920,10 +2694,10 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 2,
+    "margin": 3.25,
     "pts": [
      4,
-     2
+     0.75
     ],
     "br": [
      {
@@ -2936,12 +2710,12 @@
      {
       "form": 0,
       "venueForm": 1,
-      "position": 4,
+      "position": 1.5,
       "h2h": 1
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.060Z"
+   "madeAt": "2026-11-29T14:17:01.981Z"
   },
   {
    "id": "s-2ckw6pnz871kubkqifq8u66tw",
@@ -2951,11 +2725,11 @@
    "home": {
     "id": "plymouth-argyle",
     "name": "Plymouth Argyle",
-    "pts": 20,
+    "pts": 12.7,
     "br": {
-     "form": 3,
-     "venueForm": 4,
-     "position": 13,
+     "form": 4,
+     "venueForm": 5,
+     "position": 3.7,
      "h2h": 0
     },
     "form": "LWWLLWDLLD",
@@ -2967,10 +2741,10 @@
    "away": {
     "id": "bromley",
     "name": "Bromley",
-    "pts": 4,
+    "pts": 5.5,
     "br": {
-     "form": 2,
-     "venueForm": 2,
+     "form": 3,
+     "venueForm": 2.5,
      "position": 0,
      "h2h": 0
     },
@@ -2982,7 +2756,7 @@
    },
    "h2hPlayed": 0,
    "pick": "H",
-   "margin": 16,
+   "margin": 7.2,
    "xg": [
     1.4,
     1.2
@@ -2992,16 +2766,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 9.5,
+    "margin": 5.75,
     "pts": [
-     10.5,
+     6.75,
      1
     ],
     "br": [
      {
       "form": 1,
       "venueForm": 1,
-      "position": 13,
+      "position": 5.5,
       "h2h": 0,
       "home": 3
      },
@@ -3013,11 +2787,7 @@
      }
     ]
    },
-   "banker": {
-    "side": "H",
-    "gap": 9.5
-   },
-   "madeAt": "2026-11-29T07:26:48.060Z"
+   "madeAt": "2026-11-29T14:17:01.981Z"
   },
   {
    "id": "s-2cwhtyw05zhlacd4nor8epi50",
@@ -3027,11 +2797,11 @@
    "home": {
     "id": "barnet",
     "name": "Barnet",
-    "pts": 32,
+    "pts": 19.2,
     "br": {
-     "form": 5,
-     "venueForm": 7,
-     "position": 20,
+     "form": 6.5,
+     "venueForm": 8,
+     "position": 4.7,
      "h2h": 0
     },
     "form": "WWWLDWDWDL",
@@ -3043,10 +2813,10 @@
    "away": {
     "id": "rotherham-united",
     "name": "Rotherham United",
-    "pts": 4,
+    "pts": 7,
     "br": {
-     "form": 2,
-     "venueForm": 2,
+     "form": 4,
+     "venueForm": 3,
      "position": 0,
      "h2h": 0
     },
@@ -3058,7 +2828,7 @@
    },
    "h2hPlayed": 0,
    "pick": "H",
-   "margin": 28,
+   "margin": 12.2,
    "xg": [
     1.6,
     1.3
@@ -3068,16 +2838,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 14,
+    "margin": 7.5,
     "pts": [
-     15,
+     8.5,
      1
     ],
     "br": [
      {
       "form": 2,
       "venueForm": 3,
-      "position": 20,
+      "position": 7,
       "h2h": 0,
       "home": 3
      },
@@ -3089,11 +2859,7 @@
      }
     ]
    },
-   "banker": {
-    "side": "H",
-    "gap": 14
-   },
-   "madeAt": "2026-11-29T07:26:48.060Z"
+   "madeAt": "2026-11-29T14:17:01.981Z"
   },
   {
    "id": "s-2d8cqjsi6fbqcm6ufd0v5x1ck",
@@ -3103,11 +2869,11 @@
    "home": {
     "id": "cheltenham-town",
     "name": "Cheltenham Town",
-    "pts": 19,
+    "pts": 11.5,
     "br": {
      "form": 4,
-     "venueForm": 5,
-     "position": 10,
+     "venueForm": 5.5,
+     "position": 2,
      "h2h": 0
     },
     "form": "WLLLWWLLLW",
@@ -3119,10 +2885,10 @@
    "away": {
     "id": "rochdale",
     "name": "Rochdale",
-    "pts": 5,
+    "pts": 7.5,
     "br": {
-     "form": 3,
-     "venueForm": 2,
+     "form": 4,
+     "venueForm": 3.5,
      "position": 0,
      "h2h": 0
     },
@@ -3134,7 +2900,7 @@
    },
    "h2hPlayed": 0,
    "pick": "H",
-   "margin": 14,
+   "margin": 4,
    "xg": [
     1.65,
     1.65
@@ -3144,16 +2910,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 9,
+    "margin": 5.5,
     "pts": [
-     10,
+     6.5,
      1
     ],
     "br": [
      {
       "form": 2,
       "venueForm": 3,
-      "position": 10,
+      "position": 3,
       "h2h": 0,
       "home": 3
      },
@@ -3165,11 +2931,7 @@
      }
     ]
    },
-   "banker": {
-    "side": "H",
-    "gap": 9
-   },
-   "madeAt": "2026-11-29T07:26:48.060Z"
+   "madeAt": "2026-11-29T14:17:01.981Z"
   },
   {
    "id": "s-2dkeljrhsbh2r020jivycjod0",
@@ -3179,11 +2941,11 @@
    "home": {
     "id": "chesterfield",
     "name": "Chesterfield",
-    "pts": 15,
+    "pts": 13.8,
     "br": {
-     "form": 5,
-     "venueForm": 5,
-     "position": 5,
+     "form": 6,
+     "venueForm": 6.5,
+     "position": 1.3,
      "h2h": 0
     },
     "form": "LWDLDWLWWW",
@@ -3195,10 +2957,10 @@
    "away": {
     "id": "exeter-city",
     "name": "Exeter City",
-    "pts": 6,
+    "pts": 9.5,
     "br": {
-     "form": 5,
-     "venueForm": 1,
+     "form": 6.5,
+     "venueForm": 3,
      "position": 0,
      "h2h": 0
     },
@@ -3210,7 +2972,7 @@
    },
    "h2hPlayed": 0,
    "pick": "H",
-   "margin": 9,
+   "margin": 4.3,
    "xg": [
     1.35,
     1.15
@@ -3220,16 +2982,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 7.5,
+    "margin": 6,
     "pts": [
-     9.5,
+     8,
      2
     ],
     "br": [
      {
       "form": 4,
       "venueForm": 4,
-      "position": 5,
+      "position": 2,
       "h2h": 0,
       "home": 3
      },
@@ -3241,7 +3003,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.060Z"
+   "madeAt": "2026-11-29T14:17:01.981Z"
   },
   {
    "id": "s-2dw8af2fdy0p1njqx1k1bc8pg",
@@ -3251,10 +3013,10 @@
    "home": {
     "id": "crawley-town",
     "name": "Crawley Town",
-    "pts": 3,
+    "pts": 7.5,
     "br": {
-     "form": 2,
-     "venueForm": 1,
+     "form": 4,
+     "venueForm": 3.5,
      "position": 0,
      "h2h": 0
     },
@@ -3267,11 +3029,11 @@
    "away": {
     "id": "port-vale",
     "name": "Port Vale",
-    "pts": 17,
+    "pts": 10.2,
     "br": {
-     "form": 5,
-     "venueForm": 1,
-     "position": 11,
+     "form": 6,
+     "venueForm": 1.5,
+     "position": 2.7,
      "h2h": 0
     },
     "form": "LWWDLWWLDW",
@@ -3282,7 +3044,7 @@
    },
    "h2hPlayed": 0,
    "pick": "A",
-   "margin": 14,
+   "margin": 2.7,
    "xg": [
     1.2,
     1.5
@@ -3291,11 +3053,11 @@
    "over": true,
    "thin": false,
    "tuned": {
-    "pick": "A",
-    "margin": 3.5,
+    "pick": "D",
+    "margin": 0,
     "pts": [
      5,
-     8.5
+     5
     ],
     "br": [
      {
@@ -3308,12 +3070,12 @@
      {
       "form": 3,
       "venueForm": 0,
-      "position": 11,
+      "position": 4,
       "h2h": 0
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.060Z"
+   "madeAt": "2026-11-29T14:17:01.981Z"
   },
   {
    "id": "s-2e87hgdj74mlck90ogiigic5w",
@@ -3323,11 +3085,11 @@
    "home": {
     "id": "gillingham",
     "name": "Gillingham",
-    "pts": 16,
+    "pts": 11.2,
     "br": {
-     "form": 3,
-     "venueForm": 3,
-     "position": 10,
+     "form": 4.5,
+     "venueForm": 5,
+     "position": 1.7,
      "h2h": 0
     },
     "form": "LDWLDLWLDW",
@@ -3339,10 +3101,10 @@
    "away": {
     "id": "swindon-town",
     "name": "Swindon Town",
-    "pts": 5,
+    "pts": 7.5,
     "br": {
-     "form": 2,
-     "venueForm": 1,
+     "form": 3.5,
+     "venueForm": 2,
      "position": 0,
      "h2h": 2
     },
@@ -3354,7 +3116,7 @@
    },
    "h2hPlayed": 3,
    "pick": "H",
-   "margin": 11,
+   "margin": 3.7,
    "xg": [
     1.4,
     1.35
@@ -3364,16 +3126,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 9,
+    "margin": 5.25,
     "pts": [
-     10,
+     6.25,
      1
     ],
     "br": [
      {
       "form": 2,
       "venueForm": 1,
-      "position": 10,
+      "position": 2.5,
       "h2h": 0,
       "home": 3
      },
@@ -3385,11 +3147,7 @@
      }
     ]
    },
-   "banker": {
-    "side": "H",
-    "gap": 9
-   },
-   "madeAt": "2026-11-29T07:26:48.061Z"
+   "madeAt": "2026-11-29T14:17:01.981Z"
   },
   {
    "id": "s-2ekbv8ybbkhaog6lt4ks50mc4",
@@ -3399,11 +3157,11 @@
    "home": {
     "id": "grimsby-town",
     "name": "Grimsby Town",
-    "pts": 27,
+    "pts": 16,
     "br": {
-     "form": 4,
-     "venueForm": 5,
-     "position": 16,
+     "form": 5,
+     "venueForm": 6,
+     "position": 3,
      "h2h": 2
     },
     "form": "LLLLDWWWDW",
@@ -3415,10 +3173,10 @@
    "away": {
     "id": "colchester-united",
     "name": "Colchester United",
-    "pts": 5,
+    "pts": 8.5,
     "br": {
-     "form": 2,
-     "venueForm": 1,
+     "form": 4,
+     "venueForm": 2.5,
      "position": 0,
      "h2h": 2
     },
@@ -3430,7 +3188,7 @@
    },
    "h2hPlayed": 4,
    "pick": "H",
-   "margin": 22,
+   "margin": 7.5,
    "xg": [
     1.65,
     1.25
@@ -3440,16 +3198,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 13,
+    "margin": 7.25,
     "pts": [
-     15,
+     9.25,
      2
     ],
     "br": [
      {
       "form": 4,
       "venueForm": 2,
-      "position": 16,
+      "position": 4.5,
       "h2h": 2,
       "home": 3
      },
@@ -3461,11 +3219,7 @@
      }
     ]
    },
-   "banker": {
-    "side": "H",
-    "gap": 13
-   },
-   "madeAt": "2026-11-29T07:26:48.061Z"
+   "madeAt": "2026-11-29T14:17:01.981Z"
   },
   {
    "id": "s-2ew7vvlc8sxwregusu962x5w4",
@@ -3475,10 +3229,10 @@
    "home": {
     "id": "newport-county",
     "name": "Newport County",
-    "pts": 11,
+    "pts": 14.5,
     "br": {
-     "form": 4,
-     "venueForm": 7,
+     "form": 6,
+     "venueForm": 8.5,
      "position": 0,
      "h2h": 0
     },
@@ -3491,11 +3245,11 @@
    "away": {
     "id": "walsall",
     "name": "Walsall",
-    "pts": 17,
+    "pts": 16.8,
     "br": {
-     "form": 4,
-     "venueForm": 3,
-     "position": 7,
+     "form": 6.5,
+     "venueForm": 6,
+     "position": 1.3,
      "h2h": 3
     },
     "form": "DWDDDWLWDW",
@@ -3506,7 +3260,7 @@
    },
    "h2hPlayed": 4,
    "pick": "A",
-   "margin": 6,
+   "margin": 2.3,
    "xg": [
     1.2,
     1.35
@@ -3515,11 +3269,11 @@
    "over": true,
    "thin": false,
    "tuned": {
-    "pick": "A",
-    "margin": 1.5,
+    "pick": "H",
+    "margin": 1,
     "pts": [
      5,
-     6.5
+     4
     ],
     "br": [
      {
@@ -3532,12 +3286,12 @@
      {
       "form": 3,
       "venueForm": 1,
-      "position": 7,
+      "position": 2,
       "h2h": 3
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.061Z"
+   "madeAt": "2026-11-29T14:17:01.981Z"
   },
   {
    "id": "s-2f86gqopo5n4i03m6zxmdyolw",
@@ -3547,10 +3301,10 @@
    "home": {
     "id": "northampton-town",
     "name": "Northampton Town",
-    "pts": 6,
+    "pts": 9,
     "br": {
-     "form": 3,
-     "venueForm": 3,
+     "form": 5,
+     "venueForm": 4,
      "position": 0,
      "h2h": 0
     },
@@ -3563,11 +3317,11 @@
    "away": {
     "id": "fleetwood-town",
     "name": "Fleetwood Town",
-    "pts": 7,
+    "pts": 8.2,
     "br": {
-     "form": 3,
-     "venueForm": 2,
-     "position": 2,
+     "form": 4,
+     "venueForm": 3.5,
+     "position": 0.7,
      "h2h": 0
     },
     "form": "LLDWLLWWLD",
@@ -3578,7 +3332,7 @@
    },
    "h2hPlayed": 0,
    "pick": "D",
-   "margin": 1,
+   "margin": 0.8,
    "xg": [
     1.25,
     1.2
@@ -3588,10 +3342,10 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 1,
+    "margin": 1.5,
     "pts": [
      4,
-     3
+     2.5
     ],
     "br": [
      {
@@ -3604,12 +3358,12 @@
      {
       "form": 2,
       "venueForm": 0,
-      "position": 2,
+      "position": 1,
       "h2h": 0
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.061Z"
+   "madeAt": "2026-11-29T14:17:01.981Z"
   },
   {
    "id": "s-2fk85qijqcxfs4p045x6nbg9g",
@@ -3619,10 +3373,10 @@
    "home": {
     "id": "oldham-athletic",
     "name": "Oldham Athletic",
-    "pts": 7,
+    "pts": 9.5,
     "br": {
-     "form": 2,
-     "venueForm": 4,
+     "form": 3.5,
+     "venueForm": 5,
      "position": 0,
      "h2h": 1
     },
@@ -3635,11 +3389,11 @@
    "away": {
     "id": "bristol-rovers",
     "name": "Bristol Rovers",
-    "pts": 10,
+    "pts": 7,
     "br": {
-     "form": 2,
-     "venueForm": 3,
-     "position": 5,
+     "form": 2.5,
+     "venueForm": 3.5,
+     "position": 1,
      "h2h": 0
     },
     "form": "WLLLLDLLWL",
@@ -3649,8 +3403,8 @@
     "ga": 1.7
    },
    "h2hPlayed": 2,
-   "pick": "A",
-   "margin": 3,
+   "pick": "H",
+   "margin": 2.5,
    "xg": [
     1.3,
     1.35
@@ -3660,10 +3414,10 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 0.5,
+    "margin": 2.25,
     "pts": [
      4,
-     3.5
+     1.75
     ],
     "br": [
      {
@@ -3676,12 +3430,12 @@
      {
       "form": 1,
       "venueForm": 1,
-      "position": 5,
+      "position": 1.5,
       "h2h": 0
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.061Z"
+   "madeAt": "2026-11-29T14:17:01.981Z"
   },
   {
    "id": "s-2g8kob5nkgh51qpxwt42x1qms",
@@ -3691,11 +3445,11 @@
    "home": {
     "id": "york-city",
     "name": "York City",
-    "pts": 19,
+    "pts": 14.5,
     "br": {
-     "form": 3,
-     "venueForm": 7,
-     "position": 9,
+     "form": 5,
+     "venueForm": 8.5,
+     "position": 1,
      "h2h": 0
     },
     "form": "WDDDWLLWDL",
@@ -3707,10 +3461,10 @@
    "away": {
     "id": "shrewsbury-town",
     "name": "Shrewsbury Town",
-    "pts": 6,
+    "pts": 8.5,
     "br": {
-     "form": 4,
-     "venueForm": 2,
+     "form": 5,
+     "venueForm": 3.5,
      "position": 0,
      "h2h": 0
     },
@@ -3722,7 +3476,7 @@
    },
    "h2hPlayed": 0,
    "pick": "H",
-   "margin": 13,
+   "margin": 6,
    "xg": [
     1.6,
     1.45
@@ -3732,16 +3486,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 7.5,
+    "margin": 3.75,
     "pts": [
-     8.5,
+     4.75,
      1
     ],
     "br": [
      {
       "form": 1,
       "venueForm": 2,
-      "position": 9,
+      "position": 1.5,
       "h2h": 0,
       "home": 3
      },
@@ -3753,7 +3507,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.061Z"
+   "madeAt": "2026-11-29T14:17:01.982Z"
   },
   {
    "id": "s-32dyofdsf9qy4miysn3hf4xlg",
@@ -3763,10 +3517,10 @@
    "home": {
     "id": "greenock-morton",
     "name": "Greenock Morton",
-    "pts": 9,
+    "pts": 10,
     "br": {
      "form": 4,
-     "venueForm": 3,
+     "venueForm": 4,
      "position": 0,
      "h2h": 2
     },
@@ -3779,10 +3533,10 @@
    "away": {
     "id": "ayr-united",
     "name": "Ayr United",
-    "pts": 9,
+    "pts": 11,
     "br": {
-     "form": 4,
-     "venueForm": 2,
+     "form": 5,
+     "venueForm": 3,
      "position": 2,
      "h2h": 1
     },
@@ -3794,7 +3548,7 @@
    },
    "h2hPlayed": 8,
    "pick": "D",
-   "margin": 0,
+   "margin": 1,
    "xg": [
     1.4,
     1.6
@@ -3804,10 +3558,10 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 4,
+    "margin": 3.5,
     "pts": [
      7,
-     3
+     3.5
     ],
     "br": [
      {
@@ -3820,12 +3574,12 @@
      {
       "form": 2,
       "venueForm": 2,
-      "position": 2,
+      "position": 3,
       "h2h": 1
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.061Z"
+   "madeAt": "2026-11-29T14:17:01.982Z"
   },
   {
    "id": "s-378yjvtswbdr3i61txt9dysk4",
@@ -3835,11 +3589,11 @@
    "home": {
     "id": "dunfermline-athletic",
     "name": "Dunfermline Athletic",
-    "pts": 15,
+    "pts": 18.7,
     "br": {
-     "form": 5,
-     "venueForm": 4,
-     "position": 4,
+     "form": 7.5,
+     "venueForm": 6.5,
+     "position": 2.7,
      "h2h": 2
     },
     "form": "DWWDDDWWWD",
@@ -3851,10 +3605,10 @@
    "away": {
     "id": "arbroath",
     "name": "Arbroath",
-    "pts": 6,
+    "pts": 6.5,
     "br": {
      "form": 3,
-     "venueForm": 1,
+     "venueForm": 1.5,
      "position": 0,
      "h2h": 2
     },
@@ -3866,7 +3620,7 @@
    },
    "h2hPlayed": 7,
    "pick": "H",
-   "margin": 9,
+   "margin": 12.2,
    "xg": [
     1.65,
     0.65
@@ -3897,7 +3651,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.061Z"
+   "madeAt": "2026-11-29T14:17:01.982Z"
   },
   {
    "id": "s-w7g6xynv2xkk4k4i0zsaveok",
@@ -3907,10 +3661,10 @@
    "home": {
     "id": "southport",
     "name": "Southport",
-    "pts": 4,
+    "pts": 7,
     "br": {
-     "form": 1,
-     "venueForm": 3,
+     "form": 2.5,
+     "venueForm": 4.5,
      "position": 0,
      "h2h": 0
     },
@@ -3923,11 +3677,11 @@
    "away": {
     "id": "macclesfield-town",
     "name": "Macclesfield",
-    "pts": 29,
+    "pts": 20.7,
     "br": {
-     "form": 5,
-     "venueForm": 4,
-     "position": 18,
+     "form": 6.5,
+     "venueForm": 5.5,
+     "position": 6.7,
      "h2h": 2
     },
     "form": "DDWWLWWLWD",
@@ -3938,7 +3692,7 @@
    },
    "h2hPlayed": 2,
    "pick": "A",
-   "margin": 25,
+   "margin": 13.7,
    "xg": [
     1.1,
     1.7
@@ -3948,10 +3702,10 @@
    "thin": false,
    "tuned": {
     "pick": "A",
-    "margin": 8,
+    "margin": 4,
     "pts": [
      4,
-     12
+     8
     ],
     "br": [
      {
@@ -3964,16 +3718,12 @@
      {
       "form": 3,
       "venueForm": 2,
-      "position": 18,
+      "position": 10,
       "h2h": 2
      }
     ]
    },
-   "banker": {
-    "side": "A",
-    "gap": 8
-   },
-   "madeAt": "2026-11-29T07:26:48.061Z"
+   "madeAt": "2026-11-29T14:17:01.982Z"
   },
   {
    "id": "s-2cwkvahj588pl38ycu8nz5no4",
@@ -3983,11 +3733,11 @@
    "home": {
     "id": "reading",
     "name": "Reading",
-    "pts": 22,
+    "pts": 14.5,
     "br": {
-     "form": 4,
-     "venueForm": 5,
-     "position": 13,
+     "form": 5,
+     "venueForm": 5.5,
+     "position": 4,
      "h2h": 0
     },
     "form": "DWLWWDLLLW",
@@ -3999,10 +3749,10 @@
    "away": {
     "id": "doncaster-rovers",
     "name": "Doncaster Rovers",
-    "pts": 7,
+    "pts": 8.5,
     "br": {
-     "form": 3,
-     "venueForm": 3,
+     "form": 3.5,
+     "venueForm": 4,
      "position": 0,
      "h2h": 1
     },
@@ -4014,7 +3764,7 @@
    },
    "h2hPlayed": 2,
    "pick": "H",
-   "margin": 15,
+   "margin": 6,
    "xg": [
     1.65,
     1.15
@@ -4024,16 +3774,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 9.5,
+    "margin": 6,
     "pts": [
-     10.5,
+     7,
      1
     ],
     "br": [
      {
       "form": 1,
       "venueForm": 3,
-      "position": 13,
+      "position": 6,
       "h2h": 0,
       "home": 3
      },
@@ -4045,11 +3795,7 @@
      }
     ]
    },
-   "banker": {
-    "side": "H",
-    "gap": 9.5
-   },
-   "madeAt": "2026-11-29T07:26:48.062Z"
+   "madeAt": "2026-11-29T14:17:01.982Z"
   },
   {
    "id": "s-52xqxvu7y7hc67mvhinj4cums",
@@ -4059,10 +3805,10 @@
    "home": {
     "id": "coventry-city",
     "name": "Coventry City",
-    "pts": 10,
+    "pts": 10.5,
     "br": {
      "form": 4,
-     "venueForm": 6,
+     "venueForm": 6.5,
      "position": 0,
      "h2h": 0
     },
@@ -4075,11 +3821,11 @@
    "away": {
     "id": "ipswich-town",
     "name": "Ipswich Town",
-    "pts": 7,
+    "pts": 9,
     "br": {
-     "form": 2,
-     "venueForm": 2,
-     "position": 1,
+     "form": 3.5,
+     "venueForm": 3.5,
+     "position": 0,
      "h2h": 2
     },
     "form": "LWLWLDDLLD",
@@ -4090,7 +3836,7 @@
    },
    "h2hPlayed": 2,
    "pick": "H",
-   "margin": 3,
+   "margin": 1.5,
    "xg": [
     1.55,
     1.65
@@ -4100,10 +3846,10 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 4.5,
+    "margin": 5,
     "pts": [
      5,
-     0.5
+     0
     ],
     "br": [
      {
@@ -4116,12 +3862,12 @@
      {
       "form": 0,
       "venueForm": 1,
-      "position": 1,
+      "position": 0,
       "h2h": 2
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.062Z"
+   "madeAt": "2026-11-29T14:17:01.982Z"
   },
   {
    "id": "s-90jgc1ikn6gfk99ko3nxktb84",
@@ -4131,10 +3877,10 @@
    "home": {
     "id": "real-sociedad",
     "name": "Real Sociedad",
-    "pts": 10,
+    "pts": 12,
     "br": {
-     "form": 6,
-     "venueForm": 4,
+     "form": 6.5,
+     "venueForm": 5.5,
      "position": 0,
      "h2h": 0
     },
@@ -4147,11 +3893,11 @@
    "away": {
     "id": "real-madrid",
     "name": "Real Madrid",
-    "pts": 21,
+    "pts": 22.7,
     "br": {
      "form": 8,
      "venueForm": 7,
-     "position": 2,
+     "position": 3.7,
      "h2h": 4
     },
     "form": "WWLWWWWWWL",
@@ -4162,7 +3908,7 @@
    },
    "h2hPlayed": 4,
    "pick": "A",
-   "margin": 11,
+   "margin": 10.7,
    "xg": [
     1.5,
     2.05
@@ -4171,11 +3917,11 @@
    "over": true,
    "thin": false,
    "tuned": {
-    "pick": "H",
-    "margin": 1,
+    "pick": "A",
+    "margin": 0.75,
     "pts": [
      6,
-     5
+     6.75
     ],
     "br": [
      {
@@ -4188,12 +3934,12 @@
      {
       "form": 4,
       "venueForm": 4,
-      "position": 2,
+      "position": 5.5,
       "h2h": 4
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.062Z"
+   "madeAt": "2026-11-29T14:17:01.982Z"
   },
   {
    "id": "s-52lc0z39gxa6uopeg4xcflwd0",
@@ -4203,26 +3949,26 @@
    "home": {
     "id": "chelsea",
     "name": "Chelsea",
-    "pts": 20,
+    "pts": 12,
     "br": {
-     "form": 3,
-     "venueForm": 4,
-     "position": 12,
+     "form": 3.5,
+     "venueForm": 4.5,
+     "position": 3,
      "h2h": 1
     },
     "form": "LDLWWLWLLL",
     "venue": "LLLWWDWLWL",
-    "pos": 8,
+    "pos": 9,
     "gf": 1.5,
     "ga": 1.8
    },
    "away": {
     "id": "crystal-palace",
     "name": "Crystal Palace",
-    "pts": 3,
+    "pts": 4.5,
     "br": {
-     "form": 2,
-     "venueForm": 1,
+     "form": 2.5,
+     "venueForm": 2,
      "position": 0,
      "h2h": 0
     },
@@ -4234,7 +3980,7 @@
    },
    "h2hPlayed": 3,
    "pick": "H",
-   "margin": 17,
+   "margin": 7.5,
    "xg": [
     2,
     1.5
@@ -4244,16 +3990,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 10,
+    "margin": 6.25,
     "pts": [
-     10,
+     6.25,
      0
     ],
     "br": [
      {
       "form": 1,
       "venueForm": 2,
-      "position": 12,
+      "position": 4.5,
       "h2h": 1,
       "home": 3
      },
@@ -4265,11 +4011,7 @@
      }
     ]
    },
-   "banker": {
-    "side": "H",
-    "gap": 10
-   },
-   "madeAt": "2026-11-29T07:26:48.062Z"
+   "madeAt": "2026-11-29T14:17:01.983Z"
   },
   {
    "id": "s-53a27wjesgizejpszo91w3fo4",
@@ -4279,11 +4021,11 @@
    "home": {
     "id": "hull-city",
     "name": "Hull City",
-    "pts": 8,
+    "pts": 12.2,
     "br": {
-     "form": 2,
-     "venueForm": 4,
-     "position": 2,
+     "form": 4.5,
+     "venueForm": 7,
+     "position": 0.7,
      "h2h": 0
     },
     "form": "WDDLDLDDLW",
@@ -4295,10 +4037,10 @@
    "away": {
     "id": "nottingham-forest",
     "name": "Nottingham Forest",
-    "pts": 7,
+    "pts": 9,
     "br": {
-     "form": 3,
-     "venueForm": 4,
+     "form": 4,
+     "venueForm": 5,
      "position": 0,
      "h2h": 0
     },
@@ -4309,8 +4051,8 @@
     "ga": 1.4
    },
    "h2hPlayed": 0,
-   "pick": "D",
-   "margin": 1,
+   "pick": "H",
+   "margin": 3.2,
    "xg": [
     1.25,
     1.05
@@ -4320,16 +4062,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 3,
+    "margin": 2.5,
     "pts": [
-     5,
+     4.5,
      2
     ],
     "br": [
      {
       "form": 1,
       "venueForm": 1,
-      "position": 2,
+      "position": 1,
       "h2h": 0,
       "home": 3
      },
@@ -4341,7 +4083,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.062Z"
+   "madeAt": "2026-11-29T14:17:01.983Z"
   },
   {
    "id": "s-53mk1jiw224x1ku63z2bp06j8",
@@ -4351,26 +4093,26 @@
    "home": {
     "id": "liverpool",
     "name": "Liverpool",
-    "pts": 25,
+    "pts": 18.3,
     "br": {
-     "form": 6,
-     "venueForm": 4,
-     "position": 14,
+     "form": 7,
+     "venueForm": 6,
+     "position": 4.3,
      "h2h": 1
     },
-    "form": "DWDWLWWLWW",
+    "form": "WDWLWWLWWD",
     "venue": "WWDDDDLWLW",
     "pos": 4,
-    "gf": 1.6,
-    "ga": 0.8
+    "gf": 1.5,
+    "ga": 0.7
    },
    "away": {
     "id": "sunderland",
     "name": "Sunderland",
-    "pts": 4,
+    "pts": 7,
     "br": {
-     "form": 2,
-     "venueForm": 2,
+     "form": 3.5,
+     "venueForm": 3.5,
      "position": 0,
      "h2h": 0
     },
@@ -4382,26 +4124,26 @@
    },
    "h2hPlayed": 2,
    "pick": "H",
-   "margin": 21,
+   "margin": 11.3,
    "xg": [
-    1.55,
-    0.75
+    1.5,
+    0.7
    ],
-   "goals": 2.3,
+   "goals": 2.2,
    "over": false,
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 13,
+    "margin": 8.25,
     "pts": [
-     14,
+     9.25,
      1
     ],
     "br": [
      {
-      "form": 4,
+      "form": 3,
       "venueForm": 2,
-      "position": 14,
+      "position": 6.5,
       "h2h": 1,
       "home": 3
      },
@@ -4415,9 +4157,9 @@
    },
    "banker": {
     "side": "H",
-    "gap": 13
+    "gap": 8.25
    },
-   "madeAt": "2026-11-29T07:26:48.062Z"
+   "madeAt": "2026-11-29T14:17:01.983Z"
   },
   {
    "id": "s-53z04m6lha8l3b3g8jf19xes4",
@@ -4427,11 +4169,11 @@
    "home": {
     "id": "manchester-city",
     "name": "Manchester City",
-    "pts": 18,
+    "pts": 16.7,
     "br": {
-     "form": 6,
-     "venueForm": 7,
-     "position": 3,
+     "form": 6.5,
+     "venueForm": 7.5,
+     "position": 0.7,
      "h2h": 2
     },
     "form": "WWWWWWLLLD",
@@ -4443,10 +4185,10 @@
    "away": {
     "id": "leeds-united",
     "name": "Leeds United",
-    "pts": 7,
+    "pts": 11,
     "br": {
-     "form": 4,
-     "venueForm": 3,
+     "form": 6,
+     "venueForm": 5,
      "position": 0,
      "h2h": 0
     },
@@ -4458,7 +4200,7 @@
    },
    "h2hPlayed": 2,
    "pick": "H",
-   "margin": 11,
+   "margin": 5.7,
    "xg": [
     1.4,
     1.4
@@ -4468,16 +4210,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 2.5,
+    "margin": 1.5,
     "pts": [
-     5.5,
+     4.5,
      3
     ],
     "br": [
      {
       "form": 1,
       "venueForm": 3,
-      "position": 3,
+      "position": 1,
       "h2h": 2,
       "home": 3
      },
@@ -4489,7 +4231,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.062Z"
+   "madeAt": "2026-11-29T14:17:01.983Z"
   },
   {
    "id": "s-2h2moqyh619c1qm5ncmb627tg",
@@ -4499,10 +4241,10 @@
    "home": {
     "id": "dundee",
     "name": "Dundee",
-    "pts": 10,
+    "pts": 11.5,
     "br": {
-     "form": 3,
-     "venueForm": 6,
+     "form": 3.5,
+     "venueForm": 7,
      "position": 0,
      "h2h": 1
     },
@@ -4515,11 +4257,11 @@
    "away": {
     "id": "celtic",
     "name": "Celtic",
-    "pts": 25,
+    "pts": 25.2,
     "br": {
-     "form": 7,
+     "form": 7.5,
      "venueForm": 8,
-     "position": 6,
+     "position": 5.7,
      "h2h": 4
     },
     "form": "WWLWWWDLWW",
@@ -4530,7 +4272,7 @@
    },
    "h2hPlayed": 6,
    "pick": "A",
-   "margin": 15,
+   "margin": 13.7,
    "xg": [
     1.1,
     2.2
@@ -4540,10 +4282,10 @@
    "thin": false,
    "tuned": {
     "pick": "A",
-    "margin": 2,
+    "margin": 3.25,
     "pts": [
      4,
-     6
+     7.25
     ],
     "br": [
      {
@@ -4556,12 +4298,12 @@
      {
       "form": 3,
       "venueForm": 4,
-      "position": 6,
+      "position": 8.5,
       "h2h": 4
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.062Z"
+   "madeAt": "2026-11-29T14:17:01.983Z"
   },
   {
    "id": "s-2hf4dgf47x5j7u8zwtbslkmxg",
@@ -4571,11 +4313,11 @@
    "home": {
     "id": "falkirk",
     "name": "Falkirk",
-    "pts": 21,
+    "pts": 18.2,
     "br": {
-     "form": 7,
+     "form": 7.5,
      "venueForm": 5,
-     "position": 6,
+     "position": 2.7,
      "h2h": 3
     },
     "form": "WDLWWWWWWL",
@@ -4587,10 +4329,10 @@
    "away": {
     "id": "motherwell",
     "name": "Motherwell",
-    "pts": 5,
+    "pts": 7.5,
     "br": {
-     "form": 2,
-     "venueForm": 3,
+     "form": 3,
+     "venueForm": 4.5,
      "position": 0,
      "h2h": 0
     },
@@ -4602,7 +4344,7 @@
    },
    "h2hPlayed": 5,
    "pick": "H",
-   "margin": 16,
+   "margin": 10.7,
    "xg": [
     1.9,
     1.05
@@ -4612,16 +4354,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 8,
+    "margin": 7,
     "pts": [
-     10,
+     9,
      2
     ],
     "br": [
      {
       "form": 4,
       "venueForm": 4,
-      "position": 6,
+      "position": 4,
       "h2h": 3,
       "home": 3
      },
@@ -4633,11 +4375,7 @@
      }
     ]
    },
-   "banker": {
-    "side": "H",
-    "gap": 8
-   },
-   "madeAt": "2026-11-29T07:26:48.062Z"
+   "madeAt": "2026-11-29T14:17:01.983Z"
   },
   {
    "id": "s-2hriepk9lglw59pn8pq7kw2s4",
@@ -4647,11 +4385,11 @@
    "home": {
     "id": "heart-of-midlothian",
     "name": "Heart of Midlothian",
-    "pts": 18,
+    "pts": 18.5,
     "br": {
-     "form": 5,
-     "venueForm": 8,
-     "position": 3,
+     "form": 6,
+     "venueForm": 8.5,
+     "position": 2,
      "h2h": 2
     },
     "form": "WWLDWLWDLW",
@@ -4663,10 +4401,10 @@
    "away": {
     "id": "aberdeen",
     "name": "Aberdeen",
-    "pts": 8,
+    "pts": 9.5,
     "br": {
-     "form": 4,
-     "venueForm": 2,
+     "form": 4.5,
+     "venueForm": 3,
      "position": 0,
      "h2h": 2
     },
@@ -4678,7 +4416,7 @@
    },
    "h2hPlayed": 6,
    "pick": "H",
-   "margin": 10,
+   "margin": 9,
    "xg": [
     2.15,
     1.85
@@ -4709,7 +4447,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.062Z"
+   "madeAt": "2026-11-29T14:17:01.983Z"
   },
   {
    "id": "s-2i50tfpamsiq6vefjln6998us",
@@ -4719,10 +4457,10 @@
    "home": {
     "id": "kilmarnock",
     "name": "Kilmarnock",
-    "pts": 7,
+    "pts": 9.5,
     "br": {
-     "form": 3,
-     "venueForm": 3,
+     "form": 4,
+     "venueForm": 4.5,
      "position": 0,
      "h2h": 1
     },
@@ -4735,11 +4473,11 @@
    "away": {
     "id": "hibernian",
     "name": "Hibernian",
-    "pts": 12,
+    "pts": 12.2,
     "br": {
-     "form": 2,
-     "venueForm": 5,
-     "position": 2,
+     "form": 3,
+     "venueForm": 5.5,
+     "position": 0.7,
      "h2h": 3
     },
     "form": "LDLLLDWLWL",
@@ -4750,7 +4488,7 @@
    },
    "h2hPlayed": 6,
    "pick": "A",
-   "margin": 5,
+   "margin": 2.7,
    "xg": [
     1.55,
     1.5
@@ -4760,10 +4498,10 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 1,
+    "margin": 1.5,
     "pts": [
      4,
-     3
+     2.5
     ],
     "br": [
      {
@@ -4776,12 +4514,12 @@
      {
       "form": 2,
       "venueForm": 1,
-      "position": 2,
+      "position": 1,
       "h2h": 3
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.062Z"
+   "madeAt": "2026-11-29T14:17:01.983Z"
   },
   {
    "id": "s-2ihhuc9ugiobiheav56u1mwb8",
@@ -4791,11 +4529,11 @@
    "home": {
     "id": "rangers",
     "name": "Rangers",
-    "pts": 23,
+    "pts": 24.3,
     "br": {
-     "form": 8,
+     "form": 9,
      "venueForm": 7,
-     "position": 5,
+     "position": 5.3,
      "h2h": 3
     },
     "form": "WWWDWDWWWW",
@@ -4807,10 +4545,10 @@
    "away": {
     "id": "dundee-united",
     "name": "Dundee United",
-    "pts": 7,
+    "pts": 10.5,
     "br": {
-     "form": 4,
-     "venueForm": 3,
+     "form": 6,
+     "venueForm": 4.5,
      "position": 0,
      "h2h": 0
     },
@@ -4822,7 +4560,7 @@
    },
    "h2hPlayed": 7,
    "pick": "H",
-   "margin": 16,
+   "margin": 13.8,
    "xg": [
     1.95,
     1.35
@@ -4832,16 +4570,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 7.5,
+    "margin": 9,
     "pts": [
-     9.5,
+     11,
      2
     ],
     "br": [
      {
       "form": 4,
       "venueForm": 5,
-      "position": 5,
+      "position": 8,
       "h2h": 3,
       "home": 3
      },
@@ -4853,7 +4591,11 @@
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.062Z"
+   "banker": {
+    "side": "H",
+    "gap": 9
+   },
+   "madeAt": "2026-11-29T14:17:01.983Z"
   },
   {
    "id": "s-2ityrnjj3redao03ylbsky5uc",
@@ -4865,9 +4607,9 @@
     "name": "St. Johnstone",
     "pts": 15,
     "br": {
-     "form": 3,
-     "venueForm": 5,
-     "position": 6,
+     "form": 5,
+     "venueForm": 7,
+     "position": 2,
      "h2h": 1
     },
     "form": "LDWDLDDWLW",
@@ -4879,10 +4621,10 @@
    "away": {
     "id": "st-mirren",
     "name": "St. Mirren",
-    "pts": 6,
+    "pts": 7,
     "br": {
-     "form": 1,
-     "venueForm": 3,
+     "form": 1.5,
+     "venueForm": 3.5,
      "position": 0,
      "h2h": 2
     },
@@ -4894,7 +4636,7 @@
    },
    "h2hPlayed": 3,
    "pick": "H",
-   "margin": 9,
+   "margin": 8,
    "xg": [
     2.1,
     1.1
@@ -4904,16 +4646,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 8,
+    "margin": 6.5,
     "pts": [
-     8,
+     6.5,
      0
     ],
     "br": [
      {
       "form": 2,
       "venueForm": 1,
-      "position": 6,
+      "position": 3,
       "h2h": 1,
       "home": 3
      },
@@ -4925,83 +4667,7 @@
      }
     ]
    },
-   "banker": {
-    "side": "H",
-    "gap": 8
-   },
-   "madeAt": "2026-11-29T07:26:48.062Z"
-  },
-  {
-   "id": "s-51wjt0puoi72ifaitud1stslw",
-   "lg": "premier-league",
-   "ko": "2026-12-02T20:15:00Z",
-   "day": "2026-12-02",
-   "home": {
-    "id": "aston-villa",
-    "name": "Aston Villa",
-    "pts": 8,
-    "br": {
-     "form": 3,
-     "venueForm": 4,
-     "position": 0,
-     "h2h": 1
-    },
-    "form": "DLWDWWDDDD",
-    "venue": "WWLWLLDWDD",
-    "pos": 11,
-    "gf": 1.6,
-    "ga": 1.4
-   },
-   "away": {
-    "id": "everton",
-    "name": "Everton",
-    "pts": 7,
-    "br": {
-     "form": 3,
-     "venueForm": 1,
-     "position": 2,
-     "h2h": 1
-    },
-    "form": "DDDWDLLWWL",
-    "venue": "DLDLDDDLWL",
-    "pos": 9,
-    "gf": 1,
-    "ga": 1.4
-   },
-   "h2hPlayed": 3,
-   "pick": "D",
-   "margin": 1,
-   "xg": [
-    1.5,
-    1.2
-   ],
-   "goals": 2.7,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 1,
-    "pts": [
-     4,
-     3
-    ],
-    "br": [
-     {
-      "form": 1,
-      "venueForm": 1,
-      "position": 0,
-      "h2h": 1,
-      "home": 3
-     },
-     {
-      "form": 2,
-      "venueForm": 1,
-      "position": 2,
-      "h2h": 1
-     }
-    ]
-   },
-   "madeAt": "2026-11-29T07:26:48.062Z"
+   "madeAt": "2026-11-29T14:17:01.983Z"
   },
   {
    "id": "s-51k68t843d19lpl1nszm2fs44",
@@ -5011,10 +4677,10 @@
    "home": {
     "id": "afc-bournemouth",
     "name": "Bournemouth",
-    "pts": 10,
+    "pts": 14,
     "br": {
-     "form": 5,
-     "venueForm": 4,
+     "form": 6.5,
+     "venueForm": 6.5,
      "position": 0,
      "h2h": 1
     },
@@ -5027,11 +4693,11 @@
    "away": {
     "id": "brighton-and-hove-albion",
     "name": "Brighton & Hove Albion",
-    "pts": 17,
+    "pts": 14.3,
     "br": {
-     "form": 6,
-     "venueForm": 4,
-     "position": 5,
+     "form": 6.5,
+     "venueForm": 4.5,
+     "position": 1.3,
      "h2h": 2
     },
     "form": "LDWWWWLWWL",
@@ -5041,8 +4707,8 @@
     "ga": 0.9
    },
    "h2hPlayed": 4,
-   "pick": "A",
-   "margin": 7,
+   "pick": "D",
+   "margin": 0.3,
    "xg": [
     1.3,
     1.7
@@ -5052,10 +4718,10 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 2.5,
+    "margin": 4,
     "pts": [
      8,
-     5.5
+     4
     ],
     "br": [
      {
@@ -5068,12 +4734,84 @@
      {
       "form": 3,
       "venueForm": 3,
-      "position": 5,
+      "position": 2,
       "h2h": 2
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.062Z"
+   "madeAt": "2026-11-29T14:17:01.984Z"
+  },
+  {
+   "id": "s-51wjt0puoi72ifaitud1stslw",
+   "lg": "premier-league",
+   "ko": "2026-12-02T20:15:00Z",
+   "day": "2026-12-02",
+   "home": {
+    "id": "aston-villa",
+    "name": "Aston Villa",
+    "pts": 12.5,
+    "br": {
+     "form": 6,
+     "venueForm": 5.5,
+     "position": 0,
+     "h2h": 1
+    },
+    "form": "DLWDWWDDDD",
+    "venue": "WWLWLLDWDD",
+    "pos": 11,
+    "gf": 1.6,
+    "ga": 1.4
+   },
+   "away": {
+    "id": "everton",
+    "name": "Everton",
+    "pts": 10.2,
+    "br": {
+     "form": 5,
+     "venueForm": 3.5,
+     "position": 0.7,
+     "h2h": 1
+    },
+    "form": "DDWDLLWWLD",
+    "venue": "DLDLDDDLWL",
+    "pos": 8,
+    "gf": 1,
+    "ga": 1.4
+   },
+   "h2hPlayed": 3,
+   "pick": "H",
+   "margin": 2.3,
+   "xg": [
+    1.5,
+    1.2
+   ],
+   "goals": 2.7,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 1.5,
+    "pts": [
+     4,
+     2.5
+    ],
+    "br": [
+     {
+      "form": 1,
+      "venueForm": 1,
+      "position": 0,
+      "h2h": 1,
+      "home": 3
+     },
+     {
+      "form": 2,
+      "venueForm": 1,
+      "position": 1,
+      "h2h": 1
+     }
+    ]
+   },
+   "madeAt": "2026-11-29T14:17:01.983Z"
   },
   {
    "id": "s-528zl2icfwoc7korh1rbw9d04",
@@ -5083,10 +4821,10 @@
    "home": {
     "id": "brentford",
     "name": "Brentford",
-    "pts": 9,
+    "pts": 13,
     "br": {
-     "form": 4,
-     "venueForm": 5,
+     "form": 6,
+     "venueForm": 7,
      "position": 0,
      "h2h": 0
     },
@@ -5099,11 +4837,11 @@
    "away": {
     "id": "arsenal",
     "name": "Arsenal",
-    "pts": 21,
+    "pts": 20.7,
     "br": {
-     "form": 8,
-     "venueForm": 7,
-     "position": 4,
+     "form": 8.5,
+     "venueForm": 7.5,
+     "position": 2.7,
      "h2h": 2
     },
     "form": "WWWLWWWWWD",
@@ -5114,7 +4852,7 @@
    },
    "h2hPlayed": 4,
    "pick": "A",
-   "margin": 12,
+   "margin": 7.7,
    "xg": [
     1.35,
     1.2
@@ -5145,7 +4883,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.063Z"
+   "madeAt": "2026-11-29T14:17:01.984Z"
   },
   {
    "id": "s-54bt4z6uy616ht0uuwwsierro",
@@ -5155,11 +4893,11 @@
    "home": {
     "id": "newcastle-united",
     "name": "Newcastle United",
-    "pts": 15,
+    "pts": 13.7,
     "br": {
-     "form": 3,
-     "venueForm": 3,
-     "position": 6,
+     "form": 4.5,
+     "venueForm": 4.5,
+     "position": 1.7,
      "h2h": 3
     },
     "form": "WDLWLLWLDD",
@@ -5171,10 +4909,10 @@
    "away": {
     "id": "manchester-united",
     "name": "Manchester United",
-    "pts": 3,
+    "pts": 8,
     "br": {
-     "form": 0,
-     "venueForm": 2,
+     "form": 2.5,
+     "venueForm": 4.5,
      "position": 0,
      "h2h": 1
     },
@@ -5186,7 +4924,7 @@
    },
    "h2hPlayed": 4,
    "pick": "H",
-   "margin": 12,
+   "margin": 5.7,
    "xg": [
     1.8,
     1.25
@@ -5196,16 +4934,16 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 7,
+    "margin": 5.25,
     "pts": [
-     7,
+     5.25,
      0
     ],
     "br": [
      {
       "form": 1,
       "venueForm": 1,
-      "position": 6,
+      "position": 2.5,
       "h2h": 3,
       "home": 3
      },
@@ -5217,7 +4955,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.063Z"
+   "madeAt": "2026-11-29T14:17:01.984Z"
   },
   {
    "id": "s-8zwgt0aershxs6kffs1s8ox78",
@@ -5227,11 +4965,11 @@
    "home": {
     "id": "barcelona",
     "name": "Barcelona",
-    "pts": 23,
+    "pts": 22.7,
     "br": {
      "form": 9,
      "venueForm": 9,
-     "position": 1,
+     "position": 0.7,
      "h2h": 4
     },
     "form": "WWWWWWLWWW",
@@ -5258,7 +4996,7 @@
    },
    "h2hPlayed": 5,
    "pick": "H",
-   "margin": 5,
+   "margin": 4.7,
    "xg": [
     2.25,
     1.75
@@ -5289,7 +5027,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-29T07:26:48.063Z"
+   "madeAt": "2026-11-29T14:17:01.984Z"
   }
  ],
  "review": {
@@ -8874,20 +8612,20 @@
   ]
  },
  "overall": {
-  "n": 253,
-  "correct": 126,
-  "ouN": 253,
-  "ouCorrect": 135,
-  "pct": 49.8,
-  "ouPct": 53.4
+  "n": 256,
+  "correct": 127,
+  "ouN": 256,
+  "ouCorrect": 137,
+  "pct": 49.6,
+  "ouPct": 53.5
  },
  "overallTuned": {
-  "n": 253,
-  "correct": 131,
-  "ouN": 253,
-  "ouCorrect": 135,
-  "pct": 51.8,
-  "ouPct": 53.4
+  "n": 256,
+  "correct": 132,
+  "ouN": 256,
+  "ouCorrect": 137,
+  "pct": 51.6,
+  "ouPct": 53.5
  },
  "overallBankers": {
   "n": 68,
