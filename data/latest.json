@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T07:31:37.356Z",
+ "generatedAt": "2026-11-30T22:52:16.862Z",
  "today": "2026-11-30",
  "window": [
   "2026-11-30",
@@ -114,366 +114,6 @@
  },
  "upcoming": [
   {
-   "id": "s-7wa42fo5j4i1houlskj8vw9as",
-   "lg": "italian-serie-a",
-   "ko": "2026-11-30T17:30:00Z",
-   "day": "2026-11-30",
-   "home": {
-    "id": "lecce",
-    "name": "Lecce",
-    "pts": 6,
-    "br": {
-     "form": 2.5,
-     "venueForm": 3.5,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "LWLLWLLLDL",
-    "venue": "WLDLWLWLLL",
-    "pos": 15,
-    "gf": 1,
-    "ga": 2.1
-   },
-   "away": {
-    "id": "atalanta",
-    "name": "Atalanta",
-    "pts": 11.7,
-    "br": {
-     "form": 3.5,
-     "venueForm": 4.5,
-     "position": 1.7,
-     "h2h": 2
-    },
-    "form": "LLLWLDDLWD",
-    "venue": "WDLWDLLLDW",
-    "pos": 12,
-    "gf": 1.8,
-    "ga": 2.3
-   },
-   "h2hPlayed": 3,
-   "pick": "A",
-   "margin": 5.7,
-   "xg": [
-    1.65,
-    1.95
-   ],
-   "goals": 3.6,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 0.75,
-    "pts": [
-     3,
-     2.25
-    ],
-    "br": [
-     {
-      "form": 0,
-      "venueForm": 1,
-      "position": 0,
-      "h2h": 0,
-      "home": 3
-     },
-     {
-      "form": 1,
-      "venueForm": 1,
-      "position": 2.5,
-      "h2h": 2
-     }
-    ]
-   },
-   "madeAt": "2026-11-30T07:31:37.342Z"
-  },
-  {
-   "id": "s-7v1indse0cqvt4pdx8grfe3v8",
-   "lg": "italian-serie-a",
-   "ko": "2026-11-30T19:45:00Z",
-   "day": "2026-11-30",
-   "home": {
-    "id": "cagliari",
-    "name": "Cagliari",
-    "pts": 11,
-    "br": {
-     "form": 4.5,
-     "venueForm": 5.5,
-     "position": 0,
-     "h2h": 1
-    },
-    "form": "WWWDLLLLWL",
-    "venue": "LWWLWLWDLW",
-    "pos": 11,
-    "gf": 0.9,
-    "ga": 1.6
-   },
-   "away": {
-    "id": "milan",
-    "name": "AC Milan",
-    "pts": 18.7,
-    "br": {
-     "form": 7.5,
-     "venueForm": 6.5,
-     "position": 3.7,
-     "h2h": 1
-    },
-    "form": "DDWDWWLWWW",
-    "venue": "LWLWWDDDWW",
-    "pos": 5,
-    "gf": 2.4,
-    "ga": 1.3
-   },
-   "h2hPlayed": 4,
-   "pick": "A",
-   "margin": 7.7,
-   "xg": [
-    1.1,
-    2
-   ],
-   "goals": 3.1,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "A",
-    "margin": 2.75,
-    "pts": [
-     4,
-     6.75
-    ],
-    "br": [
-     {
-      "form": 1,
-      "venueForm": 2,
-      "position": 0,
-      "h2h": 1,
-      "home": 3
-     },
-     {
-      "form": 4,
-      "venueForm": 2,
-      "position": 5.5,
-      "h2h": 1
-     }
-    ]
-   },
-   "madeAt": "2026-11-30T07:31:37.342Z"
-  },
-  {
-   "id": "s-86dwa9xjz32hxan7cmjerzb4k",
-   "lg": "spanish-la-liga",
-   "ko": "2026-11-30T20:00:00Z",
-   "day": "2026-11-30",
-   "home": {
-    "id": "espanyol",
-    "name": "Espanyol",
-    "pts": 11.5,
-    "br": {
-     "form": 4.5,
-     "venueForm": 4,
-     "position": 1,
-     "h2h": 2
-    },
-    "form": "DWLLDLLWDW",
-    "venue": "DLWDWLDLLD",
-    "pos": 12,
-    "gf": 0.9,
-    "ga": 1
-   },
-   "away": {
-    "id": "getafe",
-    "name": "Getafe",
-    "pts": 7,
-    "br": {
-     "form": 3.5,
-     "venueForm": 1.5,
-     "position": 0,
-     "h2h": 2
-    },
-    "form": "DDLWLDLWLL",
-    "venue": "LWDLLLLLLL",
-    "pos": 18,
-    "gf": 0.7,
-    "ga": 1.7
-   },
-   "h2hPlayed": 4,
-   "pick": "H",
-   "margin": 4.5,
-   "xg": [
-    1.3,
-    0.85
-   ],
-   "goals": 2.15,
-   "over": false,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 4.75,
-    "pts": [
-     5.75,
-     1
-    ],
-    "br": [
-     {
-      "form": 2,
-      "venueForm": 0,
-      "position": 1.5,
-      "h2h": 2,
-      "home": 3
-     },
-     {
-      "form": 1,
-      "venueForm": 0,
-      "position": 0,
-      "h2h": 2
-     }
-    ]
-   },
-   "madeAt": "2026-11-30T07:31:37.342Z"
-  },
-  {
-   "id": "s-47n0lqzg9l0frgilc5pet82z8",
-   "lg": "portuguese-primeira-liga",
-   "ko": "2026-11-30T20:15:00Z",
-   "day": "2026-11-30",
-   "home": {
-    "id": "ewsf6evtguu9j7k6js4tlgl89",
-    "name": "Casa Pia",
-    "pts": 7,
-    "br": {
-     "form": 3,
-     "venueForm": 2,
-     "position": 0,
-     "h2h": 2
-    },
-    "form": "LLLDLWLWLD",
-    "venue": "DLLDWLLLLL",
-    "pos": 16,
-    "gf": 0.6,
-    "ga": 1.9
-   },
-   "away": {
-    "id": "sporting-braga",
-    "name": "Sporting Braga",
-    "pts": 16,
-    "br": {
-     "form": 5.5,
-     "venueForm": 5.5,
-     "position": 3,
-     "h2h": 2
-    },
-    "form": "WWLWDLLLWW",
-    "venue": "WWLDDWLDLW",
-    "pos": 8,
-    "gf": 1.1,
-    "ga": 0.9
-   },
-   "h2hPlayed": 4,
-   "pick": "A",
-   "margin": 9,
-   "xg": [
-    0.75,
-    1.5
-   ],
-   "goals": 2.25,
-   "over": false,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 0.75,
-    "pts": [
-     5,
-     4.25
-    ],
-    "br": [
-     {
-      "form": 2,
-      "venueForm": 0,
-      "position": 0,
-      "h2h": 2,
-      "home": 3
-     },
-     {
-      "form": 2,
-      "venueForm": 2,
-      "position": 4.5,
-      "h2h": 2
-     }
-    ]
-   },
-   "madeAt": "2026-11-30T07:31:37.342Z"
-  },
-  {
-   "id": "s-497o9do22cfu6u8inymfbd5w4",
-   "lg": "portuguese-primeira-liga",
-   "ko": "2026-11-30T20:15:00Z",
-   "day": "2026-11-30",
-   "home": {
-    "id": "benfica",
-    "name": "Benfica",
-    "pts": 24.5,
-    "br": {
-     "form": 9,
-     "venueForm": 8.5,
-     "position": 5,
-     "h2h": 2
-    },
-    "form": "WWWWWLWWWW",
-    "venue": "DWWWDDWWWW",
-    "pos": 2,
-    "gf": 2.8,
-    "ga": 0.8
-   },
-   "away": {
-    "id": "5c0sf1eaipcxvdw9o22of2jdp",
-    "name": "Famalicão",
-    "pts": 10,
-    "br": {
-     "form": 4.5,
-     "venueForm": 5.5,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "LLDDDWLWLW",
-    "venue": "DDWDDLDWWL",
-    "pos": 11,
-    "gf": 1.4,
-    "ga": 1.3
-   },
-   "h2hPlayed": 3,
-   "pick": "H",
-   "margin": 14.5,
-   "xg": [
-    2.05,
-    1.1
-   ],
-   "goals": 3.15,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 7.75,
-    "pts": [
-     10.75,
-     3
-    ],
-    "br": [
-     {
-      "form": 4,
-      "venueForm": 4,
-      "position": 7.5,
-      "h2h": 2,
-      "home": 3
-     },
-     {
-      "form": 3,
-      "venueForm": 2,
-      "position": 0,
-      "h2h": 0
-     }
-    ]
-   },
-   "madeAt": "2026-11-30T07:31:37.342Z"
-  },
-  {
    "id": "s-2barnoy58womc9pxw3jh8qkgk",
    "lg": "league-one",
    "ko": "2026-12-01T19:00:00Z",
@@ -543,7 +183,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.342Z"
+   "madeAt": "2026-11-30T22:52:16.847Z"
   },
   {
    "id": "s-12hgjijheo2204kmfto48hgk4",
@@ -615,7 +255,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.344Z"
+   "madeAt": "2026-11-30T22:52:16.850Z"
   },
   {
    "id": "s-13qhhv0uym1oeb9po4bp801zo",
@@ -687,7 +327,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.344Z"
+   "madeAt": "2026-11-30T22:52:16.850Z"
   },
   {
    "id": "s-29d9xjl33379jfyafagretqms",
@@ -759,7 +399,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.343Z"
+   "madeAt": "2026-11-30T22:52:16.847Z"
   },
   {
    "id": "s-29ozdqhswbvrtan5flybs11jo",
@@ -831,7 +471,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.343Z"
+   "madeAt": "2026-11-30T22:52:16.847Z"
   },
   {
    "id": "s-2a0i1v2dqioxe8ftupk34b09g",
@@ -903,7 +543,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.343Z"
+   "madeAt": "2026-11-30T22:52:16.847Z"
   },
   {
    "id": "s-2ac1lpdky29yjj3tln50yk4k4",
@@ -975,7 +615,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.343Z"
+   "madeAt": "2026-11-30T22:52:16.848Z"
   },
   {
    "id": "s-2anjpx102mxhopo1eo8pvhxck",
@@ -1047,7 +687,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.343Z"
+   "madeAt": "2026-11-30T22:52:16.848Z"
   },
   {
    "id": "s-2az34gl4eveua9co8zoq0yxhw",
@@ -1119,7 +759,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.343Z"
+   "madeAt": "2026-11-30T22:52:16.848Z"
   },
   {
    "id": "s-2bm9oljeh4ums2tn94cub89p0",
@@ -1191,7 +831,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.343Z"
+   "madeAt": "2026-11-30T22:52:16.848Z"
   },
   {
    "id": "s-2bxrbz7xrwx4j32uqcru17cwk",
@@ -1263,7 +903,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.343Z"
+   "madeAt": "2026-11-30T22:52:16.848Z"
   },
   {
    "id": "s-2c9b3huf27f2p7d8dskhk4ahg",
@@ -1335,7 +975,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.343Z"
+   "madeAt": "2026-11-30T22:52:16.848Z"
   },
   {
    "id": "s-2ckef7bou7hzqtatgp0tcoftg",
@@ -1407,7 +1047,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.343Z"
+   "madeAt": "2026-11-30T22:52:16.848Z"
   },
   {
    "id": "s-2ckw6pnz871kubkqifq8u66tw",
@@ -1479,7 +1119,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.343Z"
+   "madeAt": "2026-11-30T22:52:16.848Z"
   },
   {
    "id": "s-2cwhtyw05zhlacd4nor8epi50",
@@ -1551,7 +1191,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.343Z"
+   "madeAt": "2026-11-30T22:52:16.848Z"
   },
   {
    "id": "s-2d8cqjsi6fbqcm6ufd0v5x1ck",
@@ -1623,7 +1263,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.343Z"
+   "madeAt": "2026-11-30T22:52:16.848Z"
   },
   {
    "id": "s-2dkeljrhsbh2r020jivycjod0",
@@ -1695,7 +1335,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.343Z"
+   "madeAt": "2026-11-30T22:52:16.850Z"
   },
   {
    "id": "s-2dw8af2fdy0p1njqx1k1bc8pg",
@@ -1767,7 +1407,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.344Z"
+   "madeAt": "2026-11-30T22:52:16.850Z"
   },
   {
    "id": "s-2e87hgdj74mlck90ogiigic5w",
@@ -1839,7 +1479,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.344Z"
+   "madeAt": "2026-11-30T22:52:16.850Z"
   },
   {
    "id": "s-2ekbv8ybbkhaog6lt4ks50mc4",
@@ -1911,7 +1551,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.344Z"
+   "madeAt": "2026-11-30T22:52:16.850Z"
   },
   {
    "id": "s-2ew7vvlc8sxwregusu962x5w4",
@@ -1983,7 +1623,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.344Z"
+   "madeAt": "2026-11-30T22:52:16.850Z"
   },
   {
    "id": "s-2f86gqopo5n4i03m6zxmdyolw",
@@ -2055,7 +1695,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.344Z"
+   "madeAt": "2026-11-30T22:52:16.850Z"
   },
   {
    "id": "s-2fk85qijqcxfs4p045x6nbg9g",
@@ -2127,7 +1767,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.344Z"
+   "madeAt": "2026-11-30T22:52:16.850Z"
   },
   {
    "id": "s-2g8kob5nkgh51qpxwt42x1qms",
@@ -2199,7 +1839,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.344Z"
+   "madeAt": "2026-11-30T22:52:16.850Z"
   },
   {
    "id": "s-32dyofdsf9qy4miysn3hf4xlg",
@@ -2271,7 +1911,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.344Z"
+   "madeAt": "2026-11-30T22:52:16.850Z"
   },
   {
    "id": "s-378yjvtswbdr3i61txt9dysk4",
@@ -2343,7 +1983,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.344Z"
+   "madeAt": "2026-11-30T22:52:16.850Z"
   },
   {
    "id": "s-w7g6xynv2xkk4k4i0zsaveok",
@@ -2415,7 +2055,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.344Z"
+   "madeAt": "2026-11-30T22:52:16.850Z"
   },
   {
    "id": "s-2cwkvahj588pl38ycu8nz5no4",
@@ -2487,7 +2127,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.344Z"
+   "madeAt": "2026-11-30T22:52:16.850Z"
   },
   {
    "id": "s-52xqxvu7y7hc67mvhinj4cums",
@@ -2559,7 +2199,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.344Z"
+   "madeAt": "2026-11-30T22:52:16.850Z"
   },
   {
    "id": "s-90jgc1ikn6gfk99ko3nxktb84",
@@ -2631,7 +2271,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.344Z"
+   "madeAt": "2026-11-30T22:52:16.850Z"
   },
   {
    "id": "s-52lc0z39gxa6uopeg4xcflwd0",
@@ -2703,7 +2343,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.344Z"
+   "madeAt": "2026-11-30T22:52:16.850Z"
   },
   {
    "id": "s-53a27wjesgizejpszo91w3fo4",
@@ -2775,7 +2415,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.345Z"
+   "madeAt": "2026-11-30T22:52:16.850Z"
   },
   {
    "id": "s-53mk1jiw224x1ku63z2bp06j8",
@@ -2851,7 +2491,7 @@
     "side": "H",
     "gap": 8.25
    },
-   "madeAt": "2026-11-30T07:31:37.345Z"
+   "madeAt": "2026-11-30T22:52:16.851Z"
   },
   {
    "id": "s-53z04m6lha8l3b3g8jf19xes4",
@@ -2923,7 +2563,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.345Z"
+   "madeAt": "2026-11-30T22:52:16.851Z"
   },
   {
    "id": "s-2h2moqyh619c1qm5ncmb627tg",
@@ -2995,7 +2635,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.345Z"
+   "madeAt": "2026-11-30T22:52:16.851Z"
   },
   {
    "id": "s-2hf4dgf47x5j7u8zwtbslkmxg",
@@ -3067,7 +2707,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.345Z"
+   "madeAt": "2026-11-30T22:52:16.851Z"
   },
   {
    "id": "s-2hriepk9lglw59pn8pq7kw2s4",
@@ -3139,7 +2779,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.345Z"
+   "madeAt": "2026-11-30T22:52:16.851Z"
   },
   {
    "id": "s-2i50tfpamsiq6vefjln6998us",
@@ -3211,7 +2851,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.345Z"
+   "madeAt": "2026-11-30T22:52:16.851Z"
   },
   {
    "id": "s-2ihhuc9ugiobiheav56u1mwb8",
@@ -3287,7 +2927,7 @@
     "side": "H",
     "gap": 9
    },
-   "madeAt": "2026-11-30T07:31:37.345Z"
+   "madeAt": "2026-11-30T22:52:16.851Z"
   },
   {
    "id": "s-2ityrnjj3redao03ylbsky5uc",
@@ -3359,7 +2999,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.345Z"
+   "madeAt": "2026-11-30T22:52:16.851Z"
   },
   {
    "id": "s-51k68t843d19lpl1nszm2fs44",
@@ -3431,7 +3071,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.345Z"
+   "madeAt": "2026-11-30T22:52:16.851Z"
   },
   {
    "id": "s-51wjt0puoi72ifaitud1stslw",
@@ -3503,7 +3143,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.345Z"
+   "madeAt": "2026-11-30T22:52:16.851Z"
   },
   {
    "id": "s-528zl2icfwoc7korh1rbw9d04",
@@ -3575,7 +3215,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.346Z"
+   "madeAt": "2026-11-30T22:52:16.851Z"
   },
   {
    "id": "s-54bt4z6uy616ht0uuwwsierro",
@@ -3647,7 +3287,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.346Z"
+   "madeAt": "2026-11-30T22:52:16.851Z"
   },
   {
    "id": "s-8zwgt0aershxs6kffs1s8ox78",
@@ -3719,7 +3359,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.346Z"
+   "madeAt": "2026-11-30T22:52:16.851Z"
   },
   {
    "id": "s-54o6696j9950up6ebiks6ip78",
@@ -3791,7 +3431,7 @@
      }
     ]
    },
-   "madeAt": "2026-11-30T07:31:37.347Z"
+   "madeAt": "2026-11-30T22:52:16.851Z"
   }
  ],
  "review": {
@@ -7525,20 +7165,20 @@
   ]
  },
  "overall": {
-  "n": 274,
-  "correct": 135,
-  "ouN": 274,
-  "ouCorrect": 148,
-  "pct": 49.3,
-  "ouPct": 54
+  "n": 279,
+  "correct": 138,
+  "ouN": 279,
+  "ouCorrect": 152,
+  "pct": 49.5,
+  "ouPct": 54.5
  },
  "overallTuned": {
-  "n": 274,
-  "correct": 140,
-  "ouN": 274,
-  "ouCorrect": 148,
-  "pct": 51.1,
-  "ouPct": 54
+  "n": 279,
+  "correct": 142,
+  "ouN": 279,
+  "ouCorrect": 152,
+  "pct": 50.9,
+  "ouPct": 54.5
  },
  "overallBankers": {
   "n": 71,

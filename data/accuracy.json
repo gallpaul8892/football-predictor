@@ -1,16 +1,16 @@
 {
  "overall": {
-  "n": 274,
-  "correct": 135,
-  "ouN": 274,
-  "ouCorrect": 148,
-  "pct": 49.3,
-  "ouPct": 54
+  "n": 279,
+  "correct": 138,
+  "ouN": 279,
+  "ouCorrect": 152,
+  "pct": 49.5,
+  "ouPct": 54.5
  },
  "actualDist": {
-  "H": 114,
-  "D": 67,
-  "A": 93
+  "H": 115,
+  "D": 69,
+  "A": 95
  },
  "byLeague": {
   "national-league-ns": {
@@ -54,12 +54,12 @@
    "ouPct": 42.9
   },
   "spanish-la-liga": {
-   "n": 19,
+   "n": 20,
    "correct": 8,
-   "ouN": 19,
-   "ouCorrect": 8,
-   "pct": 42.1,
-   "ouPct": 42.1
+   "ouN": 20,
+   "ouCorrect": 9,
+   "pct": 40,
+   "ouPct": 45
   },
   "championship": {
    "n": 36,
@@ -86,12 +86,12 @@
    "ouPct": 55
   },
   "italian-serie-a": {
-   "n": 18,
-   "correct": 12,
-   "ouN": 18,
-   "ouCorrect": 12,
-   "pct": 66.7,
-   "ouPct": 66.7
+   "n": 20,
+   "correct": 14,
+   "ouN": 20,
+   "ouCorrect": 13,
+   "pct": 70,
+   "ouPct": 65
   },
   "scottish-premiership": {
    "n": 14,
@@ -118,22 +118,22 @@
    "ouPct": 40
   },
   "portuguese-primeira-liga": {
-   "n": 7,
-   "correct": 4,
-   "ouN": 7,
-   "ouCorrect": 3,
-   "pct": 57.1,
-   "ouPct": 42.9
+   "n": 9,
+   "correct": 5,
+   "ouN": 9,
+   "ouCorrect": 5,
+   "pct": 55.6,
+   "ouPct": 55.6
   }
  },
  "byPick": {
   "H": {
-   "n": 131,
-   "correct": 73,
-   "ouN": 131,
-   "ouCorrect": 70,
-   "pct": 55.7,
-   "ouPct": 53.4
+   "n": 133,
+   "correct": 74,
+   "ouN": 133,
+   "ouCorrect": 72,
+   "pct": 55.6,
+   "ouPct": 54.1
   },
   "D": {
    "n": 25,
@@ -144,22 +144,22 @@
    "ouPct": 48
   },
   "A": {
-   "n": 118,
-   "correct": 54,
-   "ouN": 118,
-   "ouCorrect": 66,
-   "pct": 45.8,
-   "ouPct": 55.9
+   "n": 121,
+   "correct": 56,
+   "ouN": 121,
+   "ouCorrect": 68,
+   "pct": 46.3,
+   "ouPct": 56.2
   }
  },
  "byMargin": {
   "7-10": {
-   "n": 54,
-   "correct": 27,
-   "ouN": 54,
-   "ouCorrect": 31,
+   "n": 56,
+   "correct": 28,
+   "ouN": 56,
+   "ouCorrect": 32,
    "pct": 50,
-   "ouPct": 57.4
+   "ouPct": 57.1
   },
   "0-1": {
    "n": 25,
@@ -170,20 +170,20 @@
    "ouPct": 48
   },
   "11+": {
-   "n": 124,
-   "correct": 68,
-   "ouN": 124,
-   "ouCorrect": 65,
-   "pct": 54.8,
-   "ouPct": 52.4
+   "n": 125,
+   "correct": 69,
+   "ouN": 125,
+   "ouCorrect": 66,
+   "pct": 55.2,
+   "ouPct": 52.8
   },
   "4-6": {
-   "n": 46,
-   "correct": 20,
-   "ouN": 46,
-   "ouCorrect": 30,
-   "pct": 43.5,
-   "ouPct": 65.2
+   "n": 48,
+   "correct": 21,
+   "ouN": 48,
+   "ouCorrect": 32,
+   "pct": 43.8,
+   "ouPct": 66.7
   },
   "2-3": {
    "n": 25,
@@ -212,6 +212,15 @@
    "ouCorrect": 85,
    "pct": 45.2,
    "ouPct": 54.8
+  },
+  {
+   "week": "2026-11-30",
+   "n": 5,
+   "correct": 3,
+   "ouN": 5,
+   "ouCorrect": 4,
+   "pct": 60,
+   "ouPct": 80
   }
  ],
  "byTeam": {
@@ -437,17 +446,17 @@
    "backedPct": 50
   },
   "espanyol": {
-   "n": 1,
+   "n": 2,
    "correct": 0,
-   "ouN": 1,
-   "ouCorrect": 1,
+   "ouN": 2,
+   "ouCorrect": 2,
    "name": "Espanyol",
    "lg": "spanish-la-liga",
-   "backedN": 0,
+   "backedN": 1,
    "backedCorrect": 0,
    "pct": 0,
    "ouPct": 100,
-   "backedPct": null
+   "backedPct": 0
   },
   "blackpool": {
    "n": 3,
@@ -749,16 +758,16 @@
    "backedPct": 100
   },
   "cagliari": {
-   "n": 1,
-   "correct": 1,
-   "ouN": 1,
+   "n": 2,
+   "correct": 2,
+   "ouN": 2,
    "ouCorrect": 1,
    "name": "Cagliari",
    "lg": "italian-serie-a",
    "backedN": 0,
    "backedCorrect": 0,
    "pct": 100,
-   "ouPct": 100,
+   "ouPct": 50,
    "backedPct": null
   },
   "lazio": {
@@ -775,10 +784,10 @@
    "backedPct": 100
   },
   "lecce": {
-   "n": 1,
-   "correct": 1,
-   "ouN": 1,
-   "ouCorrect": 1,
+   "n": 2,
+   "correct": 2,
+   "ouN": 2,
+   "ouCorrect": 2,
    "name": "Lecce",
    "lg": "italian-serie-a",
    "backedN": 0,
@@ -3102,16 +3111,16 @@
    "backedPct": null
   },
   "milan": {
-   "n": 1,
-   "correct": 1,
-   "ouN": 1,
+   "n": 2,
+   "correct": 2,
+   "ouN": 2,
    "ouCorrect": 1,
    "name": "AC Milan",
    "lg": "italian-serie-a",
-   "backedN": 1,
-   "backedCorrect": 1,
+   "backedN": 2,
+   "backedCorrect": 2,
    "pct": 100,
-   "ouPct": 100,
+   "ouPct": 50,
    "backedPct": 100
   },
   "frosinone": {
@@ -3154,17 +3163,17 @@
    "backedPct": null
   },
   "atalanta": {
-   "n": 1,
-   "correct": 0,
-   "ouN": 1,
-   "ouCorrect": 1,
+   "n": 2,
+   "correct": 1,
+   "ouN": 2,
+   "ouCorrect": 2,
    "name": "Atalanta",
    "lg": "italian-serie-a",
-   "backedN": 0,
-   "backedCorrect": 0,
-   "pct": 0,
+   "backedN": 1,
+   "backedCorrect": 1,
+   "pct": 50,
    "ouPct": 100,
-   "backedPct": null
+   "backedPct": 100
   },
   "inter-milan": {
    "n": 2,
@@ -3180,16 +3189,16 @@
    "backedPct": 50
   },
   "getafe": {
-   "n": 1,
+   "n": 2,
    "correct": 1,
-   "ouN": 1,
-   "ouCorrect": 0,
+   "ouN": 2,
+   "ouCorrect": 1,
    "name": "Getafe",
    "lg": "spanish-la-liga",
    "backedN": 0,
    "backedCorrect": 0,
-   "pct": 100,
-   "ouPct": 0,
+   "pct": 50,
+   "ouPct": 50,
    "backedPct": null
   },
   "atletico-madrid": {
@@ -3464,21 +3473,73 @@
    "pct": 100,
    "ouPct": 0,
    "backedPct": null
+  },
+  "ewsf6evtguu9j7k6js4tlgl89": {
+   "n": 1,
+   "correct": 0,
+   "ouN": 1,
+   "ouCorrect": 1,
+   "name": "Casa Pia",
+   "lg": "portuguese-primeira-liga",
+   "backedN": 0,
+   "backedCorrect": 0,
+   "pct": 0,
+   "ouPct": 100,
+   "backedPct": null
+  },
+  "sporting-braga": {
+   "n": 1,
+   "correct": 0,
+   "ouN": 1,
+   "ouCorrect": 1,
+   "name": "Sporting Braga",
+   "lg": "portuguese-primeira-liga",
+   "backedN": 1,
+   "backedCorrect": 0,
+   "pct": 0,
+   "ouPct": 100,
+   "backedPct": 0
+  },
+  "benfica": {
+   "n": 1,
+   "correct": 1,
+   "ouN": 1,
+   "ouCorrect": 1,
+   "name": "Benfica",
+   "lg": "portuguese-primeira-liga",
+   "backedN": 1,
+   "backedCorrect": 1,
+   "pct": 100,
+   "ouPct": 100,
+   "backedPct": 100
+  },
+  "5c0sf1eaipcxvdw9o22of2jdp": {
+   "n": 1,
+   "correct": 1,
+   "ouN": 1,
+   "ouCorrect": 1,
+   "name": "Famalicão",
+   "lg": "portuguese-primeira-liga",
+   "backedN": 0,
+   "backedCorrect": 0,
+   "pct": 100,
+   "ouPct": 100,
+   "backedPct": null
   }
  },
  "tuned": {
   "overall": {
-   "n": 274,
-   "correct": 140,
-   "ouN": 274,
-   "ouCorrect": 148,
-   "pct": 51.1,
-   "ouPct": 54
+   "n": 279,
+   "correct": 142,
+   "ouN": 279,
+   "ouCorrect": 152,
+   "pct": 50.9,
+   "ouPct": 54.5
   },
   "actualDist": {
-   "H": 114,
-   "D": 67,
-   "A": 93
+   "H": 115,
+   "D": 69,
+   "A": 95
   },
   "byLeague": {
    "national-league-ns": {
@@ -3522,12 +3583,12 @@
     "ouPct": 42.9
    },
    "spanish-la-liga": {
-    "n": 19,
+    "n": 20,
     "correct": 9,
-    "ouN": 19,
-    "ouCorrect": 8,
-    "pct": 47.4,
-    "ouPct": 42.1
+    "ouN": 20,
+    "ouCorrect": 9,
+    "pct": 45,
+    "ouPct": 45
    },
    "championship": {
     "n": 36,
@@ -3554,12 +3615,12 @@
     "ouPct": 55
    },
    "italian-serie-a": {
-    "n": 18,
-    "correct": 13,
-    "ouN": 18,
-    "ouCorrect": 12,
-    "pct": 72.2,
-    "ouPct": 66.7
+    "n": 20,
+    "correct": 14,
+    "ouN": 20,
+    "ouCorrect": 13,
+    "pct": 70,
+    "ouPct": 65
    },
    "scottish-premiership": {
     "n": 14,
@@ -3586,30 +3647,30 @@
     "ouPct": 40
    },
    "portuguese-primeira-liga": {
-    "n": 7,
-    "correct": 2,
-    "ouN": 7,
-    "ouCorrect": 3,
-    "pct": 28.6,
-    "ouPct": 42.9
+    "n": 9,
+    "correct": 3,
+    "ouN": 9,
+    "ouCorrect": 5,
+    "pct": 33.3,
+    "ouPct": 55.6
    }
   },
   "byPick": {
    "H": {
-    "n": 176,
-    "correct": 93,
-    "ouN": 176,
-    "ouCorrect": 96,
-    "pct": 52.8,
-    "ouPct": 54.5
+    "n": 180,
+    "correct": 94,
+    "ouN": 180,
+    "ouCorrect": 100,
+    "pct": 52.2,
+    "ouPct": 55.6
    },
    "A": {
-    "n": 85,
-    "correct": 43,
-    "ouN": 85,
+    "n": 86,
+    "correct": 44,
+    "ouN": 86,
     "ouCorrect": 45,
-    "pct": 50.6,
-    "ouPct": 52.9
+    "pct": 51.2,
+    "ouPct": 52.3
    },
    "D": {
     "n": 13,
@@ -3622,28 +3683,28 @@
   },
   "byMargin": {
    "4-6": {
-    "n": 72,
+    "n": 73,
     "correct": 38,
-    "ouN": 72,
-    "ouCorrect": 38,
-    "pct": 52.8,
-    "ouPct": 52.8
+    "ouN": 73,
+    "ouCorrect": 39,
+    "pct": 52.1,
+    "ouPct": 53.4
    },
    "2-3": {
-    "n": 63,
-    "correct": 26,
-    "ouN": 63,
+    "n": 64,
+    "correct": 27,
+    "ouN": 64,
     "ouCorrect": 34,
-    "pct": 41.3,
-    "ouPct": 54
+    "pct": 42.2,
+    "ouPct": 53.1
    },
    "7-10": {
-    "n": 64,
-    "correct": 39,
-    "ouN": 64,
-    "ouCorrect": 32,
-    "pct": 60.9,
-    "ouPct": 50
+    "n": 65,
+    "correct": 40,
+    "ouN": 65,
+    "ouCorrect": 33,
+    "pct": 61.5,
+    "ouPct": 50.8
    },
    "11+": {
     "n": 32,
@@ -3654,12 +3715,12 @@
     "ouPct": 50
    },
    "0-1": {
-    "n": 43,
+    "n": 45,
     "correct": 20,
-    "ouN": 43,
-    "ouCorrect": 28,
-    "pct": 46.5,
-    "ouPct": 65.1
+    "ouN": 45,
+    "ouCorrect": 30,
+    "pct": 44.4,
+    "ouPct": 66.7
    }
   },
   "byWeek": [
@@ -3680,6 +3741,15 @@
     "ouCorrect": 85,
     "pct": 49,
     "ouPct": 54.8
+   },
+   {
+    "week": "2026-11-30",
+    "n": 5,
+    "correct": 2,
+    "ouN": 5,
+    "ouCorrect": 4,
+    "pct": 40,
+    "ouPct": 80
    }
   ],
   "byTeam": {
@@ -3905,17 +3975,17 @@
     "backedPct": 50
    },
    "espanyol": {
-    "n": 1,
+    "n": 2,
     "correct": 0,
-    "ouN": 1,
-    "ouCorrect": 1,
+    "ouN": 2,
+    "ouCorrect": 2,
     "name": "Espanyol",
     "lg": "spanish-la-liga",
-    "backedN": 0,
+    "backedN": 1,
     "backedCorrect": 0,
     "pct": 0,
     "ouPct": 100,
-    "backedPct": null
+    "backedPct": 0
    },
    "blackpool": {
     "n": 3,
@@ -4217,16 +4287,16 @@
     "backedPct": 100
    },
    "cagliari": {
-    "n": 1,
-    "correct": 1,
-    "ouN": 1,
+    "n": 2,
+    "correct": 2,
+    "ouN": 2,
     "ouCorrect": 1,
     "name": "Cagliari",
     "lg": "italian-serie-a",
     "backedN": 0,
     "backedCorrect": 0,
     "pct": 100,
-    "ouPct": 100,
+    "ouPct": 50,
     "backedPct": null
    },
    "lazio": {
@@ -4243,17 +4313,17 @@
     "backedPct": 100
    },
    "lecce": {
-    "n": 1,
+    "n": 2,
     "correct": 1,
-    "ouN": 1,
-    "ouCorrect": 1,
+    "ouN": 2,
+    "ouCorrect": 2,
     "name": "Lecce",
     "lg": "italian-serie-a",
-    "backedN": 0,
+    "backedN": 1,
     "backedCorrect": 0,
-    "pct": 100,
+    "pct": 50,
     "ouPct": 100,
-    "backedPct": null
+    "backedPct": 0
    },
    "bayer-leverkusen": {
     "n": 2,
@@ -6570,16 +6640,16 @@
     "backedPct": null
    },
    "milan": {
-    "n": 1,
-    "correct": 1,
-    "ouN": 1,
+    "n": 2,
+    "correct": 2,
+    "ouN": 2,
     "ouCorrect": 1,
     "name": "AC Milan",
     "lg": "italian-serie-a",
-    "backedN": 1,
-    "backedCorrect": 1,
+    "backedN": 2,
+    "backedCorrect": 2,
     "pct": 100,
-    "ouPct": 100,
+    "ouPct": 50,
     "backedPct": 100
    },
    "frosinone": {
@@ -6622,10 +6692,10 @@
     "backedPct": null
    },
    "atalanta": {
-    "n": 1,
+    "n": 2,
     "correct": 0,
-    "ouN": 1,
-    "ouCorrect": 1,
+    "ouN": 2,
+    "ouCorrect": 2,
     "name": "Atalanta",
     "lg": "italian-serie-a",
     "backedN": 0,
@@ -6648,16 +6718,16 @@
     "backedPct": 50
    },
    "getafe": {
-    "n": 1,
+    "n": 2,
     "correct": 1,
-    "ouN": 1,
-    "ouCorrect": 0,
+    "ouN": 2,
+    "ouCorrect": 1,
     "name": "Getafe",
     "lg": "spanish-la-liga",
     "backedN": 0,
     "backedCorrect": 0,
-    "pct": 100,
-    "ouPct": 0,
+    "pct": 50,
+    "ouPct": 50,
     "backedPct": null
    },
    "atletico-madrid": {
@@ -6931,6 +7001,58 @@
     "backedCorrect": 0,
     "pct": 100,
     "ouPct": 0,
+    "backedPct": null
+   },
+   "ewsf6evtguu9j7k6js4tlgl89": {
+    "n": 1,
+    "correct": 0,
+    "ouN": 1,
+    "ouCorrect": 1,
+    "name": "Casa Pia",
+    "lg": "portuguese-primeira-liga",
+    "backedN": 1,
+    "backedCorrect": 0,
+    "pct": 0,
+    "ouPct": 100,
+    "backedPct": 0
+   },
+   "sporting-braga": {
+    "n": 1,
+    "correct": 0,
+    "ouN": 1,
+    "ouCorrect": 1,
+    "name": "Sporting Braga",
+    "lg": "portuguese-primeira-liga",
+    "backedN": 0,
+    "backedCorrect": 0,
+    "pct": 0,
+    "ouPct": 100,
+    "backedPct": null
+   },
+   "benfica": {
+    "n": 1,
+    "correct": 1,
+    "ouN": 1,
+    "ouCorrect": 1,
+    "name": "Benfica",
+    "lg": "portuguese-primeira-liga",
+    "backedN": 1,
+    "backedCorrect": 1,
+    "pct": 100,
+    "ouPct": 100,
+    "backedPct": 100
+   },
+   "5c0sf1eaipcxvdw9o22of2jdp": {
+    "n": 1,
+    "correct": 1,
+    "ouN": 1,
+    "ouCorrect": 1,
+    "name": "Famalicão",
+    "lg": "portuguese-primeira-liga",
+    "backedN": 0,
+    "backedCorrect": 0,
+    "pct": 100,
+    "ouPct": 100,
     "backedPct": null
    }
   }
@@ -8671,5 +8793,5 @@
    }
   }
  },
- "generatedAt": "2026-11-30T07:31:37.352Z"
+ "generatedAt": "2026-11-30T22:52:16.858Z"
 }
