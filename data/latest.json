@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T07:38:25.499Z",
+ "generatedAt": "2026-12-02T22:52:31.677Z",
  "today": "2026-12-02",
  "window": [
   "2026-12-02",
@@ -114,1166 +114,6 @@
  },
  "upcoming": [
   {
-   "id": "s-90jgc1ikn6gfk99ko3nxktb84",
-   "lg": "spanish-la-liga",
-   "ko": "2026-12-02T18:00:00Z",
-   "day": "2026-12-02",
-   "home": {
-    "id": "real-sociedad",
-    "name": "Real Sociedad",
-    "pts": 11,
-    "br": {
-     "form": 6,
-     "venueForm": 5,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "WLWWWWLWLL",
-    "venue": "LDLWDLWWWL",
-    "pos": 6,
-    "gf": 2.2,
-    "ga": 2.1
-   },
-   "away": {
-    "id": "real-madrid",
-    "name": "Real Madrid",
-    "pts": 22.7,
-    "br": {
-     "form": 8,
-     "venueForm": 7,
-     "position": 3.7,
-     "h2h": 4
-    },
-    "form": "WWLWWWWWWL",
-    "venue": "WLWWLWLWWW",
-    "pos": 3,
-    "gf": 2.4,
-    "ga": 1
-   },
-   "h2hPlayed": 4,
-   "pick": "A",
-   "margin": 11.7,
-   "xg": [
-    1.6,
-    2.25
-   ],
-   "goals": 3.85,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "A",
-    "margin": 1.75,
-    "pts": [
-     5,
-     6.75
-    ],
-    "br": [
-     {
-      "form": 2,
-      "venueForm": 3,
-      "position": 0,
-      "h2h": 0,
-      "home": 3
-     },
-     {
-      "form": 4,
-      "venueForm": 4,
-      "position": 5.5,
-      "h2h": 4
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.480Z"
-  },
-  {
-   "id": "s-52lc0z39gxa6uopeg4xcflwd0",
-   "lg": "premier-league",
-   "ko": "2026-12-02T19:30:00Z",
-   "day": "2026-12-02",
-   "home": {
-    "id": "chelsea",
-    "name": "Chelsea",
-    "pts": 12,
-    "br": {
-     "form": 3.5,
-     "venueForm": 4.5,
-     "position": 3,
-     "h2h": 1
-    },
-    "form": "LDLWWLWLLL",
-    "venue": "LLLWWDWLWL",
-    "pos": 11,
-    "gf": 1.5,
-    "ga": 1.8
-   },
-   "away": {
-    "id": "crystal-palace",
-    "name": "Crystal Palace",
-    "pts": 4.5,
-    "br": {
-     "form": 2.5,
-     "venueForm": 2,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "WLDWLLLLLL",
-    "venue": "LLLDLWDLLL",
-    "pos": 20,
-    "gf": 1.3,
-    "ga": 2.4
-   },
-   "h2hPlayed": 3,
-   "pick": "H",
-   "margin": 7.5,
-   "xg": [
-    1.95,
-    1.55
-   ],
-   "goals": 3.5,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 6.25,
-    "pts": [
-     6.25,
-     0
-    ],
-    "br": [
-     {
-      "form": 1,
-      "venueForm": 2,
-      "position": 4.5,
-      "h2h": 1,
-      "home": 3
-     },
-     {
-      "form": 0,
-      "venueForm": 1,
-      "position": 0,
-      "h2h": 0
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.480Z"
-  },
-  {
-   "id": "s-53a27wjesgizejpszo91w3fo4",
-   "lg": "premier-league",
-   "ko": "2026-12-02T19:30:00Z",
-   "day": "2026-12-02",
-   "home": {
-    "id": "hull-city",
-    "name": "Hull City",
-    "pts": 13.2,
-    "br": {
-     "form": 4.5,
-     "venueForm": 7,
-     "position": 1.7,
-     "h2h": 0
-    },
-    "form": "DDLDLDDLWW",
-    "venue": "DWDWWDDDDW",
-    "pos": 9,
-    "gf": 1.3,
-    "ga": 1.3
-   },
-   "away": {
-    "id": "nottingham-forest",
-    "name": "Nottingham Forest",
-    "pts": 9,
-    "br": {
-     "form": 4,
-     "venueForm": 5,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "DWLLLDLWLW",
-    "venue": "WWWLDWLDLL",
-    "pos": 15,
-    "gf": 1,
-    "ga": 1.4
-   },
-   "h2hPlayed": 0,
-   "pick": "H",
-   "margin": 4.2,
-   "xg": [
-    1.35,
-    1.15
-   ],
-   "goals": 2.5,
-   "over": false,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 4.25,
-    "pts": [
-     6.25,
-     2
-    ],
-    "br": [
-     {
-      "form": 2,
-      "venueForm": 1,
-      "position": 2.5,
-      "h2h": 0,
-      "home": 3
-     },
-     {
-      "form": 2,
-      "venueForm": 1,
-      "position": 0,
-      "h2h": 0
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.480Z"
-  },
-  {
-   "id": "s-53mk1jiw224x1ku63z2bp06j8",
-   "lg": "premier-league",
-   "ko": "2026-12-02T19:30:00Z",
-   "day": "2026-12-02",
-   "home": {
-    "id": "liverpool",
-    "name": "Liverpool",
-    "pts": 18.3,
-    "br": {
-     "form": 7,
-     "venueForm": 6,
-     "position": 4.3,
-     "h2h": 1
-    },
-    "form": "WDWLWWLWWD",
-    "venue": "WWDDDDLWLW",
-    "pos": 4,
-    "gf": 1.5,
-    "ga": 0.7
-   },
-   "away": {
-    "id": "sunderland",
-    "name": "Sunderland",
-    "pts": 6,
-    "br": {
-     "form": 2.5,
-     "venueForm": 3.5,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "DLLLLDLWDL",
-    "venue": "WLDWLDLLLD",
-    "pos": 18,
-    "gf": 0.6,
-    "ga": 1.7
-   },
-   "h2hPlayed": 2,
-   "pick": "H",
-   "margin": 12.3,
-   "xg": [
-    1.6,
-    0.65
-   ],
-   "goals": 2.25,
-   "over": false,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 8.25,
-    "pts": [
-     9.25,
-     1
-    ],
-    "br": [
-     {
-      "form": 3,
-      "venueForm": 2,
-      "position": 6.5,
-      "h2h": 1,
-      "home": 3
-     },
-     {
-      "form": 1,
-      "venueForm": 0,
-      "position": 0,
-      "h2h": 0
-     }
-    ]
-   },
-   "banker": {
-    "side": "H",
-    "gap": 8.25
-   },
-   "madeAt": "2026-12-02T07:38:25.481Z"
-  },
-  {
-   "id": "s-53z04m6lha8l3b3g8jf19xes4",
-   "lg": "premier-league",
-   "ko": "2026-12-02T19:30:00Z",
-   "day": "2026-12-02",
-   "home": {
-    "id": "manchester-city",
-    "name": "Manchester City",
-    "pts": 16.5,
-    "br": {
-     "form": 6,
-     "venueForm": 7.5,
-     "position": 1,
-     "h2h": 2
-    },
-    "form": "WWWWWLLLDD",
-    "venue": "WWWLWWWWLD",
-    "pos": 2,
-    "gf": 1.8,
-    "ga": 1.4
-   },
-   "away": {
-    "id": "leeds-united",
-    "name": "Leeds United",
-    "pts": 11,
-    "br": {
-     "form": 6,
-     "venueForm": 5,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "DWDLDDLWWW",
-    "venue": "WDDLWDLDLW",
-    "pos": 7,
-    "gf": 1.5,
-    "ga": 0.8
-   },
-   "h2hPlayed": 2,
-   "pick": "H",
-   "margin": 5.5,
-   "xg": [
-    1.3,
-    1.45
-   ],
-   "goals": 2.75,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 0.75,
-    "pts": [
-     3.75,
-     3
-    ],
-    "br": [
-     {
-      "form": 0,
-      "venueForm": 3,
-      "position": 1.5,
-      "h2h": 2,
-      "home": 3
-     },
-     {
-      "form": 3,
-      "venueForm": 1,
-      "position": 0,
-      "h2h": 0
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.481Z"
-  },
-  {
-   "id": "s-2h2moqyh619c1qm5ncmb627tg",
-   "lg": "scottish-premiership",
-   "ko": "2026-12-02T19:45:00Z",
-   "day": "2026-12-02",
-   "home": {
-    "id": "dundee",
-    "name": "Dundee",
-    "pts": 11.5,
-    "br": {
-     "form": 3.5,
-     "venueForm": 7,
-     "position": 0,
-     "h2h": 1
-    },
-    "form": "LWWDLWLLLL",
-    "venue": "WWWWLDWDWL",
-    "pos": 8,
-    "gf": 1.3,
-    "ga": 2.3
-   },
-   "away": {
-    "id": "celtic",
-    "name": "Celtic",
-    "pts": 24.2,
-    "br": {
-     "form": 6.5,
-     "venueForm": 8,
-     "position": 5.7,
-     "h2h": 4
-    },
-    "form": "WLWWWDLWWL",
-    "venue": "WWWWWWWWLL",
-    "pos": 2,
-    "gf": 2,
-    "ga": 1.1
-   },
-   "h2hPlayed": 6,
-   "pick": "A",
-   "margin": 12.7,
-   "xg": [
-    1.2,
-    2.15
-   ],
-   "goals": 3.35,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "A",
-    "margin": 2.25,
-    "pts": [
-     4,
-     6.25
-    ],
-    "br": [
-     {
-      "form": 1,
-      "venueForm": 2,
-      "position": 0,
-      "h2h": 1,
-      "home": 3
-     },
-     {
-      "form": 2,
-      "venueForm": 3,
-      "position": 8.5,
-      "h2h": 4
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.481Z"
-  },
-  {
-   "id": "s-2hf4dgf47x5j7u8zwtbslkmxg",
-   "lg": "scottish-premiership",
-   "ko": "2026-12-02T19:45:00Z",
-   "day": "2026-12-02",
-   "home": {
-    "id": "falkirk",
-    "name": "Falkirk",
-    "pts": 18.2,
-    "br": {
-     "form": 7.5,
-     "venueForm": 5,
-     "position": 2.7,
-     "h2h": 3
-    },
-    "form": "WDLWWWWWWL",
-    "venue": "WLLLLWLWWW",
-    "pos": 4,
-    "gf": 2,
-    "ga": 1
-   },
-   "away": {
-    "id": "motherwell",
-    "name": "Motherwell",
-    "pts": 7.5,
-    "br": {
-     "form": 3,
-     "venueForm": 4.5,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "LLLLLDWDLW",
-    "venue": "WLWWDLLLDD",
-    "pos": 9,
-    "gf": 1.1,
-    "ga": 1.8
-   },
-   "h2hPlayed": 5,
-   "pick": "H",
-   "margin": 10.7,
-   "xg": [
-    1.9,
-    1.05
-   ],
-   "goals": 2.95,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 7,
-    "pts": [
-     9,
-     2
-    ],
-    "br": [
-     {
-      "form": 4,
-      "venueForm": 4,
-      "position": 4,
-      "h2h": 3,
-      "home": 3
-     },
-     {
-      "form": 2,
-      "venueForm": 0,
-      "position": 0,
-      "h2h": 0
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.481Z"
-  },
-  {
-   "id": "s-2hriepk9lglw59pn8pq7kw2s4",
-   "lg": "scottish-premiership",
-   "ko": "2026-12-02T19:45:00Z",
-   "day": "2026-12-02",
-   "home": {
-    "id": "heart-of-midlothian",
-    "name": "Heart of Midlothian",
-    "pts": 19.5,
-    "br": {
-     "form": 6,
-     "venueForm": 8.5,
-     "position": 3,
-     "h2h": 2
-    },
-    "form": "WLDWLWDLWW",
-    "venue": "WWWWWWWDLW",
-    "pos": 3,
-    "gf": 2.7,
-    "ga": 1.9
-   },
-   "away": {
-    "id": "aberdeen",
-    "name": "Aberdeen",
-    "pts": 9.5,
-    "br": {
-     "form": 4.5,
-     "venueForm": 3,
-     "position": 0,
-     "h2h": 2
-    },
-    "form": "WDLWLLLWLW",
-    "venue": "LDLLLWDLWL",
-    "pos": 7,
-    "gf": 1.8,
-    "ga": 1.6
-   },
-   "h2hPlayed": 6,
-   "pick": "H",
-   "margin": 10,
-   "xg": [
-    2.15,
-    1.85
-   ],
-   "goals": 4,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 6.25,
-    "pts": [
-     8.25,
-     2
-    ],
-    "br": [
-     {
-      "form": 3,
-      "venueForm": 3,
-      "position": 4.5,
-      "h2h": 2,
-      "home": 3
-     },
-     {
-      "form": 2,
-      "venueForm": 2,
-      "position": 0,
-      "h2h": 2
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.481Z"
-  },
-  {
-   "id": "s-2i50tfpamsiq6vefjln6998us",
-   "lg": "scottish-premiership",
-   "ko": "2026-12-02T19:45:00Z",
-   "day": "2026-12-02",
-   "home": {
-    "id": "kilmarnock",
-    "name": "Kilmarnock",
-    "pts": 9.5,
-    "br": {
-     "form": 4,
-     "venueForm": 4.5,
-     "position": 0,
-     "h2h": 1
-    },
-    "form": "WDLWLLDLLW",
-    "venue": "DWWLLLDWDL",
-    "pos": 12,
-    "gf": 1.5,
-    "ga": 2
-   },
-   "away": {
-    "id": "hibernian",
-    "name": "Hibernian",
-    "pts": 12.2,
-    "br": {
-     "form": 3,
-     "venueForm": 5.5,
-     "position": 0.7,
-     "h2h": 3
-    },
-    "form": "LDLLLDWLWL",
-    "venue": "LWWWWLLDWL",
-    "pos": 10,
-    "gf": 1,
-    "ga": 1.6
-   },
-   "h2hPlayed": 6,
-   "pick": "A",
-   "margin": 2.7,
-   "xg": [
-    1.55,
-    1.5
-   ],
-   "goals": 3.05,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 1.5,
-    "pts": [
-     4,
-     2.5
-    ],
-    "br": [
-     {
-      "form": 1,
-      "venueForm": 1,
-      "position": 0,
-      "h2h": 1,
-      "home": 3
-     },
-     {
-      "form": 2,
-      "venueForm": 1,
-      "position": 1,
-      "h2h": 3
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.481Z"
-  },
-  {
-   "id": "s-2ihhuc9ugiobiheav56u1mwb8",
-   "lg": "scottish-premiership",
-   "ko": "2026-12-02T19:45:00Z",
-   "day": "2026-12-02",
-   "home": {
-    "id": "rangers",
-    "name": "Rangers",
-    "pts": 24.3,
-    "br": {
-     "form": 9,
-     "venueForm": 7,
-     "position": 5.3,
-     "h2h": 3
-    },
-    "form": "WWWDWDWWWW",
-    "venue": "WLLLWWWWWW",
-    "pos": 1,
-    "gf": 2.2,
-    "ga": 0.9
-   },
-   "away": {
-    "id": "dundee-united",
-    "name": "Dundee United",
-    "pts": 10.5,
-    "br": {
-     "form": 6,
-     "venueForm": 4.5,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "LDWWDWDDWL",
-    "venue": "LLDLWLWDDW",
-    "pos": 6,
-    "gf": 1.8,
-    "ga": 1.7
-   },
-   "h2hPlayed": 7,
-   "pick": "H",
-   "margin": 13.8,
-   "xg": [
-    1.95,
-    1.35
-   ],
-   "goals": 3.3,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 9,
-    "pts": [
-     11,
-     2
-    ],
-    "br": [
-     {
-      "form": 4,
-      "venueForm": 5,
-      "position": 8,
-      "h2h": 3,
-      "home": 3
-     },
-     {
-      "form": 2,
-      "venueForm": 2,
-      "position": 0,
-      "h2h": 0
-     }
-    ]
-   },
-   "banker": {
-    "side": "H",
-    "gap": 9
-   },
-   "madeAt": "2026-12-02T07:38:25.481Z"
-  },
-  {
-   "id": "s-2ityrnjj3redao03ylbsky5uc",
-   "lg": "scottish-premiership",
-   "ko": "2026-12-02T19:45:00Z",
-   "day": "2026-12-02",
-   "home": {
-    "id": "st-johnstone",
-    "name": "St. Johnstone",
-    "pts": 15,
-    "br": {
-     "form": 5,
-     "venueForm": 7,
-     "position": 2,
-     "h2h": 1
-    },
-    "form": "LDWDLDDWLW",
-    "venue": "DWWWWLDDDW",
-    "pos": 5,
-    "gf": 1.7,
-    "ga": 1.6
-   },
-   "away": {
-    "id": "st-mirren",
-    "name": "St. Mirren",
-    "pts": 7,
-    "br": {
-     "form": 1.5,
-     "venueForm": 3.5,
-     "position": 0,
-     "h2h": 2
-    },
-    "form": "LLLLWDLLLL",
-    "venue": "LWDWWLLLLL",
-    "pos": 11,
-    "gf": 0.6,
-    "ga": 2.5
-   },
-   "h2hPlayed": 3,
-   "pick": "H",
-   "margin": 8,
-   "xg": [
-    2.1,
-    1.1
-   ],
-   "goals": 3.2,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 6.5,
-    "pts": [
-     6.5,
-     0
-    ],
-    "br": [
-     {
-      "form": 2,
-      "venueForm": 1,
-      "position": 3,
-      "h2h": 1,
-      "home": 3
-     },
-     {
-      "form": 0,
-      "venueForm": 0,
-      "position": 0,
-      "h2h": 2
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.481Z"
-  },
-  {
-   "id": "s-51k68t843d19lpl1nszm2fs44",
-   "lg": "premier-league",
-   "ko": "2026-12-02T20:15:00Z",
-   "day": "2026-12-02",
-   "home": {
-    "id": "afc-bournemouth",
-    "name": "Bournemouth",
-    "pts": 14.5,
-    "br": {
-     "form": 7,
-     "venueForm": 6.5,
-     "position": 0,
-     "h2h": 1
-    },
-    "form": "DDLLWWWWWW",
-    "venue": "DDWDDDLWWW",
-    "pos": 5,
-    "gf": 1.8,
-    "ga": 1.2
-   },
-   "away": {
-    "id": "brighton-and-hove-albion",
-    "name": "Brighton & Hove Albion",
-    "pts": 13.3,
-    "br": {
-     "form": 6.5,
-     "venueForm": 4.5,
-     "position": 0.3,
-     "h2h": 2
-    },
-    "form": "DWWWWLWWLL",
-    "venue": "WDLLLWWLWL",
-    "pos": 3,
-    "gf": 1.9,
-    "ga": 0.6
-   },
-   "h2hPlayed": 4,
-   "pick": "H",
-   "margin": 1.2,
-   "xg": [
-    1.2,
-    1.55
-   ],
-   "goals": 2.75,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 5.75,
-    "pts": [
-     8,
-     2.25
-    ],
-    "br": [
-     {
-      "form": 5,
-      "venueForm": 3,
-      "position": 0,
-      "h2h": 1,
-      "home": 3
-     },
-     {
-      "form": 2,
-      "venueForm": 3,
-      "position": 0.5,
-      "h2h": 2
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.481Z"
-  },
-  {
-   "id": "s-51wjt0puoi72ifaitud1stslw",
-   "lg": "premier-league",
-   "ko": "2026-12-02T20:15:00Z",
-   "day": "2026-12-02",
-   "home": {
-    "id": "aston-villa",
-    "name": "Aston Villa",
-    "pts": 12.5,
-    "br": {
-     "form": 6,
-     "venueForm": 5.5,
-     "position": 0,
-     "h2h": 1
-    },
-    "form": "DLWDWWDDDD",
-    "venue": "WWLWLLDWDD",
-    "pos": 13,
-    "gf": 1.6,
-    "ga": 1.4
-   },
-   "away": {
-    "id": "everton",
-    "name": "Everton",
-    "pts": 10.2,
-    "br": {
-     "form": 5,
-     "venueForm": 3.5,
-     "position": 0.7,
-     "h2h": 1
-    },
-    "form": "DDWDLLWWLD",
-    "venue": "DLDLDDDLWL",
-    "pos": 10,
-    "gf": 1,
-    "ga": 1.4
-   },
-   "h2hPlayed": 3,
-   "pick": "H",
-   "margin": 2.3,
-   "xg": [
-    1.5,
-    1.2
-   ],
-   "goals": 2.7,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 1.5,
-    "pts": [
-     4,
-     2.5
-    ],
-    "br": [
-     {
-      "form": 1,
-      "venueForm": 1,
-      "position": 0,
-      "h2h": 1,
-      "home": 3
-     },
-     {
-      "form": 2,
-      "venueForm": 1,
-      "position": 1,
-      "h2h": 1
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.481Z"
-  },
-  {
-   "id": "s-528zl2icfwoc7korh1rbw9d04",
-   "lg": "premier-league",
-   "ko": "2026-12-02T20:15:00Z",
-   "day": "2026-12-02",
-   "home": {
-    "id": "brentford",
-    "name": "Brentford",
-    "pts": 13,
-    "br": {
-     "form": 6,
-     "venueForm": 7,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "DDWDLDWLWW",
-    "venue": "DDWDWDWLWW",
-    "pos": 6,
-    "gf": 2,
-    "ga": 1
-   },
-   "away": {
-    "id": "arsenal",
-    "name": "Arsenal",
-    "pts": 20.5,
-    "br": {
-     "form": 8,
-     "venueForm": 7.5,
-     "position": 3,
-     "h2h": 2
-    },
-    "form": "WWLWWWWWDD",
-    "venue": "WLWWWWLWWD",
-    "pos": 1,
-    "gf": 1.5,
-    "ga": 0.9
-   },
-   "h2hPlayed": 4,
-   "pick": "A",
-   "margin": 7.5,
-   "xg": [
-    1.45,
-    1.25
-   ],
-   "goals": 2.7,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 0.75,
-    "pts": [
-     6,
-     5.25
-    ],
-    "br": [
-     {
-      "form": 3,
-      "venueForm": 3,
-      "position": 0,
-      "h2h": 0,
-      "home": 3
-     },
-     {
-      "form": 3,
-      "venueForm": 3,
-      "position": 4.5,
-      "h2h": 2
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.481Z"
-  },
-  {
-   "id": "s-54bt4z6uy616ht0uuwwsierro",
-   "lg": "premier-league",
-   "ko": "2026-12-02T20:15:00Z",
-   "day": "2026-12-02",
-   "home": {
-    "id": "newcastle-united",
-    "name": "Newcastle United",
-    "pts": 14.7,
-    "br": {
-     "form": 4.5,
-     "venueForm": 4.5,
-     "position": 2.7,
-     "h2h": 3
-    },
-    "form": "DLWLLWLDDW",
-    "venue": "LLWWDDWLLD",
-    "pos": 12,
-    "gf": 1.2,
-    "ga": 1.6
-   },
-   "away": {
-    "id": "manchester-united",
-    "name": "Manchester United",
-    "pts": 8,
-    "br": {
-     "form": 2.5,
-     "venueForm": 4.5,
-     "position": 0,
-     "h2h": 1
-    },
-    "form": "DLDDDLLDLL",
-    "venue": "DWDWLDDDLL",
-    "pos": 19,
-    "gf": 0.9,
-    "ga": 2.3
-   },
-   "h2hPlayed": 4,
-   "pick": "H",
-   "margin": 6.7,
-   "xg": [
-    1.75,
-    1.25
-   ],
-   "goals": 3,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 7,
-    "pts": [
-     7,
-     0
-    ],
-    "br": [
-     {
-      "form": 2,
-      "venueForm": 1,
-      "position": 4,
-      "h2h": 3,
-      "home": 3
-     },
-     {
-      "form": 0,
-      "venueForm": 0,
-      "position": 0,
-      "h2h": 1
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.481Z"
-  },
-  {
-   "id": "s-8zwgt0aershxs6kffs1s8ox78",
-   "lg": "spanish-la-liga",
-   "ko": "2026-12-02T20:30:00Z",
-   "day": "2026-12-02",
-   "home": {
-    "id": "barcelona",
-    "name": "Barcelona",
-    "pts": 23.7,
-    "br": {
-     "form": 9,
-     "venueForm": 9,
-     "position": 1.7,
-     "h2h": 4
-    },
-    "form": "WWWWWLWWWW",
-    "venue": "WWWWWWWLWW",
-    "pos": 1,
-    "gf": 3.9,
-    "ga": 1.4
-   },
-   "away": {
-    "id": "atletico-madrid",
-    "name": "Atlético Madrid",
-    "pts": 18,
-    "br": {
-     "form": 9,
-     "venueForm": 8,
-     "position": 0,
-     "h2h": 1
-    },
-    "form": "WWWWWWWLWW",
-    "venue": "WLWLWWWWWW",
-    "pos": 2,
-    "gf": 2.2,
-    "ga": 0.6
-   },
-   "h2hPlayed": 5,
-   "pick": "H",
-   "margin": 5.7,
-   "xg": [
-    2.25,
-    1.8
-   ],
-   "goals": 4.05,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 4.25,
-    "pts": [
-     8.25,
-     4
-    ],
-    "br": [
-     {
-      "form": 4,
-      "venueForm": 4,
-      "position": 2.5,
-      "h2h": 4,
-      "home": 3
-     },
-     {
-      "form": 4,
-      "venueForm": 5,
-      "position": 0,
-      "h2h": 1
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.481Z"
-  },
-  {
    "id": "s-54o6696j9950up6ebiks6ip78",
    "lg": "premier-league",
    "ko": "2026-12-03T20:00:00Z",
@@ -1290,7 +130,7 @@
     },
     "form": "DDLDWWWLWW",
     "venue": "LDDWLDLWWW",
-    "pos": 8,
+    "pos": 11,
     "gf": 1.4,
     "ga": 0.6
    },
@@ -1343,7 +183,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.482Z"
+   "madeAt": "2026-12-02T22:52:31.653Z"
   },
   {
    "id": "s-3aabjwac2w874lpbz3b4ka3v8",
@@ -1415,7 +255,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.482Z"
+   "madeAt": "2026-12-02T22:52:31.653Z"
   },
   {
    "id": "s-5xaassgqs3zdxksnpgf6ylxck",
@@ -1487,7 +327,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.482Z"
+   "madeAt": "2026-12-02T22:52:31.653Z"
   },
   {
    "id": "s-33pdnqwocmrldr4gt5s8i7hg4",
@@ -1559,7 +399,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.482Z"
+   "madeAt": "2026-12-02T22:52:31.654Z"
   },
   {
    "id": "s-7y4bgjo0wdehhxl7gcf1qrvh0",
@@ -1631,7 +471,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.482Z"
+   "madeAt": "2026-12-02T22:52:31.654Z"
   },
   {
    "id": "s-925f1gh5td36kaxqkxbraeec4",
@@ -1703,7 +543,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.482Z"
+   "madeAt": "2026-12-02T22:52:31.654Z"
   },
   {
    "id": "s-2fbr0zet60ejrjj1i92i6s844",
@@ -1775,7 +615,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.482Z"
+   "madeAt": "2026-12-02T22:52:31.654Z"
   },
   {
    "id": "s-88b0djej9uejr5eq9nlwoo1lg",
@@ -1847,7 +687,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.482Z"
+   "madeAt": "2026-12-02T22:52:31.654Z"
   },
   {
    "id": "s-4cd36k3ax9jwa3xa9tx6fpjis",
@@ -1923,79 +763,7 @@
     "side": "H",
     "gap": 10
    },
-   "madeAt": "2026-12-02T07:38:25.483Z"
-  },
-  {
-   "id": "s-5624cul5b9zx5jb207e8ea51w",
-   "lg": "premier-league",
-   "ko": "2026-12-05T12:30:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "chelsea",
-    "name": "Chelsea",
-    "pts": 10,
-    "br": {
-     "form": 3.5,
-     "venueForm": 4.5,
-     "position": 0,
-     "h2h": 2
-    },
-    "form": "LDLWWLWLLL",
-    "venue": "LLLWWDWLWL",
-    "pos": 11,
-    "gf": 1.5,
-    "ga": 1.8
-   },
-   "away": {
-    "id": "liverpool",
-    "name": "Liverpool",
-    "pts": 15,
-    "br": {
-     "form": 7,
-     "venueForm": 6,
-     "position": 2,
-     "h2h": 0
-    },
-    "form": "WDWLWWLWWD",
-    "venue": "LWLLDWWWWD",
-    "pos": 4,
-    "gf": 1.5,
-    "ga": 0.7
-   },
-   "h2hPlayed": 3,
-   "pick": "A",
-   "margin": 5,
-   "xg": [
-    1.1,
-    1.65
-   ],
-   "goals": 2.75,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "A",
-    "margin": 0.5,
-    "pts": [
-     4,
-     4.5
-    ],
-    "br": [
-     {
-      "form": 1,
-      "venueForm": 2,
-      "position": 0,
-      "h2h": 2,
-      "home": 3
-     },
-     {
-      "form": 3,
-      "venueForm": 4,
-      "position": 3,
-      "h2h": 0
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.483Z"
+   "madeAt": "2026-12-02T22:52:31.655Z"
   },
   {
    "id": "s-2crm6i1lg5krzwigzxl0t6zh0",
@@ -2067,7 +835,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.483Z"
+   "madeAt": "2026-12-02T22:52:31.655Z"
   },
   {
    "id": "s-2d3367qpmvrystk19gc1bahhw",
@@ -2139,7 +907,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.483Z"
+   "madeAt": "2026-12-02T22:52:31.655Z"
   },
   {
    "id": "s-2ecvkn15bnodn5321w6zbbbis",
@@ -2215,7 +983,7 @@
     "side": "H",
     "gap": 10
    },
-   "madeAt": "2026-12-02T07:38:25.483Z"
+   "madeAt": "2026-12-02T22:52:31.655Z"
   },
   {
    "id": "s-2fys7fvnqc9mx2rbtoofpz190",
@@ -2287,7 +1055,79 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.483Z"
+   "madeAt": "2026-12-02T22:52:31.656Z"
+  },
+  {
+   "id": "s-5624cul5b9zx5jb207e8ea51w",
+   "lg": "premier-league",
+   "ko": "2026-12-05T12:30:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "chelsea",
+    "name": "Chelsea",
+    "pts": 12,
+    "br": {
+     "form": 4.5,
+     "venueForm": 5.5,
+     "position": 0,
+     "h2h": 2
+    },
+    "form": "DLWWLWLLLW",
+    "venue": "LLWWDWLWLW",
+    "pos": 8,
+    "gf": 1.6,
+    "ga": 1.7
+   },
+   "away": {
+    "id": "liverpool",
+    "name": "Liverpool",
+    "pts": 15,
+    "br": {
+     "form": 7,
+     "venueForm": 6,
+     "position": 2,
+     "h2h": 0
+    },
+    "form": "DWLWWLWWDW",
+    "venue": "LWLLDWWWWD",
+    "pos": 3,
+    "gf": 1.5,
+    "ga": 0.8
+   },
+   "h2hPlayed": 3,
+   "pick": "A",
+   "margin": 3,
+   "xg": [
+    1.2,
+    1.6
+   ],
+   "goals": 2.8,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 0.5,
+    "pts": [
+     5,
+     4.5
+    ],
+    "br": [
+     {
+      "form": 2,
+      "venueForm": 3,
+      "position": 0,
+      "h2h": 2,
+      "home": 3
+     },
+     {
+      "form": 3,
+      "venueForm": 4,
+      "position": 3,
+      "h2h": 0
+     }
+    ]
+   },
+   "madeAt": "2026-12-02T22:52:31.655Z"
   },
   {
    "id": "s-93g6uray48kaxzds635519nv8",
@@ -2359,7 +1199,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.483Z"
+   "madeAt": "2026-12-02T22:52:31.656Z"
   },
   {
    "id": "s-8a8vsrlr6d5gym2m98r1rzrpw",
@@ -2431,7 +1271,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.483Z"
+   "madeAt": "2026-12-02T22:52:31.656Z"
   },
   {
    "id": "s-809aeswxyryzmvxuslfeysf84",
@@ -2503,227 +1343,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.483Z"
-  },
-  {
-   "id": "s-5ysj2vbxdi0aycqls8bg9zd3o",
-   "lg": "german-bundesliga",
-   "ko": "2026-12-05T14:30:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "augsburg",
-    "name": "Augsburg",
-    "pts": 11.7,
-    "br": {
-     "form": 4.5,
-     "venueForm": 5.5,
-     "position": 0.7,
-     "h2h": 1
-    },
-    "form": "WDLDLDLLWW",
-    "venue": "LDDWWDDDLW",
-    "pos": 8,
-    "gf": 2.4,
-    "ga": 2.1
-   },
-   "away": {
-    "id": "koeln",
-    "name": "Köln",
-    "pts": 7,
-    "br": {
-     "form": 4,
-     "venueForm": 3,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "LDLWLDDLDW",
-    "venue": "DDDDLLLLDD",
-    "pos": 10,
-    "gf": 1.3,
-    "ga": 1.3
-   },
-   "h2hPlayed": 2,
-   "pick": "H",
-   "margin": 4.7,
-   "xg": [
-    1.85,
-    1.7
-   ],
-   "goals": 3.55,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 4.5,
-    "pts": [
-     5.5,
-     1
-    ],
-    "br": [
-     {
-      "form": 2,
-      "venueForm": 1,
-      "position": 1,
-      "h2h": 1,
-      "home": 3
-     },
-     {
-      "form": 1,
-      "venueForm": 0,
-      "position": 0,
-      "h2h": 0
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.483Z"
-  },
-  {
-   "id": "s-5xvu1fd88zc2fy0tvkccevndg",
-   "lg": "german-bundesliga",
-   "ko": "2026-12-05T14:30:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "bayer-leverkusen",
-    "name": "Bayer 04 Leverkusen",
-    "pts": 21.2,
-    "br": {
-     "form": 7.5,
-     "venueForm": 7,
-     "position": 5.7,
-     "h2h": 1
-    },
-    "form": "WDWWWLLWWW",
-    "venue": "DWLWDWWWLW",
-    "pos": 5,
-    "gf": 2.4,
-    "ga": 1.5
-   },
-   "away": {
-    "id": "borussia-moenchengladbach",
-    "name": "Borussia M'gladbach",
-    "pts": 4.5,
-    "br": {
-     "form": 2,
-     "venueForm": 2.5,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "LLLLLWDLLD",
-    "venue": "DLDLLLLWLD",
-    "pos": 18,
-    "gf": 1.5,
-    "ga": 2.6
-   },
-   "h2hPlayed": 3,
-   "pick": "H",
-   "margin": 16.7,
-   "xg": [
-    2.5,
-    1.5
-   ],
-   "goals": 4,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 9.25,
-    "pts": [
-     10.25,
-     1
-    ],
-    "br": [
-     {
-      "form": 3,
-      "venueForm": 4,
-      "position": 8.5,
-      "h2h": 1,
-      "home": 3
-     },
-     {
-      "form": 1,
-      "venueForm": 1,
-      "position": 0,
-      "h2h": 0
-     }
-    ]
-   },
-   "banker": {
-    "side": "H",
-    "gap": 9.25
-   },
-   "madeAt": "2026-12-02T07:38:25.483Z"
-  },
-  {
-   "id": "s-5y6g0vi6u5g6n1qmyjevcca38",
-   "lg": "german-bundesliga",
-   "ko": "2026-12-05T14:30:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "freiburg",
-    "name": "Freiburg",
-    "pts": 18.7,
-    "br": {
-     "form": 7,
-     "venueForm": 7,
-     "position": 3.7,
-     "h2h": 1
-    },
-    "form": "WWDWLLWWWD",
-    "venue": "LWDWWWWLWD",
-    "pos": 3,
-    "gf": 1.9,
-    "ga": 1.1
-   },
-   "away": {
-    "id": "hoffenheim",
-    "name": "Hoffenheim",
-    "pts": 8.5,
-    "br": {
-     "form": 4,
-     "venueForm": 3.5,
-     "position": 0,
-     "h2h": 1
-    },
-    "form": "LWLLWWLWLL",
-    "venue": "WLDWLLLWLL",
-    "pos": 15,
-    "gf": 1.4,
-    "ga": 1.9
-   },
-   "h2hPlayed": 4,
-   "pick": "H",
-   "margin": 10.2,
-   "xg": [
-    1.9,
-    1.25
-   ],
-   "goals": 3.15,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 6.75,
-    "pts": [
-     8.75,
-     2
-    ],
-    "br": [
-     {
-      "form": 3,
-      "venueForm": 3,
-      "position": 5.5,
-      "h2h": 1,
-      "home": 3
-     },
-     {
-      "form": 2,
-      "venueForm": 1,
-      "position": 0,
-      "h2h": 1
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.484Z"
+   "madeAt": "2026-12-02T22:52:31.656Z"
   },
   {
    "id": "s-5xl5cz0h5xjr3623wux6acr2s",
@@ -2799,7 +1419,227 @@
     "side": "H",
     "gap": 8.25
    },
-   "madeAt": "2026-12-02T07:38:25.484Z"
+   "madeAt": "2026-12-02T22:52:31.656Z"
+  },
+  {
+   "id": "s-5xvu1fd88zc2fy0tvkccevndg",
+   "lg": "german-bundesliga",
+   "ko": "2026-12-05T14:30:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "bayer-leverkusen",
+    "name": "Bayer 04 Leverkusen",
+    "pts": 21.2,
+    "br": {
+     "form": 7.5,
+     "venueForm": 7,
+     "position": 5.7,
+     "h2h": 1
+    },
+    "form": "WDWWWLLWWW",
+    "venue": "DWLWDWWWLW",
+    "pos": 5,
+    "gf": 2.4,
+    "ga": 1.5
+   },
+   "away": {
+    "id": "borussia-moenchengladbach",
+    "name": "Borussia M'gladbach",
+    "pts": 4.5,
+    "br": {
+     "form": 2,
+     "venueForm": 2.5,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "LLLLLWDLLD",
+    "venue": "DLDLLLLWLD",
+    "pos": 18,
+    "gf": 1.5,
+    "ga": 2.6
+   },
+   "h2hPlayed": 3,
+   "pick": "H",
+   "margin": 16.7,
+   "xg": [
+    2.5,
+    1.5
+   ],
+   "goals": 4,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 9.25,
+    "pts": [
+     10.25,
+     1
+    ],
+    "br": [
+     {
+      "form": 3,
+      "venueForm": 4,
+      "position": 8.5,
+      "h2h": 1,
+      "home": 3
+     },
+     {
+      "form": 1,
+      "venueForm": 1,
+      "position": 0,
+      "h2h": 0
+     }
+    ]
+   },
+   "banker": {
+    "side": "H",
+    "gap": 9.25
+   },
+   "madeAt": "2026-12-02T22:52:31.656Z"
+  },
+  {
+   "id": "s-5y6g0vi6u5g6n1qmyjevcca38",
+   "lg": "german-bundesliga",
+   "ko": "2026-12-05T14:30:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "freiburg",
+    "name": "Freiburg",
+    "pts": 18.7,
+    "br": {
+     "form": 7,
+     "venueForm": 7,
+     "position": 3.7,
+     "h2h": 1
+    },
+    "form": "WWDWLLWWWD",
+    "venue": "LWDWWWWLWD",
+    "pos": 3,
+    "gf": 1.9,
+    "ga": 1.1
+   },
+   "away": {
+    "id": "hoffenheim",
+    "name": "Hoffenheim",
+    "pts": 8.5,
+    "br": {
+     "form": 4,
+     "venueForm": 3.5,
+     "position": 0,
+     "h2h": 1
+    },
+    "form": "LWLLWWLWLL",
+    "venue": "WLDWLLLWLL",
+    "pos": 15,
+    "gf": 1.4,
+    "ga": 1.9
+   },
+   "h2hPlayed": 4,
+   "pick": "H",
+   "margin": 10.2,
+   "xg": [
+    1.9,
+    1.25
+   ],
+   "goals": 3.15,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 6.75,
+    "pts": [
+     8.75,
+     2
+    ],
+    "br": [
+     {
+      "form": 3,
+      "venueForm": 3,
+      "position": 5.5,
+      "h2h": 1,
+      "home": 3
+     },
+     {
+      "form": 2,
+      "venueForm": 1,
+      "position": 0,
+      "h2h": 1
+     }
+    ]
+   },
+   "madeAt": "2026-12-02T22:52:31.656Z"
+  },
+  {
+   "id": "s-5ysj2vbxdi0aycqls8bg9zd3o",
+   "lg": "german-bundesliga",
+   "ko": "2026-12-05T14:30:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "augsburg",
+    "name": "Augsburg",
+    "pts": 11.7,
+    "br": {
+     "form": 4.5,
+     "venueForm": 5.5,
+     "position": 0.7,
+     "h2h": 1
+    },
+    "form": "WDLDLDLLWW",
+    "venue": "LDDWWDDDLW",
+    "pos": 8,
+    "gf": 2.4,
+    "ga": 2.1
+   },
+   "away": {
+    "id": "koeln",
+    "name": "Köln",
+    "pts": 7,
+    "br": {
+     "form": 4,
+     "venueForm": 3,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "LDLWLDDLDW",
+    "venue": "DDDDLLLLDD",
+    "pos": 10,
+    "gf": 1.3,
+    "ga": 1.3
+   },
+   "h2hPlayed": 2,
+   "pick": "H",
+   "margin": 4.7,
+   "xg": [
+    1.85,
+    1.7
+   ],
+   "goals": 3.55,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 4.5,
+    "pts": [
+     5.5,
+     1
+    ],
+    "br": [
+     {
+      "form": 2,
+      "venueForm": 1,
+      "position": 1,
+      "h2h": 1,
+      "home": 3
+     },
+     {
+      "form": 1,
+      "venueForm": 0,
+      "position": 0,
+      "h2h": 0
+     }
+    ]
+   },
+   "madeAt": "2026-12-02T22:52:31.656Z"
   },
   {
    "id": "s-5z3bhcluq1y33jcd0y9q2drf8",
@@ -2871,1379 +1711,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.484Z"
-  },
-  {
-   "id": "s-55daddblcrppejid4vu4aoaok",
-   "lg": "premier-league",
-   "ko": "2026-12-05T15:00:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "aston-villa",
-    "name": "Aston Villa",
-    "pts": 14.2,
-    "br": {
-     "form": 6,
-     "venueForm": 5.5,
-     "position": 2.7,
-     "h2h": 0
-    },
-    "form": "DLWDWWDDDD",
-    "venue": "WWLWLLDWDD",
-    "pos": 13,
-    "gf": 1.6,
-    "ga": 1.4
-   },
-   "away": {
-    "id": "crystal-palace",
-    "name": "Crystal Palace",
-    "pts": 6.5,
-    "br": {
-     "form": 2.5,
-     "venueForm": 2,
-     "position": 0,
-     "h2h": 2
-    },
-    "form": "WLDWLLLLLL",
-    "venue": "LLLDLWDLLL",
-    "pos": 20,
-    "gf": 1.3,
-    "ga": 2.4
-   },
-   "h2hPlayed": 4,
-   "pick": "H",
-   "margin": 7.7,
-   "xg": [
-    2,
-    1.35
-   ],
-   "goals": 3.35,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 6,
-    "pts": [
-     6,
-     0
-    ],
-    "br": [
-     {
-      "form": 1,
-      "venueForm": 1,
-      "position": 4,
-      "h2h": 0,
-      "home": 3
-     },
-     {
-      "form": 0,
-      "venueForm": 1,
-      "position": 0,
-      "h2h": 2
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.484Z"
-  },
-  {
-   "id": "s-550j9jxj63vkn3k11wf338gt0",
-   "lg": "premier-league",
-   "ko": "2026-12-05T15:00:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "afc-bournemouth",
-    "name": "Bournemouth",
-    "pts": 14.8,
-    "br": {
-     "form": 7,
-     "venueForm": 6.5,
-     "position": 1.3,
-     "h2h": 0
-    },
-    "form": "DDLLWWWWWW",
-    "venue": "DDWDDDLWWW",
-    "pos": 5,
-    "gf": 1.8,
-    "ga": 1.2
-   },
-   "away": {
-    "id": "hull-city",
-    "name": "Hull City",
-    "pts": 8.5,
-    "br": {
-     "form": 4.5,
-     "venueForm": 4,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "DDLDLDDLWW",
-    "venue": "LDLWWDLLLW",
-    "pos": 9,
-    "gf": 1.3,
-    "ga": 1.3
-   },
-   "h2hPlayed": 0,
-   "pick": "H",
-   "margin": 6.3,
-   "xg": [
-    1.55,
-    1.25
-   ],
-   "goals": 2.8,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 7,
-    "pts": [
-     9,
-     2
-    ],
-    "br": [
-     {
-      "form": 5,
-      "venueForm": 3,
-      "position": 2,
-      "h2h": 0,
-      "home": 3
-     },
-     {
-      "form": 2,
-      "venueForm": 1,
-      "position": 0,
-      "h2h": 0
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.484Z"
-  },
-  {
-   "id": "s-56qzrrgzz1b8tzdpgvac7ehas",
-   "lg": "premier-league",
-   "ko": "2026-12-05T15:00:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "leeds-united",
-    "name": "Leeds United",
-    "pts": 16.7,
-    "br": {
-     "form": 6,
-     "venueForm": 8,
-     "position": 2.7,
-     "h2h": 0
-    },
-    "form": "DWDLDDLWWW",
-    "venue": "DWWWDWDDWW",
-    "pos": 7,
-    "gf": 1.5,
-    "ga": 0.8
-   },
-   "away": {
-    "id": "ipswich-town",
-    "name": "Ipswich Town",
-    "pts": 7,
-    "br": {
-     "form": 3.5,
-     "venueForm": 3.5,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "WLWLDDLLDL",
-    "venue": "WDDLWLLDLL",
-    "pos": 16,
-    "gf": 1.3,
-    "ga": 1.8
-   },
-   "h2hPlayed": 0,
-   "pick": "H",
-   "margin": 9.7,
-   "xg": [
-    1.65,
-    1.05
-   ],
-   "goals": 2.7,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 8,
-    "pts": [
-     8,
-     0
-    ],
-    "br": [
-     {
-      "form": 3,
-      "venueForm": 3,
-      "position": 4,
-      "h2h": 0,
-      "home": 3
-     },
-     {
-      "form": 0,
-      "venueForm": 0,
-      "position": 0,
-      "h2h": 0
-     }
-    ]
-   },
-   "banker": {
-    "side": "H",
-    "gap": 8
-   },
-   "madeAt": "2026-12-02T07:38:25.484Z"
-  },
-  {
-   "id": "s-573b0ixr5iimdkxglz3jrkmj8",
-   "lg": "premier-league",
-   "ko": "2026-12-05T15:00:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "manchester-united",
-    "name": "Manchester United",
-    "pts": 7.5,
-    "br": {
-     "form": 2.5,
-     "venueForm": 5,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "DLDDDLLDLL",
-    "venue": "LWWWWLDLDL",
-    "pos": 19,
-    "gf": 0.9,
-    "ga": 2.3
-   },
-   "away": {
-    "id": "coventry-city",
-    "name": "Coventry City",
-    "pts": 11.3,
-    "br": {
-     "form": 5,
-     "venueForm": 4,
-     "position": 2.3,
-     "h2h": 0
-    },
-    "form": "LWWLLWLWLW",
-    "venue": "WDDWLLWLLL",
-    "pos": 14,
-    "gf": 1.5,
-    "ga": 1.9
-   },
-   "h2hPlayed": 0,
-   "pick": "A",
-   "margin": 3.8,
-   "xg": [
-    1.4,
-    1.9
-   ],
-   "goals": 3.3,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "A",
-    "margin": 1.75,
-    "pts": [
-     3,
-     4.75
-    ],
-    "br": [
-     {
-      "form": 0,
-      "venueForm": 0,
-      "position": 0,
-      "h2h": 0,
-      "home": 3
-     },
-     {
-      "form": 3,
-      "venueForm": 1,
-      "position": 3.5,
-      "h2h": 0
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.484Z"
-  },
-  {
-   "id": "s-2dpxpxwl98hmwy46val56nuvo",
-   "lg": "championship",
-   "ko": "2026-12-05T15:00:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "cardiff-city",
-    "name": "Cardiff City",
-    "pts": 11.7,
-    "br": {
-     "form": 4,
-     "venueForm": 7,
-     "position": 0.7,
-     "h2h": 0
-    },
-    "form": "LWDWLDWLLL",
-    "venue": "WDDDWWWDWL",
-    "pos": 19,
-    "gf": 1.8,
-    "ga": 2.4
-   },
-   "away": {
-    "id": "lincoln-city",
-    "name": "Lincoln City",
-    "pts": 8.5,
-    "br": {
-     "form": 2,
-     "venueForm": 4.5,
-     "position": 0,
-     "h2h": 2
-    },
-    "form": "LLDWLLLLLD",
-    "venue": "WLWWWLDLLL",
-    "pos": 21,
-    "gf": 0.8,
-    "ga": 2.3
-   },
-   "h2hPlayed": 2,
-   "pick": "H",
-   "margin": 3.2,
-   "xg": [
-    2.05,
-    1.6
-   ],
-   "goals": 3.65,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 4.5,
-    "pts": [
-     4.5,
-     0
-    ],
-    "br": [
-     {
-      "form": 1,
-      "venueForm": 3,
-      "position": 1,
-      "h2h": 0,
-      "home": 3
-     },
-     {
-      "form": 0,
-      "venueForm": 0,
-      "position": 0,
-      "h2h": 2
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.484Z"
-  },
-  {
-   "id": "s-2e1e9xbjky9mk5c8ycqwfy0ic",
-   "lg": "championship",
-   "ko": "2026-12-05T15:00:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "charlton-athletic",
-    "name": "Charlton Athletic",
-    "pts": 10.5,
-    "br": {
-     "form": 3,
-     "venueForm": 6.5,
-     "position": 0,
-     "h2h": 1
-    },
-    "form": "DDLLLLWLWL",
-    "venue": "WWWDDDLLWW",
-    "pos": 16,
-    "gf": 1.1,
-    "ga": 1.6
-   },
-   "away": {
-    "id": "birmingham-city",
-    "name": "Birmingham City",
-    "pts": 18,
-    "br": {
-     "form": 7,
-     "venueForm": 6,
-     "position": 4,
-     "h2h": 1
-    },
-    "form": "WWWLWWWLWL",
-    "venue": "DDWLWWLWLW",
-    "pos": 6,
-    "gf": 2,
-    "ga": 0.8
-   },
-   "h2hPlayed": 3,
-   "pick": "A",
-   "margin": 7.5,
-   "xg": [
-    0.95,
-    1.8
-   ],
-   "goals": 2.75,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "A",
-    "margin": 1,
-    "pts": [
-     5,
-     6
-    ],
-    "br": [
-     {
-      "form": 2,
-      "venueForm": 2,
-      "position": 0,
-      "h2h": 1,
-      "home": 3
-     },
-     {
-      "form": 3,
-      "venueForm": 3,
-      "position": 6,
-      "h2h": 1
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.484Z"
-  },
-  {
-   "id": "s-2eoid4g9ziqx2fubodklnejo4",
-   "lg": "championship",
-   "ko": "2026-12-05T15:00:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "norwich-city",
-    "name": "Norwich City",
-    "pts": 12.3,
-    "br": {
-     "form": 6,
-     "venueForm": 5,
-     "position": 0.3,
-     "h2h": 1
-    },
-    "form": "LLLWWWWWDD",
-    "venue": "DLWWLLLWWD",
-    "pos": 12,
-    "gf": 2,
-    "ga": 1
-   },
-   "away": {
-    "id": "wrexham",
-    "name": "Wrexham",
-    "pts": 10.5,
-    "br": {
-     "form": 5.5,
-     "venueForm": 4,
-     "position": 0,
-     "h2h": 1
-    },
-    "form": "DLWLLWDWDW",
-    "venue": "LDWDLDLLWD",
-    "pos": 14,
-    "gf": 1.2,
-    "ga": 0.9
-   },
-   "h2hPlayed": 2,
-   "pick": "H",
-   "margin": 1.8,
-   "xg": [
-    1.45,
-    1.1
-   ],
-   "goals": 2.55,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 3.25,
-    "pts": [
-     6.25,
-     3
-    ],
-    "br": [
-     {
-      "form": 3,
-      "venueForm": 2,
-      "position": 0.5,
-      "h2h": 1,
-      "home": 3
-     },
-     {
-      "form": 3,
-      "venueForm": 1,
-      "position": 0,
-      "h2h": 1
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.484Z"
-  },
-  {
-   "id": "s-2f07hehl4rcpdsmsw2ckmxjbo",
-   "lg": "championship",
-   "ko": "2026-12-05T15:00:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "portsmouth",
-    "name": "Portsmouth",
-    "pts": 13.5,
-    "br": {
-     "form": 6.5,
-     "venueForm": 6,
-     "position": 0,
-     "h2h": 1
-    },
-    "form": "WWDWDWLDWL",
-    "venue": "DLLWDWWWLW",
-    "pos": 13,
-    "gf": 1.3,
-    "ga": 0.9
-   },
-   "away": {
-    "id": "west-bromwich-albion",
-    "name": "West Bromwich Albion",
-    "pts": 17.5,
-    "br": {
-     "form": 7.5,
-     "venueForm": 6,
-     "position": 3,
-     "h2h": 1
-    },
-    "form": "LWWDWDWDWW",
-    "venue": "LWLWLWDWDW",
-    "pos": 4,
-    "gf": 1.9,
-    "ga": 1
-   },
-   "h2hPlayed": 3,
-   "pick": "A",
-   "margin": 4,
-   "xg": [
-    1.15,
-    1.4
-   ],
-   "goals": 2.55,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "A",
-    "margin": 0.25,
-    "pts": [
-     5,
-     5.25
-    ],
-    "br": [
-     {
-      "form": 2,
-      "venueForm": 4,
-      "position": 0,
-      "h2h": 1,
-      "home": 3
-     },
-     {
-      "form": 3,
-      "venueForm": 3,
-      "position": 4.5,
-      "h2h": 1
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.484Z"
-  },
-  {
-   "id": "s-2fn9gmv4tow3h4rq53oi516vo",
-   "lg": "championship",
-   "ko": "2026-12-05T15:00:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "stoke-city",
-    "name": "Stoke City",
-    "pts": 17,
-    "br": {
-     "form": 7.5,
-     "venueForm": 6.5,
-     "position": 2,
-     "h2h": 1
-    },
-    "form": "WLWDWWWWWL",
-    "venue": "LLWWWLDWWW",
-    "pos": 5,
-    "gf": 1.4,
-    "ga": 0.8
-   },
-   "away": {
-    "id": "queens-park-rangers",
-    "name": "Queens Park Rangers",
-    "pts": 12,
-    "br": {
-     "form": 6,
-     "venueForm": 5,
-     "position": 0,
-     "h2h": 1
-    },
-    "form": "DWLWLDWWDD",
-    "venue": "LWWDDDLLWD",
-    "pos": 8,
-    "gf": 1.7,
-    "ga": 1.3
-   },
-   "h2hPlayed": 4,
-   "pick": "H",
-   "margin": 5,
-   "xg": [
-    1.35,
-    1.25
-   ],
-   "goals": 2.6,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 6.5,
-    "pts": [
-     8.5,
-     2
-    ],
-    "br": [
-     {
-      "form": 4,
-      "venueForm": 3,
-      "position": 3,
-      "h2h": 1,
-      "home": 3
-     },
-     {
-      "form": 2,
-      "venueForm": 1,
-      "position": 0,
-      "h2h": 1
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.484Z"
-  },
-  {
-   "id": "s-2gadcsq61bl0u7zwgtbbtq238",
-   "lg": "championship",
-   "ko": "2026-12-05T15:00:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "wolverhampton-wanderers",
-    "name": "Wolverhampton Wanderers",
-    "pts": 17,
-    "br": {
-     "form": 7.5,
-     "venueForm": 7.5,
-     "position": 0,
-     "h2h": 2
-    },
-    "form": "LWDWWWDWWD",
-    "venue": "DDWWLDWWWW",
-    "pos": 3,
-    "gf": 1.6,
-    "ga": 0.8
-   },
-   "away": {
-    "id": "southampton",
-    "name": "Southampton",
-    "pts": 12,
-    "br": {
-     "form": 7.5,
-     "venueForm": 4.5,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "WWDWWDLWDW",
-    "venue": "DLDDLWWDLD",
-    "pos": 1,
-    "gf": 1.5,
-    "ga": 0.6
-   },
-   "h2hPlayed": 2,
-   "pick": "H",
-   "margin": 5,
-   "xg": [
-    1.1,
-    1.15
-   ],
-   "goals": 2.25,
-   "over": false,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 4,
-    "pts": [
-     6,
-     2
-    ],
-    "br": [
-     {
-      "form": 3,
-      "venueForm": 4,
-      "position": 0,
-      "h2h": 2,
-      "home": 3
-     },
-     {
-      "form": 2,
-      "venueForm": 2,
-      "position": 0,
-      "h2h": 0
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.484Z"
-  },
-  {
-   "id": "s-1zov085980rq9jvuhhc5pgn4k",
-   "lg": "league-one",
-   "ko": "2026-12-05T15:00:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "peterborough-united",
-    "name": "Peterborough United",
-    "pts": 6,
-    "br": {
-     "form": 3,
-     "venueForm": 3,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "LLWDLDLWLL",
-    "venue": "DDLWDLLDLL",
-    "pos": 23,
-    "gf": 1.1,
-    "ga": 1.7
-   },
-   "away": {
-    "id": "oxford-united",
-    "name": "Oxford United",
-    "pts": 19.7,
-    "br": {
-     "form": 8,
-     "venueForm": 5,
-     "position": 6.7,
-     "h2h": 0
-    },
-    "form": "WDWDWDWWDW",
-    "venue": "DLLWLWWDDD",
-    "pos": 3,
-    "gf": 1.7,
-    "ga": 1
-   },
-   "h2hPlayed": 0,
-   "pick": "A",
-   "margin": 13.7,
-   "xg": [
-    1.05,
-    1.7
-   ],
-   "goals": 2.75,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "A",
-    "margin": 4,
-    "pts": [
-     4,
-     8
-    ],
-    "br": [
-     {
-      "form": 1,
-      "venueForm": 0,
-      "position": 0,
-      "h2h": 0,
-      "home": 3
-     },
-     {
-      "form": 3,
-      "venueForm": 2,
-      "position": 10,
-      "h2h": 0
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.484Z"
-  },
-  {
-   "id": "s-2fw43yqncb5zbi6fgn9fh4ftg",
-   "lg": "league-two",
-   "ko": "2026-12-05T15:00:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "tranmere-rovers",
-    "name": "Tranmere Rovers",
-    "pts": 11.5,
-    "br": {
-     "form": 5.5,
-     "venueForm": 6,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "DLDLWDWLWW",
-    "venue": "LDWDWDDLWW",
-    "pos": 9,
-    "gf": 1.5,
-    "ga": 1.3
-   },
-   "away": {
-    "id": "salford-city",
-    "name": "Salford City",
-    "pts": 19.7,
-    "br": {
-     "form": 8,
-     "venueForm": 6,
-     "position": 2.7,
-     "h2h": 3
-    },
-    "form": "WWWWWWWDDL",
-    "venue": "WLLLDWWWWD",
-    "pos": 2,
-    "gf": 2,
-    "ga": 1
-   },
-   "h2hPlayed": 3,
-   "pick": "A",
-   "margin": 8.2,
-   "xg": [
-    1.25,
-    1.65
-   ],
-   "goals": 2.9,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 2,
-    "pts": [
-     6,
-     4
-    ],
-    "br": [
-     {
-      "form": 3,
-      "venueForm": 2,
-      "position": 0,
-      "h2h": 0,
-      "home": 3
-     },
-     {
-      "form": 2,
-      "venueForm": 4,
-      "position": 4,
-      "h2h": 3
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.484Z"
-  },
-  {
-   "id": "s-1gdg34knsb6zlretf6nzor504",
-   "lg": "league-two",
-   "ko": "2026-12-05T15:00:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "walsall",
-    "name": "Walsall",
-    "pts": 16.3,
-    "br": {
-     "form": 6.5,
-     "venueForm": 5.5,
-     "position": 4.3,
-     "h2h": 0
-    },
-    "form": "WDDDWLWDWD",
-    "venue": "DLLDWDWWLW",
-    "pos": 5,
-    "gf": 1.8,
-    "ga": 1
-   },
-   "away": {
-    "id": "crawley-town",
-    "name": "Crawley Town",
-    "pts": 8.5,
-    "br": {
-     "form": 4,
-     "venueForm": 4.5,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "LDLLDWWDDL",
-    "venue": "WLDWDLLLWD",
-    "pos": 24,
-    "gf": 0.9,
-    "ga": 1.4
-   },
-   "h2hPlayed": 2,
-   "pick": "H",
-   "margin": 7.8,
-   "xg": [
-    1.6,
-    0.95
-   ],
-   "goals": 2.55,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 6.25,
-    "pts": [
-     8.25,
-     2
-    ],
-    "br": [
-     {
-      "form": 2,
-      "venueForm": 3,
-      "position": 6.5,
-      "h2h": 0,
-      "home": 3
-     },
-     {
-      "form": 2,
-      "venueForm": 1,
-      "position": 0,
-      "h2h": 0
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.484Z"
-  },
-  {
-   "id": "s-92h3x4p86y3rmjacfzogqp6ac",
-   "lg": "national-league",
-   "ko": "2026-12-05T15:00:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "aldershot-town",
-    "name": "Aldershot Town",
-    "pts": 10.2,
-    "br": {
-     "form": 3,
-     "venueForm": 5.5,
-     "position": 1.7,
-     "h2h": 0
-    },
-    "form": "LLLLLWLWLW",
-    "venue": "LLWWDWLLWW",
-    "pos": 13,
-    "gf": 0.9,
-    "ga": 1.7
-   },
-   "away": {
-    "id": "forest-green-rovers",
-    "name": "Forest Green Rovers",
-    "pts": 10.5,
-    "br": {
-     "form": 4,
-     "venueForm": 4.5,
-     "position": 0,
-     "h2h": 2
-    },
-    "form": "DLDDLWDLLW",
-    "venue": "WDLLWLWDDL",
-    "pos": 17,
-    "gf": 1.7,
-    "ga": 2
-   },
-   "h2hPlayed": 3,
-   "pick": "D",
-   "margin": 0.3,
-   "xg": [
-    1.45,
-    1.7
-   ],
-   "goals": 3.15,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 5.25,
-    "pts": [
-     7.25,
-     2
-    ],
-    "br": [
-     {
-      "form": 3,
-      "venueForm": 3,
-      "position": 2.5,
-      "h2h": 0,
-      "home": 3
-     },
-     {
-      "form": 2,
-      "venueForm": 1,
-      "position": 0,
-      "h2h": 2
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.484Z"
-  },
-  {
-   "id": "s-943moujx31bcwf5nz5y23zfv8",
-   "lg": "national-league",
-   "ko": "2026-12-05T15:00:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "solihull-moors",
-    "name": "Solihull Moors",
-    "pts": 8,
-    "br": {
-     "form": 5,
-     "venueForm": 3,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "WLLLWWWWLL",
-    "venue": "LLLLWLLLWW",
-    "pos": 21,
-    "gf": 1.4,
-    "ga": 1.8
-   },
-   "away": {
-    "id": "eastleigh",
-    "name": "Eastleigh",
-    "pts": 11.5,
-    "br": {
-     "form": 4,
-     "venueForm": 3.5,
-     "position": 2,
-     "h2h": 2
-    },
-    "form": "DLLWLDLWLW",
-    "venue": "WLWLLLLLDW",
-    "pos": 15,
-    "gf": 1.5,
-    "ga": 1.8
-   },
-   "h2hPlayed": 3,
-   "pick": "A",
-   "margin": 3.5,
-   "xg": [
-    1.6,
-    1.65
-   ],
-   "goals": 3.25,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 2.5,
-    "pts": [
-     6,
-     3.5
-    ],
-    "br": [
-     {
-      "form": 3,
-      "venueForm": 2,
-      "position": 0,
-      "h2h": 0,
-      "home": 3
-     },
-     {
-      "form": 2,
-      "venueForm": 1,
-      "position": 3,
-      "h2h": 2
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.484Z"
-  },
-  {
-   "id": "s-94f7r1oanp7y1ufy85x5cnh1w",
-   "lg": "national-league",
-   "ko": "2026-12-05T15:00:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "southend-united",
-    "name": "Southend United",
-    "pts": 13,
-    "br": {
-     "form": 6.5,
-     "venueForm": 6.5,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "DWWDDLWLWW",
-    "venue": "WWLWWLWDWL",
-    "pos": 3,
-    "gf": 2.1,
-    "ga": 1.6
-   },
-   "away": {
-    "id": "harrogate-town",
-    "name": "Harrogate Town",
-    "pts": 13,
-    "br": {
-     "form": 7.5,
-     "venueForm": 5.5,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "WWWWWLDWLW",
-    "venue": "WWLWLWWLDL",
-    "pos": 2,
-    "gf": 2.2,
-    "ga": 1
-   },
-   "h2hPlayed": 0,
-   "pick": "D",
-   "margin": 0,
-   "xg": [
-    1.55,
-    1.9
-   ],
-   "goals": 3.45,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 4,
-    "pts": [
-     6,
-     2
-    ],
-    "br": [
-     {
-      "form": 3,
-      "venueForm": 2,
-      "position": 0,
-      "h2h": 0,
-      "home": 3
-     },
-     {
-      "form": 2,
-      "venueForm": 2,
-      "position": 0,
-      "h2h": 0
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.485Z"
-  },
-  {
-   "id": "s-952kk0sl2wbotg8q0bikmtul0",
-   "lg": "national-league",
-   "ko": "2026-12-05T15:00:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "tamworth",
-    "name": "Tamworth",
-    "pts": 11.5,
-    "br": {
-     "form": 4,
-     "venueForm": 5.5,
-     "position": 0,
-     "h2h": 2
-    },
-    "form": "LWWLWLLLWL",
-    "venue": "WLWDWWLWLL",
-    "pos": 20,
-    "gf": 1.4,
-    "ga": 1.8
-   },
-   "away": {
-    "id": "altrincham",
-    "name": "Altrincham",
-    "pts": 13,
-    "br": {
-     "form": 5,
-     "venueForm": 4,
-     "position": 4,
-     "h2h": 0
-    },
-    "form": "WLWWDLLLWD",
-    "venue": "LLWLWWLWLL",
-    "pos": 9,
-    "gf": 1.5,
-    "ga": 1.7
-   },
-   "h2hPlayed": 3,
-   "pick": "A",
-   "margin": 1.5,
-   "xg": [
-    1.55,
-    1.65
-   ],
-   "goals": 3.2,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "D",
-    "margin": 0,
-    "pts": [
-     4,
-     4
-    ],
-    "br": [
-     {
-      "form": 1,
-      "venueForm": 2,
-      "position": 0,
-      "h2h": 2,
-      "home": 3
-     },
-     {
-      "form": 1,
-      "venueForm": 2,
-      "position": 6,
-      "h2h": 0
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.485Z"
-  },
-  {
-   "id": "s-95ea1ffyv6mi5nom8uc297uac",
-   "lg": "national-league",
-   "ko": "2026-12-05T15:00:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "worthing",
-    "name": "Worthing",
-    "pts": 17,
-    "br": {
-     "form": 6,
-     "venueForm": 6,
-     "position": 5,
-     "h2h": 0
-    },
-    "form": "DWWWDLDWLD",
-    "venue": "LWLDWWWDLW",
-    "pos": 7,
-    "gf": 2.1,
-    "ga": 1.7
-   },
-   "away": {
-    "id": "boston-united",
-    "name": "Boston United",
-    "pts": 6.5,
-    "br": {
-     "form": 2.5,
-     "venueForm": 4,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "DLLLWWLLLL",
-    "venue": "WWLDWDLLLL",
-    "pos": 22,
-    "gf": 0.8,
-    "ga": 2.1
-   },
-   "h2hPlayed": 0,
-   "pick": "H",
-   "margin": 10.5,
-   "xg": [
-    2.1,
-    1.25
-   ],
-   "goals": 3.35,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 6.75,
-    "pts": [
-     7.75,
-     1
-    ],
-    "br": [
-     {
-      "form": 1,
-      "venueForm": 3,
-      "position": 7.5,
-      "h2h": 0,
-      "home": 3
-     },
-     {
-      "form": 1,
-      "venueForm": 0,
-      "position": 0,
-      "h2h": 0
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.485Z"
-  },
-  {
-   "id": "s-95q184rbs5dwd6disdp4bwzdg",
-   "lg": "national-league",
-   "ko": "2026-12-05T15:00:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "yeovil-town",
-    "name": "Yeovil Town",
-    "pts": 18.8,
-    "br": {
-     "form": 7,
-     "venueForm": 6.5,
-     "position": 4.3,
-     "h2h": 1
-    },
-    "form": "WDWWLWLDWW",
-    "venue": "DWWLWDWLDW",
-    "pos": 4,
-    "gf": 2.5,
-    "ga": 1.1
-   },
-   "away": {
-    "id": "hartlepool-united",
-    "name": "Hartlepool United",
-    "pts": 8.5,
-    "br": {
-     "form": 4.5,
-     "venueForm": 3,
-     "position": 0,
-     "h2h": 1
-    },
-    "form": "LLWWLLDWWL",
-    "venue": "WLLLLLWLLW",
-    "pos": 18,
-    "gf": 1.6,
-    "ga": 1.6
-   },
-   "h2hPlayed": 3,
-   "pick": "H",
-   "margin": 10.3,
-   "xg": [
-    2.05,
-    1.35
-   ],
-   "goals": 3.4,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 7.25,
-    "pts": [
-     9.25,
-     2
-    ],
-    "br": [
-     {
-      "form": 3,
-      "venueForm": 2,
-      "position": 6.5,
-      "h2h": 1,
-      "home": 3
-     },
-     {
-      "form": 2,
-      "venueForm": 2,
-      "position": 0,
-      "h2h": 1
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.485Z"
+   "madeAt": "2026-12-02T22:52:31.657Z"
   },
   {
    "id": "s-1gcyeki0gnekrkw5lw0emb6z8",
@@ -4315,7 +1783,79 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.485Z"
+   "madeAt": "2026-12-02T22:52:31.658Z"
+  },
+  {
+   "id": "s-1gdg34knsb6zlretf6nzor504",
+   "lg": "league-two",
+   "ko": "2026-12-05T15:00:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "walsall",
+    "name": "Walsall",
+    "pts": 16.3,
+    "br": {
+     "form": 6.5,
+     "venueForm": 5.5,
+     "position": 4.3,
+     "h2h": 0
+    },
+    "form": "WDDDWLWDWD",
+    "venue": "DLLDWDWWLW",
+    "pos": 5,
+    "gf": 1.8,
+    "ga": 1
+   },
+   "away": {
+    "id": "crawley-town",
+    "name": "Crawley Town",
+    "pts": 8.5,
+    "br": {
+     "form": 4,
+     "venueForm": 4.5,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "LDLLDWWDDL",
+    "venue": "WLDWDLLLWD",
+    "pos": 24,
+    "gf": 0.9,
+    "ga": 1.4
+   },
+   "h2hPlayed": 2,
+   "pick": "H",
+   "margin": 7.8,
+   "xg": [
+    1.6,
+    0.95
+   ],
+   "goals": 2.55,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 6.25,
+    "pts": [
+     8.25,
+     2
+    ],
+    "br": [
+     {
+      "form": 2,
+      "venueForm": 3,
+      "position": 6.5,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 2,
+      "venueForm": 1,
+      "position": 0,
+      "h2h": 0
+     }
+    ]
+   },
+   "madeAt": "2026-12-02T22:52:31.657Z"
   },
   {
    "id": "s-1goed4l2rn971d49qx348ca38",
@@ -4387,7 +1927,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.485Z"
+   "madeAt": "2026-12-02T22:52:31.658Z"
   },
   {
    "id": "s-1gzq7fvj98awaonbrfmg5lfdg",
@@ -4463,7 +2003,7 @@
     "side": "H",
     "gap": 8.75
    },
-   "madeAt": "2026-12-02T07:38:25.485Z"
+   "madeAt": "2026-12-02T22:52:31.658Z"
   },
   {
    "id": "s-1hazbbj0backpfq9ty4xkmwic",
@@ -4535,7 +2075,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.485Z"
+   "madeAt": "2026-12-02T22:52:31.658Z"
   },
   {
    "id": "s-1hmb9mez9r8b64ugxiftgm1p0",
@@ -4611,7 +2151,7 @@
     "side": "H",
     "gap": 10.75
    },
-   "madeAt": "2026-12-02T07:38:25.485Z"
+   "madeAt": "2026-12-02T22:52:31.658Z"
   },
   {
    "id": "s-1hxpccwyjsoxx90ab1df4991w",
@@ -4687,7 +2227,7 @@
     "side": "H",
     "gap": 9
    },
-   "madeAt": "2026-12-02T07:38:25.485Z"
+   "madeAt": "2026-12-02T22:52:31.658Z"
   },
   {
    "id": "s-1i9spz33p3p13b9i20hnzp8gk",
@@ -4759,7 +2299,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.485Z"
+   "madeAt": "2026-12-02T22:52:31.658Z"
   },
   {
    "id": "s-1ilaxmhob63obn63vfb6wack4",
@@ -4831,7 +2371,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.485Z"
+   "madeAt": "2026-12-02T22:52:31.658Z"
   },
   {
    "id": "s-1iwmg56cnz4tyzlrc0fr0ygwk",
@@ -4903,7 +2443,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.485Z"
+   "madeAt": "2026-12-02T22:52:31.658Z"
   },
   {
    "id": "s-1j7xecuwjq7l195bherqaos2c",
@@ -4975,7 +2515,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.485Z"
+   "madeAt": "2026-12-02T22:52:31.658Z"
   },
   {
    "id": "s-1jj7m37f4uzce0uzfejpomfx0",
@@ -5047,7 +2587,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.485Z"
+   "madeAt": "2026-12-02T22:52:31.658Z"
   },
   {
    "id": "s-1juzjpuwuj9w3zwgbzccl7k0k",
@@ -5123,61 +2663,205 @@
     "side": "H",
     "gap": 8.5
    },
-   "madeAt": "2026-12-02T07:38:25.485Z"
+   "madeAt": "2026-12-02T22:52:31.658Z"
   },
   {
-   "id": "s-2j6bu6rn2mchcaots8s3gmj2s",
-   "lg": "scottish-premiership",
+   "id": "s-1zov085980rq9jvuhhc5pgn4k",
+   "lg": "league-one",
    "ko": "2026-12-05T15:00:00Z",
    "day": "2026-12-05",
    "home": {
-    "id": "aberdeen",
-    "name": "Aberdeen",
-    "pts": 10,
+    "id": "peterborough-united",
+    "name": "Peterborough United",
+    "pts": 6,
     "br": {
-     "form": 4.5,
-     "venueForm": 4.5,
+     "form": 3,
+     "venueForm": 3,
      "position": 0,
-     "h2h": 1
+     "h2h": 0
     },
-    "form": "WDLWLLLWLW",
-    "venue": "WLWLDLWLLW",
-    "pos": 7,
-    "gf": 1.8,
-    "ga": 1.6
-   },
-   "away": {
-    "id": "dundee-united",
-    "name": "Dundee United",
-    "pts": 15.5,
-    "br": {
-     "form": 6,
-     "venueForm": 4.5,
-     "position": 1,
-     "h2h": 4
-    },
-    "form": "LDWWDWDDWL",
-    "venue": "LLDLWLWDDW",
-    "pos": 6,
-    "gf": 1.8,
+    "form": "LLWDLDLWLL",
+    "venue": "DDLWDLLDLL",
+    "pos": 23,
+    "gf": 1.1,
     "ga": 1.7
    },
-   "h2hPlayed": 8,
+   "away": {
+    "id": "oxford-united",
+    "name": "Oxford United",
+    "pts": 19.7,
+    "br": {
+     "form": 8,
+     "venueForm": 5,
+     "position": 6.7,
+     "h2h": 0
+    },
+    "form": "WDWDWDWWDW",
+    "venue": "DLLWLWWDDD",
+    "pos": 3,
+    "gf": 1.7,
+    "ga": 1
+   },
+   "h2hPlayed": 0,
    "pick": "A",
-   "margin": 5.5,
+   "margin": 13.7,
    "xg": [
-    1.75,
+    1.05,
     1.7
    ],
-   "goals": 3.45,
+   "goals": 2.75,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "A",
+    "margin": 4,
+    "pts": [
+     4,
+     8
+    ],
+    "br": [
+     {
+      "form": 1,
+      "venueForm": 0,
+      "position": 0,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 3,
+      "venueForm": 2,
+      "position": 10,
+      "h2h": 0
+     }
+    ]
+   },
+   "madeAt": "2026-12-02T22:52:31.657Z"
+  },
+  {
+   "id": "s-2dpxpxwl98hmwy46val56nuvo",
+   "lg": "championship",
+   "ko": "2026-12-05T15:00:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "cardiff-city",
+    "name": "Cardiff City",
+    "pts": 11.7,
+    "br": {
+     "form": 4,
+     "venueForm": 7,
+     "position": 0.7,
+     "h2h": 0
+    },
+    "form": "LWDWLDWLLL",
+    "venue": "WDDDWWWDWL",
+    "pos": 19,
+    "gf": 1.8,
+    "ga": 2.4
+   },
+   "away": {
+    "id": "lincoln-city",
+    "name": "Lincoln City",
+    "pts": 8.5,
+    "br": {
+     "form": 2,
+     "venueForm": 4.5,
+     "position": 0,
+     "h2h": 2
+    },
+    "form": "LLDWLLLLLD",
+    "venue": "WLWWWLDLLL",
+    "pos": 21,
+    "gf": 0.8,
+    "ga": 2.3
+   },
+   "h2hPlayed": 2,
+   "pick": "H",
+   "margin": 3.2,
+   "xg": [
+    2.05,
+    1.6
+   ],
+   "goals": 3.65,
    "over": true,
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 2.25,
+    "margin": 4.5,
+    "pts": [
+     4.5,
+     0
+    ],
+    "br": [
+     {
+      "form": 1,
+      "venueForm": 3,
+      "position": 1,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 0,
+      "venueForm": 0,
+      "position": 0,
+      "h2h": 2
+     }
+    ]
+   },
+   "madeAt": "2026-12-02T22:52:31.657Z"
+  },
+  {
+   "id": "s-2e1e9xbjky9mk5c8ycqwfy0ic",
+   "lg": "championship",
+   "ko": "2026-12-05T15:00:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "charlton-athletic",
+    "name": "Charlton Athletic",
+    "pts": 10.5,
+    "br": {
+     "form": 3,
+     "venueForm": 6.5,
+     "position": 0,
+     "h2h": 1
+    },
+    "form": "DDLLLLWLWL",
+    "venue": "WWWDDDLLWW",
+    "pos": 16,
+    "gf": 1.1,
+    "ga": 1.6
+   },
+   "away": {
+    "id": "birmingham-city",
+    "name": "Birmingham City",
+    "pts": 18,
+    "br": {
+     "form": 7,
+     "venueForm": 6,
+     "position": 4,
+     "h2h": 1
+    },
+    "form": "WWWLWWWLWL",
+    "venue": "DDWLWWLWLW",
+    "pos": 6,
+    "gf": 2,
+    "ga": 0.8
+   },
+   "h2hPlayed": 3,
+   "pick": "A",
+   "margin": 7.5,
+   "xg": [
+    0.95,
+    1.8
+   ],
+   "goals": 2.75,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "A",
+    "margin": 1,
     "pts": [
      5,
-     2.75
+     6
     ],
     "br": [
      {
@@ -5188,60 +2872,204 @@
       "home": 3
      },
      {
-      "form": 2,
-      "venueForm": 2,
-      "position": 1.5,
-      "h2h": 4
+      "form": 3,
+      "venueForm": 3,
+      "position": 6,
+      "h2h": 1
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.485Z"
+   "madeAt": "2026-12-02T22:52:31.657Z"
   },
   {
-   "id": "s-2jir62p8iudt40tsf0u7x9ct0",
-   "lg": "scottish-premiership",
+   "id": "s-2eoid4g9ziqx2fubodklnejo4",
+   "lg": "championship",
    "ko": "2026-12-05T15:00:00Z",
    "day": "2026-12-05",
    "home": {
-    "id": "celtic",
-    "name": "Celtic",
-    "pts": 21.7,
+    "id": "norwich-city",
+    "name": "Norwich City",
+    "pts": 12.3,
     "br": {
-     "form": 6.5,
-     "venueForm": 8.5,
-     "position": 4.7,
-     "h2h": 2
+     "form": 6,
+     "venueForm": 5,
+     "position": 0.3,
+     "h2h": 1
     },
-    "form": "WLWWWDLWWL",
-    "venue": "WWWWWLWDWW",
-    "pos": 2,
+    "form": "LLLWWWWWDD",
+    "venue": "DLWWLLLWWD",
+    "pos": 12,
     "gf": 2,
-    "ga": 1.1
+    "ga": 1
    },
    "away": {
-    "id": "st-johnstone",
-    "name": "St. Johnstone",
-    "pts": 11,
+    "id": "wrexham",
+    "name": "Wrexham",
+    "pts": 10.5,
     "br": {
-     "form": 5,
+     "form": 5.5,
+     "venueForm": 4,
+     "position": 0,
+     "h2h": 1
+    },
+    "form": "DLWLLWDWDW",
+    "venue": "LDWDLDLLWD",
+    "pos": 14,
+    "gf": 1.2,
+    "ga": 0.9
+   },
+   "h2hPlayed": 2,
+   "pick": "H",
+   "margin": 1.8,
+   "xg": [
+    1.45,
+    1.1
+   ],
+   "goals": 2.55,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 3.25,
+    "pts": [
+     6.25,
+     3
+    ],
+    "br": [
+     {
+      "form": 3,
+      "venueForm": 2,
+      "position": 0.5,
+      "h2h": 1,
+      "home": 3
+     },
+     {
+      "form": 3,
+      "venueForm": 1,
+      "position": 0,
+      "h2h": 1
+     }
+    ]
+   },
+   "madeAt": "2026-12-02T22:52:31.657Z"
+  },
+  {
+   "id": "s-2f07hehl4rcpdsmsw2ckmxjbo",
+   "lg": "championship",
+   "ko": "2026-12-05T15:00:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "portsmouth",
+    "name": "Portsmouth",
+    "pts": 13.5,
+    "br": {
+     "form": 6.5,
+     "venueForm": 6,
+     "position": 0,
+     "h2h": 1
+    },
+    "form": "WWDWDWLDWL",
+    "venue": "DLLWDWWWLW",
+    "pos": 13,
+    "gf": 1.3,
+    "ga": 0.9
+   },
+   "away": {
+    "id": "west-bromwich-albion",
+    "name": "West Bromwich Albion",
+    "pts": 17.5,
+    "br": {
+     "form": 7.5,
+     "venueForm": 6,
+     "position": 3,
+     "h2h": 1
+    },
+    "form": "LWWDWDWDWW",
+    "venue": "LWLWLWDWDW",
+    "pos": 4,
+    "gf": 1.9,
+    "ga": 1
+   },
+   "h2hPlayed": 3,
+   "pick": "A",
+   "margin": 4,
+   "xg": [
+    1.15,
+    1.4
+   ],
+   "goals": 2.55,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "A",
+    "margin": 0.25,
+    "pts": [
+     5,
+     5.25
+    ],
+    "br": [
+     {
+      "form": 2,
+      "venueForm": 4,
+      "position": 0,
+      "h2h": 1,
+      "home": 3
+     },
+     {
+      "form": 3,
+      "venueForm": 3,
+      "position": 4.5,
+      "h2h": 1
+     }
+    ]
+   },
+   "madeAt": "2026-12-02T22:52:31.657Z"
+  },
+  {
+   "id": "s-2fn9gmv4tow3h4rq53oi516vo",
+   "lg": "championship",
+   "ko": "2026-12-05T15:00:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "stoke-city",
+    "name": "Stoke City",
+    "pts": 17,
+    "br": {
+     "form": 7.5,
+     "venueForm": 6.5,
+     "position": 2,
+     "h2h": 1
+    },
+    "form": "WLWDWWWWWL",
+    "venue": "LLWWWLDWWW",
+    "pos": 5,
+    "gf": 1.4,
+    "ga": 0.8
+   },
+   "away": {
+    "id": "queens-park-rangers",
+    "name": "Queens Park Rangers",
+    "pts": 12,
+    "br": {
+     "form": 6,
      "venueForm": 5,
      "position": 0,
      "h2h": 1
     },
-    "form": "LDWDLDDWLW",
-    "venue": "WWLLDWLDLW",
-    "pos": 5,
+    "form": "DWLWLDWWDD",
+    "venue": "LWWDDDLLWD",
+    "pos": 8,
     "gf": 1.7,
-    "ga": 1.6
+    "ga": 1.3
    },
-   "h2hPlayed": 3,
+   "h2hPlayed": 4,
    "pick": "H",
-   "margin": 10.7,
+   "margin": 5,
    "xg": [
-    1.8,
-    1.4
+    1.35,
+    1.25
    ],
-   "goals": 3.2,
+   "goals": 2.6,
    "over": true,
    "thin": false,
    "tuned": {
@@ -5253,9 +3081,297 @@
     ],
     "br": [
      {
-      "form": 2,
+      "form": 4,
       "venueForm": 3,
-      "position": 7,
+      "position": 3,
+      "h2h": 1,
+      "home": 3
+     },
+     {
+      "form": 2,
+      "venueForm": 1,
+      "position": 0,
+      "h2h": 1
+     }
+    ]
+   },
+   "madeAt": "2026-12-02T22:52:31.657Z"
+  },
+  {
+   "id": "s-2fw43yqncb5zbi6fgn9fh4ftg",
+   "lg": "league-two",
+   "ko": "2026-12-05T15:00:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "tranmere-rovers",
+    "name": "Tranmere Rovers",
+    "pts": 11.5,
+    "br": {
+     "form": 5.5,
+     "venueForm": 6,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "DLDLWDWLWW",
+    "venue": "LDWDWDDLWW",
+    "pos": 9,
+    "gf": 1.5,
+    "ga": 1.3
+   },
+   "away": {
+    "id": "salford-city",
+    "name": "Salford City",
+    "pts": 19.7,
+    "br": {
+     "form": 8,
+     "venueForm": 6,
+     "position": 2.7,
+     "h2h": 3
+    },
+    "form": "WWWWWWWDDL",
+    "venue": "WLLLDWWWWD",
+    "pos": 2,
+    "gf": 2,
+    "ga": 1
+   },
+   "h2hPlayed": 3,
+   "pick": "A",
+   "margin": 8.2,
+   "xg": [
+    1.25,
+    1.65
+   ],
+   "goals": 2.9,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 2,
+    "pts": [
+     6,
+     4
+    ],
+    "br": [
+     {
+      "form": 3,
+      "venueForm": 2,
+      "position": 0,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 2,
+      "venueForm": 4,
+      "position": 4,
+      "h2h": 3
+     }
+    ]
+   },
+   "madeAt": "2026-12-02T22:52:31.657Z"
+  },
+  {
+   "id": "s-2gadcsq61bl0u7zwgtbbtq238",
+   "lg": "championship",
+   "ko": "2026-12-05T15:00:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "wolverhampton-wanderers",
+    "name": "Wolverhampton Wanderers",
+    "pts": 17,
+    "br": {
+     "form": 7.5,
+     "venueForm": 7.5,
+     "position": 0,
+     "h2h": 2
+    },
+    "form": "LWDWWWDWWD",
+    "venue": "DDWWLDWWWW",
+    "pos": 3,
+    "gf": 1.6,
+    "ga": 0.8
+   },
+   "away": {
+    "id": "southampton",
+    "name": "Southampton",
+    "pts": 12,
+    "br": {
+     "form": 7.5,
+     "venueForm": 4.5,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "WWDWWDLWDW",
+    "venue": "DLDDLWWDLD",
+    "pos": 1,
+    "gf": 1.5,
+    "ga": 0.6
+   },
+   "h2hPlayed": 2,
+   "pick": "H",
+   "margin": 5,
+   "xg": [
+    1.1,
+    1.15
+   ],
+   "goals": 2.25,
+   "over": false,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 4,
+    "pts": [
+     6,
+     2
+    ],
+    "br": [
+     {
+      "form": 3,
+      "venueForm": 4,
+      "position": 0,
+      "h2h": 2,
+      "home": 3
+     },
+     {
+      "form": 2,
+      "venueForm": 2,
+      "position": 0,
+      "h2h": 0
+     }
+    ]
+   },
+   "madeAt": "2026-12-02T22:52:31.657Z"
+  },
+  {
+   "id": "s-2j6bu6rn2mchcaots8s3gmj2s",
+   "lg": "scottish-premiership",
+   "ko": "2026-12-05T15:00:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "aberdeen",
+    "name": "Aberdeen",
+    "pts": 9,
+    "br": {
+     "form": 3.5,
+     "venueForm": 4.5,
+     "position": 0,
+     "h2h": 1
+    },
+    "form": "DLWLLLWLWL",
+    "venue": "WLWLDLWLLW",
+    "pos": 8,
+    "gf": 1.5,
+    "ga": 2
+   },
+   "away": {
+    "id": "dundee-united",
+    "name": "Dundee United",
+    "pts": 15.5,
+    "br": {
+     "form": 6,
+     "venueForm": 4.5,
+     "position": 1,
+     "h2h": 4
+    },
+    "form": "DWWDWDDWLL",
+    "venue": "LDLWLWDDWL",
+    "pos": 6,
+    "gf": 1.8,
+    "ga": 1.7
+   },
+   "h2hPlayed": 8,
+   "pick": "A",
+   "margin": 6.5,
+   "xg": [
+    1.6,
+    1.9
+   ],
+   "goals": 3.5,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 3.25,
+    "pts": [
+     5,
+     1.75
+    ],
+    "br": [
+     {
+      "form": 2,
+      "venueForm": 2,
+      "position": 0,
+      "h2h": 1,
+      "home": 3
+     },
+     {
+      "form": 1,
+      "venueForm": 2,
+      "position": 1.5,
+      "h2h": 4
+     }
+    ]
+   },
+   "madeAt": "2026-12-02T22:52:31.658Z"
+  },
+  {
+   "id": "s-2jir62p8iudt40tsf0u7x9ct0",
+   "lg": "scottish-premiership",
+   "ko": "2026-12-05T15:00:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "celtic",
+    "name": "Celtic",
+    "pts": 22.7,
+    "br": {
+     "form": 6.5,
+     "venueForm": 8.5,
+     "position": 5.7,
+     "h2h": 2
+    },
+    "form": "LWWWDLWWLW",
+    "venue": "WWWWWLWDWW",
+    "pos": 2,
+    "gf": 2.2,
+    "ga": 1.2
+   },
+   "away": {
+    "id": "st-johnstone",
+    "name": "St. Johnstone",
+    "pts": 11,
+    "br": {
+     "form": 5,
+     "venueForm": 5,
+     "position": 0,
+     "h2h": 1
+    },
+    "form": "DWDLDDWLWL",
+    "venue": "WWLLDWLDLW",
+    "pos": 5,
+    "gf": 1.8,
+    "ga": 1.9
+   },
+   "h2hPlayed": 3,
+   "pick": "H",
+   "margin": 11.7,
+   "xg": [
+    2.05,
+    1.5
+   ],
+   "goals": 3.55,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 8.25,
+    "pts": [
+     10.25,
+     2
+    ],
+    "br": [
+     {
+      "form": 3,
+      "venueForm": 3,
+      "position": 8.5,
       "h2h": 2,
       "home": 3
      },
@@ -5267,7 +3383,11 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.485Z"
+   "banker": {
+    "side": "H",
+    "gap": 8.25
+   },
+   "madeAt": "2026-12-02T22:52:31.658Z"
   },
   {
    "id": "s-2jv58wlm028pnzzuv2jd73b4k",
@@ -5277,38 +3397,38 @@
    "home": {
     "id": "dundee",
     "name": "Dundee",
-    "pts": 12.5,
+    "pts": 11.5,
     "br": {
      "form": 3.5,
-     "venueForm": 7,
+     "venueForm": 6,
      "position": 0,
      "h2h": 2
     },
-    "form": "LWWDLWLLLL",
-    "venue": "WWWWLDWDWL",
-    "pos": 8,
+    "form": "WWDLWLLLLL",
+    "venue": "WWWLDWDWLL",
+    "pos": 10,
     "gf": 1.3,
-    "ga": 2.3
+    "ga": 2.4
    },
    "away": {
     "id": "falkirk",
     "name": "Falkirk",
-    "pts": 16.3,
+    "pts": 16.2,
     "br": {
-     "form": 7.5,
+     "form": 7,
      "venueForm": 4.5,
-     "position": 2.3,
+     "position": 2.7,
      "h2h": 2
     },
-    "form": "WDLWWWWWWL",
+    "form": "DLWWWWWWLD",
     "venue": "LLDLDDWWWL",
     "pos": 4,
-    "gf": 2,
+    "gf": 1.9,
     "ga": 1
    },
    "h2hPlayed": 4,
    "pick": "A",
-   "margin": 3.8,
+   "margin": 4.7,
    "xg": [
     1.15,
     2.15
@@ -5318,28 +3438,28 @@
    "thin": false,
    "tuned": {
     "pick": "A",
-    "margin": 1.75,
+    "margin": 2,
     "pts": [
-     4,
-     5.75
+     3,
+     5
     ],
     "br": [
      {
-      "form": 1,
+      "form": 0,
       "venueForm": 2,
       "position": 0,
       "h2h": 2,
       "home": 3
      },
      {
-      "form": 4,
+      "form": 3,
       "venueForm": 3,
-      "position": 3.5,
+      "position": 4,
       "h2h": 2
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.485Z"
+   "madeAt": "2026-12-02T22:52:31.659Z"
   },
   {
    "id": "s-2kjyrhz5e4iid6mhy2tpl8rh0",
@@ -5349,57 +3469,57 @@
    "home": {
     "id": "motherwell",
     "name": "Motherwell",
-    "pts": 11.3,
+    "pts": 12.2,
     "br": {
-     "form": 3,
+     "form": 3.5,
      "venueForm": 4,
-     "position": 1.3,
+     "position": 1.7,
      "h2h": 3
     },
-    "form": "LLLLLDWDLW",
+    "form": "LLLLDWDLWD",
     "venue": "DLDWLLLWLW",
-    "pos": 9,
-    "gf": 1.1,
-    "ga": 1.8
+    "pos": 7,
+    "gf": 1.2,
+    "ga": 1.5
    },
    "away": {
     "id": "kilmarnock",
     "name": "Kilmarnock",
-    "pts": 10.5,
+    "pts": 9.5,
     "br": {
-     "form": 4,
+     "form": 3,
      "venueForm": 4.5,
      "position": 0,
      "h2h": 2
     },
-    "form": "WDLWLLDLLW",
+    "form": "DLWLLDLLWL",
     "venue": "WWLDWLLLLW",
     "pos": 12,
     "gf": 1.5,
-    "ga": 2
+    "ga": 2.2
    },
    "h2hPlayed": 8,
-   "pick": "D",
-   "margin": 0.8,
+   "pick": "H",
+   "margin": 2.7,
    "xg": [
-    1.55,
-    1.65
+    1.7,
+    1.5
    ],
    "goals": 3.2,
    "over": true,
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 5,
+    "margin": 5.25,
     "pts": [
-     6,
+     6.25,
      1
     ],
     "br": [
      {
       "form": 2,
       "venueForm": 2,
-      "position": 2,
+      "position": 2.5,
       "h2h": 3,
       "home": 3
      },
@@ -5411,7 +3531,295 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.485Z"
+   "madeAt": "2026-12-02T22:52:31.659Z"
+  },
+  {
+   "id": "s-340ptt3grb0641fc2x7lzlxxw",
+   "lg": "scottish-league-two",
+   "ko": "2026-12-05T15:00:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "elgin-city",
+    "name": "Elgin City",
+    "pts": 13.2,
+    "br": {
+     "form": 3.5,
+     "venueForm": 5,
+     "position": 2.7,
+     "h2h": 2
+    },
+    "form": "LLLWWDWLLL",
+    "venue": "WLLDWWLWDL",
+    "pos": 3,
+    "gf": 1.2,
+    "ga": 1.9
+   },
+   "away": {
+    "id": "annan-athletic",
+    "name": "Annan Athletic",
+    "pts": 10.5,
+    "br": {
+     "form": 2.5,
+     "venueForm": 3,
+     "position": 0,
+     "h2h": 5
+    },
+    "form": "LWLLLLLLWD",
+    "venue": "LWLWLLLLLW",
+    "pos": 10,
+    "gf": 1.4,
+    "ga": 2
+   },
+   "h2hPlayed": 7,
+   "pick": "H",
+   "margin": 2.7,
+   "xg": [
+    1.6,
+    1.65
+   ],
+   "goals": 3.25,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 5,
+    "pts": [
+     6,
+     1
+    ],
+    "br": [
+     {
+      "form": 1,
+      "venueForm": 2,
+      "position": 4,
+      "h2h": 2,
+      "home": 3
+     },
+     {
+      "form": 1,
+      "venueForm": 1,
+      "position": 0,
+      "h2h": 5
+     }
+    ]
+   },
+   "madeAt": "2026-12-02T22:52:31.659Z"
+  },
+  {
+   "id": "s-34bw7nma7720ussp884fw5bmc",
+   "lg": "scottish-league-two",
+   "ko": "2026-12-05T15:00:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "forfar-athletic",
+    "name": "Forfar Athletic",
+    "pts": 9.5,
+    "br": {
+     "form": 3,
+     "venueForm": 6.5,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "LLWLLLLDWD",
+    "venue": "WWLWWLWLDW",
+    "pos": 8,
+    "gf": 1.1,
+    "ga": 2.2
+   },
+   "away": {
+    "id": "clyde",
+    "name": "Clyde",
+    "pts": 20.7,
+    "br": {
+     "form": 8,
+     "venueForm": 4,
+     "position": 5.7,
+     "h2h": 3
+    },
+    "form": "WWDLWWDWWW",
+    "venue": "LDLLWDDLDW",
+    "pos": 2,
+    "gf": 2.9,
+    "ga": 1.9
+   },
+   "h2hPlayed": 8,
+   "pick": "A",
+   "margin": 11.2,
+   "xg": [
+    1.5,
+    2.55
+   ],
+   "goals": 4.05,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "A",
+    "margin": 4.25,
+    "pts": [
+     4,
+     8.25
+    ],
+    "br": [
+     {
+      "form": 1,
+      "venueForm": 2,
+      "position": 0,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 4,
+      "venueForm": 1,
+      "position": 8.5,
+      "h2h": 3
+     }
+    ]
+   },
+   "madeAt": "2026-12-02T22:52:31.659Z"
+  },
+  {
+   "id": "s-34n3yd5pr6fcz9z6mf58aioes",
+   "lg": "scottish-league-two",
+   "ko": "2026-12-05T15:00:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "kelty-hearts",
+    "name": "Kelty Hearts",
+    "pts": 12.5,
+    "br": {
+     "form": 5,
+     "venueForm": 5.5,
+     "position": 1,
+     "h2h": 1
+    },
+    "form": "WLLWLWLWLW",
+    "venue": "DWLWWWLWLL",
+    "pos": 4,
+    "gf": 1.2,
+    "ga": 1.4
+   },
+   "away": {
+    "id": "the-spartans",
+    "name": "The Spartans",
+    "pts": 9,
+    "br": {
+     "form": 4.5,
+     "venueForm": 4.5,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "DWWLLWLWLL",
+    "venue": "WDLWLWLWLL",
+    "pos": 6,
+    "gf": 1.9,
+    "ga": 1.9
+   },
+   "h2hPlayed": 1,
+   "pick": "H",
+   "margin": 3.5,
+   "xg": [
+    1.55,
+    1.65
+   ],
+   "goals": 3.2,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 4.75,
+    "pts": [
+     6.75,
+     2
+    ],
+    "br": [
+     {
+      "form": 3,
+      "venueForm": 2,
+      "position": 1.5,
+      "h2h": 1,
+      "home": 3
+     },
+     {
+      "form": 2,
+      "venueForm": 2,
+      "position": 0,
+      "h2h": 0
+     }
+    ]
+   },
+   "madeAt": "2026-12-02T22:52:31.659Z"
+  },
+  {
+   "id": "s-34ybydh3p9xtw4t2by76wi2ok",
+   "lg": "scottish-league-two",
+   "ko": "2026-12-05T15:00:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "stirling-albion",
+    "name": "Stirling Albion",
+    "pts": 16,
+    "br": {
+     "form": 5,
+     "venueForm": 7,
+     "position": 0,
+     "h2h": 4
+    },
+    "form": "LLDWWDWLWL",
+    "venue": "WDDWDLDWWW",
+    "pos": 7,
+    "gf": 1.8,
+    "ga": 2.2
+   },
+   "away": {
+    "id": "edinburgh-city",
+    "name": "Edinburgh City",
+    "pts": 13.2,
+    "br": {
+     "form": 4.5,
+     "venueForm": 4,
+     "position": 0.7,
+     "h2h": 4
+    },
+    "form": "LWWDLDWDLL",
+    "venue": "LLLDWLWDDD",
+    "pos": 5,
+    "gf": 1.8,
+    "ga": 1.9
+   },
+   "h2hPlayed": 8,
+   "pick": "H",
+   "margin": 2.8,
+   "xg": [
+    1.85,
+    2
+   ],
+   "goals": 3.85,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 3.5,
+    "pts": [
+     5,
+     1.5
+    ],
+    "br": [
+     {
+      "form": 2,
+      "venueForm": 3,
+      "position": 0,
+      "h2h": 4,
+      "home": 3
+     },
+     {
+      "form": 1,
+      "venueForm": 1,
+      "position": 1,
+      "h2h": 4
+     }
+    ]
+   },
+   "madeAt": "2026-12-02T22:52:31.659Z"
   },
   {
    "id": "s-39zgci6n5183v4tt1a5fiuy38",
@@ -5483,7 +3891,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.485Z"
+   "madeAt": "2026-12-02T22:52:31.659Z"
   },
   {
    "id": "s-3alc3d9ib5zm1aybu3ywy1fdg",
@@ -5555,7 +3963,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.486Z"
+   "madeAt": "2026-12-02T22:52:31.659Z"
   },
   {
    "id": "s-3aw7mhu646z5qhirphvyzhyxg",
@@ -5627,7 +4035,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.486Z"
+   "madeAt": "2026-12-02T22:52:31.659Z"
   },
   {
    "id": "s-3b76y9fggm1re6z8c70juwaac",
@@ -5699,7 +4107,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.486Z"
+   "madeAt": "2026-12-02T22:52:31.659Z"
   },
   {
    "id": "s-3h2pdcknd6pfd4iv0d82fk3kk",
@@ -5771,7 +4179,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.486Z"
+   "madeAt": "2026-12-02T22:52:31.659Z"
   },
   {
    "id": "s-3hfh7c7bghhoxi7qvbtczyfis",
@@ -5843,7 +4251,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.486Z"
+   "madeAt": "2026-12-02T22:52:31.659Z"
   },
   {
    "id": "s-3hs95ruykojkjh3can6h1a0ic",
@@ -5915,7 +4323,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.486Z"
+   "madeAt": "2026-12-02T22:52:31.659Z"
   },
   {
    "id": "s-3i54fvfzremgarl69fi809ij8",
@@ -5987,7 +4395,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.486Z"
+   "madeAt": "2026-12-02T22:52:31.659Z"
   },
   {
    "id": "s-3ii2fppar75fddbl7i8wt2uxg",
@@ -6063,48 +4471,412 @@
     "side": "H",
     "gap": 10.5
    },
-   "madeAt": "2026-12-02T07:38:25.486Z"
+   "madeAt": "2026-12-02T22:52:31.659Z"
   },
   {
-   "id": "s-340ptt3grb0641fc2x7lzlxxw",
-   "lg": "scottish-league-two",
+   "id": "s-550j9jxj63vkn3k11wf338gt0",
+   "lg": "premier-league",
    "ko": "2026-12-05T15:00:00Z",
    "day": "2026-12-05",
    "home": {
-    "id": "elgin-city",
-    "name": "Elgin City",
-    "pts": 13.2,
+    "id": "afc-bournemouth",
+    "name": "Bournemouth",
+    "pts": 14.8,
     "br": {
-     "form": 3.5,
-     "venueForm": 5,
-     "position": 2.7,
-     "h2h": 2
+     "form": 7,
+     "venueForm": 6.5,
+     "position": 1.3,
+     "h2h": 0
     },
-    "form": "LLLWWDWLLL",
-    "venue": "WLLDWWLWDL",
-    "pos": 3,
-    "gf": 1.2,
-    "ga": 1.9
+    "form": "DLLWWWWWWD",
+    "venue": "DWDDDLWWWD",
+    "pos": 5,
+    "gf": 1.6,
+    "ga": 1
    },
    "away": {
-    "id": "annan-athletic",
-    "name": "Annan Athletic",
-    "pts": 10.5,
+    "id": "hull-city",
+    "name": "Hull City",
+    "pts": 8.5,
     "br": {
-     "form": 2.5,
-     "venueForm": 3,
+     "form": 4.5,
+     "venueForm": 4,
      "position": 0,
-     "h2h": 5
+     "h2h": 0
     },
-    "form": "LWLLLLLLWD",
-    "venue": "LWLWLLLLLW",
+    "form": "DLDLDDLWWD",
+    "venue": "LDLWWDLLLW",
     "pos": 10,
     "gf": 1.4,
+    "ga": 1.4
+   },
+   "h2hPlayed": 0,
+   "pick": "H",
+   "margin": 6.3,
+   "xg": [
+    1.5,
+    1.2
+   ],
+   "goals": 2.7,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 6,
+    "pts": [
+     8,
+     2
+    ],
+    "br": [
+     {
+      "form": 4,
+      "venueForm": 3,
+      "position": 2,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 2,
+      "venueForm": 1,
+      "position": 0,
+      "h2h": 0
+     }
+    ]
+   },
+   "madeAt": "2026-12-02T22:52:31.657Z"
+  },
+  {
+   "id": "s-55daddblcrppejid4vu4aoaok",
+   "lg": "premier-league",
+   "ko": "2026-12-05T15:00:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "aston-villa",
+    "name": "Aston Villa",
+    "pts": 15.7,
+    "br": {
+     "form": 6.5,
+     "venueForm": 5.5,
+     "position": 3.7,
+     "h2h": 0
+    },
+    "form": "LWDWWDDDDW",
+    "venue": "WLWLLDWDDW",
+    "pos": 12,
+    "gf": 1.8,
+    "ga": 1.5
+   },
+   "away": {
+    "id": "crystal-palace",
+    "name": "Crystal Palace",
+    "pts": 5.5,
+    "br": {
+     "form": 1.5,
+     "venueForm": 2,
+     "position": 0,
+     "h2h": 2
+    },
+    "form": "LDWLLLLLLL",
+    "venue": "LLDLWDLLLL",
+    "pos": 20,
+    "gf": 1.1,
+    "ga": 2.4
+   },
+   "h2hPlayed": 4,
+   "pick": "H",
+   "margin": 10.2,
+   "xg": [
+    2.1,
+    1.3
+   ],
+   "goals": 3.4,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 6.75,
+    "pts": [
+     6.75,
+     0
+    ],
+    "br": [
+     {
+      "form": 1,
+      "venueForm": 2,
+      "position": 5.5,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 0,
+      "venueForm": 0,
+      "position": 0,
+      "h2h": 2
+     }
+    ]
+   },
+   "madeAt": "2026-12-02T22:52:31.657Z"
+  },
+  {
+   "id": "s-56qzrrgzz1b8tzdpgvac7ehas",
+   "lg": "premier-league",
+   "ko": "2026-12-05T15:00:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "leeds-united",
+    "name": "Leeds United",
+    "pts": 16.2,
+    "br": {
+     "form": 5.5,
+     "venueForm": 8,
+     "position": 2.7,
+     "h2h": 0
+    },
+    "form": "WDLDDLWWWL",
+    "venue": "DWWWDWDDWW",
+    "pos": 7,
+    "gf": 1.4,
+    "ga": 0.9
+   },
+   "away": {
+    "id": "ipswich-town",
+    "name": "Ipswich Town",
+    "pts": 7,
+    "br": {
+     "form": 3.5,
+     "venueForm": 3.5,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "WLWLDDLLDL",
+    "venue": "WDDLWLLDLL",
+    "pos": 16,
+    "gf": 1.3,
+    "ga": 1.8
+   },
+   "h2hPlayed": 0,
+   "pick": "H",
+   "margin": 9.2,
+   "xg": [
+    1.6,
+    1.1
+   ],
+   "goals": 2.7,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 8,
+    "pts": [
+     8,
+     0
+    ],
+    "br": [
+     {
+      "form": 3,
+      "venueForm": 3,
+      "position": 4,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 0,
+      "venueForm": 0,
+      "position": 0,
+      "h2h": 0
+     }
+    ]
+   },
+   "banker": {
+    "side": "H",
+    "gap": 8
+   },
+   "madeAt": "2026-12-02T22:52:31.657Z"
+  },
+  {
+   "id": "s-573b0ixr5iimdkxglz3jrkmj8",
+   "lg": "premier-league",
+   "ko": "2026-12-05T15:00:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "manchester-united",
+    "name": "Manchester United",
+    "pts": 7,
+    "br": {
+     "form": 2,
+     "venueForm": 5,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "LDDDLLDLLL",
+    "venue": "LWWWWLDLDL",
+    "pos": 19,
+    "gf": 0.8,
+    "ga": 2.3
+   },
+   "away": {
+    "id": "coventry-city",
+    "name": "Coventry City",
+    "pts": 11.3,
+    "br": {
+     "form": 5,
+     "venueForm": 4,
+     "position": 2.3,
+     "h2h": 0
+    },
+    "form": "LWWLLWLWLW",
+    "venue": "WDDWLLWLLL",
+    "pos": 14,
+    "gf": 1.5,
+    "ga": 1.9
+   },
+   "h2hPlayed": 0,
+   "pick": "A",
+   "margin": 4.3,
+   "xg": [
+    1.35,
+    1.9
+   ],
+   "goals": 3.25,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "A",
+    "margin": 1.75,
+    "pts": [
+     3,
+     4.75
+    ],
+    "br": [
+     {
+      "form": 0,
+      "venueForm": 0,
+      "position": 0,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 3,
+      "venueForm": 1,
+      "position": 3.5,
+      "h2h": 0
+     }
+    ]
+   },
+   "madeAt": "2026-12-02T22:52:31.657Z"
+  },
+  {
+   "id": "s-92h3x4p86y3rmjacfzogqp6ac",
+   "lg": "national-league",
+   "ko": "2026-12-05T15:00:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "aldershot-town",
+    "name": "Aldershot Town",
+    "pts": 10.2,
+    "br": {
+     "form": 3,
+     "venueForm": 5.5,
+     "position": 1.7,
+     "h2h": 0
+    },
+    "form": "LLLLLWLWLW",
+    "venue": "LLWWDWLLWW",
+    "pos": 13,
+    "gf": 0.9,
+    "ga": 1.7
+   },
+   "away": {
+    "id": "forest-green-rovers",
+    "name": "Forest Green Rovers",
+    "pts": 10.5,
+    "br": {
+     "form": 4,
+     "venueForm": 4.5,
+     "position": 0,
+     "h2h": 2
+    },
+    "form": "DLDDLWDLLW",
+    "venue": "WDLLWLWDDL",
+    "pos": 17,
+    "gf": 1.7,
     "ga": 2
    },
-   "h2hPlayed": 7,
-   "pick": "H",
-   "margin": 2.7,
+   "h2hPlayed": 3,
+   "pick": "D",
+   "margin": 0.3,
+   "xg": [
+    1.45,
+    1.7
+   ],
+   "goals": 3.15,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 5.25,
+    "pts": [
+     7.25,
+     2
+    ],
+    "br": [
+     {
+      "form": 3,
+      "venueForm": 3,
+      "position": 2.5,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 2,
+      "venueForm": 1,
+      "position": 0,
+      "h2h": 2
+     }
+    ]
+   },
+   "madeAt": "2026-12-02T22:52:31.657Z"
+  },
+  {
+   "id": "s-943moujx31bcwf5nz5y23zfv8",
+   "lg": "national-league",
+   "ko": "2026-12-05T15:00:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "solihull-moors",
+    "name": "Solihull Moors",
+    "pts": 8,
+    "br": {
+     "form": 5,
+     "venueForm": 3,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "WLLLWWWWLL",
+    "venue": "LLLLWLLLWW",
+    "pos": 21,
+    "gf": 1.4,
+    "ga": 1.8
+   },
+   "away": {
+    "id": "eastleigh",
+    "name": "Eastleigh",
+    "pts": 11.5,
+    "br": {
+     "form": 4,
+     "venueForm": 3.5,
+     "position": 2,
+     "h2h": 2
+    },
+    "form": "DLLWLDLWLW",
+    "venue": "WLWLLLLLDW",
+    "pos": 15,
+    "gf": 1.5,
+    "ga": 1.8
+   },
+   "h2hPlayed": 3,
+   "pick": "A",
+   "margin": 3.5,
    "xg": [
     1.6,
     1.65
@@ -6114,161 +4886,89 @@
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 5,
+    "margin": 2.5,
     "pts": [
      6,
-     1
+     3.5
     ],
     "br": [
      {
-      "form": 1,
-      "venueForm": 2,
-      "position": 4,
-      "h2h": 2,
-      "home": 3
-     },
-     {
-      "form": 1,
-      "venueForm": 1,
-      "position": 0,
-      "h2h": 5
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.486Z"
-  },
-  {
-   "id": "s-34bw7nma7720ussp884fw5bmc",
-   "lg": "scottish-league-two",
-   "ko": "2026-12-05T15:00:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "forfar-athletic",
-    "name": "Forfar Athletic",
-    "pts": 9.5,
-    "br": {
-     "form": 3,
-     "venueForm": 6.5,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "LLWLLLLDWD",
-    "venue": "WWLWWLWLDW",
-    "pos": 8,
-    "gf": 1.1,
-    "ga": 2.2
-   },
-   "away": {
-    "id": "clyde",
-    "name": "Clyde",
-    "pts": 20.7,
-    "br": {
-     "form": 8,
-     "venueForm": 4,
-     "position": 5.7,
-     "h2h": 3
-    },
-    "form": "WWDLWWDWWW",
-    "venue": "LDLLWDDLDW",
-    "pos": 2,
-    "gf": 2.9,
-    "ga": 1.9
-   },
-   "h2hPlayed": 8,
-   "pick": "A",
-   "margin": 11.2,
-   "xg": [
-    1.5,
-    2.55
-   ],
-   "goals": 4.05,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "A",
-    "margin": 4.25,
-    "pts": [
-     4,
-     8.25
-    ],
-    "br": [
-     {
-      "form": 1,
+      "form": 3,
       "venueForm": 2,
       "position": 0,
       "h2h": 0,
       "home": 3
      },
      {
-      "form": 4,
+      "form": 2,
       "venueForm": 1,
-      "position": 8.5,
-      "h2h": 3
+      "position": 3,
+      "h2h": 2
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.486Z"
+   "madeAt": "2026-12-02T22:52:31.657Z"
   },
   {
-   "id": "s-34n3yd5pr6fcz9z6mf58aioes",
-   "lg": "scottish-league-two",
+   "id": "s-94f7r1oanp7y1ufy85x5cnh1w",
+   "lg": "national-league",
    "ko": "2026-12-05T15:00:00Z",
    "day": "2026-12-05",
    "home": {
-    "id": "kelty-hearts",
-    "name": "Kelty Hearts",
-    "pts": 12.5,
+    "id": "southend-united",
+    "name": "Southend United",
+    "pts": 13,
     "br": {
-     "form": 5,
-     "venueForm": 5.5,
-     "position": 1,
-     "h2h": 1
-    },
-    "form": "WLLWLWLWLW",
-    "venue": "DWLWWWLWLL",
-    "pos": 4,
-    "gf": 1.2,
-    "ga": 1.4
-   },
-   "away": {
-    "id": "the-spartans",
-    "name": "The Spartans",
-    "pts": 9,
-    "br": {
-     "form": 4.5,
-     "venueForm": 4.5,
+     "form": 6.5,
+     "venueForm": 6.5,
      "position": 0,
      "h2h": 0
     },
-    "form": "DWWLLWLWLL",
-    "venue": "WDLWLWLWLL",
-    "pos": 6,
-    "gf": 1.9,
-    "ga": 1.9
+    "form": "DWWDDLWLWW",
+    "venue": "WWLWWLWDWL",
+    "pos": 3,
+    "gf": 2.1,
+    "ga": 1.6
    },
-   "h2hPlayed": 1,
-   "pick": "H",
-   "margin": 3.5,
+   "away": {
+    "id": "harrogate-town",
+    "name": "Harrogate Town",
+    "pts": 13,
+    "br": {
+     "form": 7.5,
+     "venueForm": 5.5,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "WWWWWLDWLW",
+    "venue": "WWLWLWWLDL",
+    "pos": 2,
+    "gf": 2.2,
+    "ga": 1
+   },
+   "h2hPlayed": 0,
+   "pick": "D",
+   "margin": 0,
    "xg": [
     1.55,
-    1.65
+    1.9
    ],
-   "goals": 3.2,
+   "goals": 3.45,
    "over": true,
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 4.75,
+    "margin": 4,
     "pts": [
-     6.75,
+     6,
      2
     ],
     "br": [
      {
       "form": 3,
       "venueForm": 2,
-      "position": 1.5,
-      "h2h": 1,
+      "position": 0,
+      "h2h": 0,
       "home": 3
      },
      {
@@ -6279,79 +4979,223 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.486Z"
+   "madeAt": "2026-12-02T22:52:31.658Z"
   },
   {
-   "id": "s-34ybydh3p9xtw4t2by76wi2ok",
-   "lg": "scottish-league-two",
+   "id": "s-952kk0sl2wbotg8q0bikmtul0",
+   "lg": "national-league",
    "ko": "2026-12-05T15:00:00Z",
    "day": "2026-12-05",
    "home": {
-    "id": "stirling-albion",
-    "name": "Stirling Albion",
-    "pts": 16,
+    "id": "tamworth",
+    "name": "Tamworth",
+    "pts": 11.5,
     "br": {
-     "form": 5,
-     "venueForm": 7,
+     "form": 4,
+     "venueForm": 5.5,
      "position": 0,
-     "h2h": 4
+     "h2h": 2
     },
-    "form": "LLDWWDWLWL",
-    "venue": "WDDWDLDWWW",
-    "pos": 7,
-    "gf": 1.8,
-    "ga": 2.2
+    "form": "LWWLWLLLWL",
+    "venue": "WLWDWWLWLL",
+    "pos": 20,
+    "gf": 1.4,
+    "ga": 1.8
    },
    "away": {
-    "id": "edinburgh-city",
-    "name": "Edinburgh City",
-    "pts": 13.2,
+    "id": "altrincham",
+    "name": "Altrincham",
+    "pts": 13,
     "br": {
-     "form": 4.5,
+     "form": 5,
      "venueForm": 4,
-     "position": 0.7,
-     "h2h": 4
+     "position": 4,
+     "h2h": 0
     },
-    "form": "LWWDLDWDLL",
-    "venue": "LLLDWLWDDD",
-    "pos": 5,
-    "gf": 1.8,
-    "ga": 1.9
+    "form": "WLWWDLLLWD",
+    "venue": "LLWLWWLWLL",
+    "pos": 9,
+    "gf": 1.5,
+    "ga": 1.7
    },
-   "h2hPlayed": 8,
-   "pick": "H",
-   "margin": 2.8,
+   "h2hPlayed": 3,
+   "pick": "A",
+   "margin": 1.5,
    "xg": [
-    1.85,
-    2
+    1.55,
+    1.65
    ],
-   "goals": 3.85,
+   "goals": 3.2,
    "over": true,
    "thin": false,
    "tuned": {
-    "pick": "H",
-    "margin": 3.5,
+    "pick": "D",
+    "margin": 0,
     "pts": [
-     5,
-     1.5
+     4,
+     4
     ],
     "br": [
      {
-      "form": 2,
-      "venueForm": 3,
+      "form": 1,
+      "venueForm": 2,
       "position": 0,
-      "h2h": 4,
+      "h2h": 2,
       "home": 3
      },
      {
       "form": 1,
-      "venueForm": 1,
-      "position": 1,
-      "h2h": 4
+      "venueForm": 2,
+      "position": 6,
+      "h2h": 0
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.486Z"
+   "madeAt": "2026-12-02T22:52:31.658Z"
+  },
+  {
+   "id": "s-95ea1ffyv6mi5nom8uc297uac",
+   "lg": "national-league",
+   "ko": "2026-12-05T15:00:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "worthing",
+    "name": "Worthing",
+    "pts": 17,
+    "br": {
+     "form": 6,
+     "venueForm": 6,
+     "position": 5,
+     "h2h": 0
+    },
+    "form": "DWWWDLDWLD",
+    "venue": "LWLDWWWDLW",
+    "pos": 7,
+    "gf": 2.1,
+    "ga": 1.7
+   },
+   "away": {
+    "id": "boston-united",
+    "name": "Boston United",
+    "pts": 6.5,
+    "br": {
+     "form": 2.5,
+     "venueForm": 4,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "DLLLWWLLLL",
+    "venue": "WWLDWDLLLL",
+    "pos": 22,
+    "gf": 0.8,
+    "ga": 2.1
+   },
+   "h2hPlayed": 0,
+   "pick": "H",
+   "margin": 10.5,
+   "xg": [
+    2.1,
+    1.25
+   ],
+   "goals": 3.35,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 6.75,
+    "pts": [
+     7.75,
+     1
+    ],
+    "br": [
+     {
+      "form": 1,
+      "venueForm": 3,
+      "position": 7.5,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 1,
+      "venueForm": 0,
+      "position": 0,
+      "h2h": 0
+     }
+    ]
+   },
+   "madeAt": "2026-12-02T22:52:31.658Z"
+  },
+  {
+   "id": "s-95q184rbs5dwd6disdp4bwzdg",
+   "lg": "national-league",
+   "ko": "2026-12-05T15:00:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "yeovil-town",
+    "name": "Yeovil Town",
+    "pts": 18.8,
+    "br": {
+     "form": 7,
+     "venueForm": 6.5,
+     "position": 4.3,
+     "h2h": 1
+    },
+    "form": "WDWWLWLDWW",
+    "venue": "DWWLWDWLDW",
+    "pos": 4,
+    "gf": 2.5,
+    "ga": 1.1
+   },
+   "away": {
+    "id": "hartlepool-united",
+    "name": "Hartlepool United",
+    "pts": 8.5,
+    "br": {
+     "form": 4.5,
+     "venueForm": 3,
+     "position": 0,
+     "h2h": 1
+    },
+    "form": "LLWWLLDWWL",
+    "venue": "WLLLLLWLLW",
+    "pos": 18,
+    "gf": 1.6,
+    "ga": 1.6
+   },
+   "h2hPlayed": 3,
+   "pick": "H",
+   "margin": 10.3,
+   "xg": [
+    2.05,
+    1.35
+   ],
+   "goals": 3.4,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 7.25,
+    "pts": [
+     9.25,
+     2
+    ],
+    "br": [
+     {
+      "form": 3,
+      "venueForm": 2,
+      "position": 6.5,
+      "h2h": 1,
+      "home": 3
+     },
+     {
+      "form": 2,
+      "venueForm": 2,
+      "position": 0,
+      "h2h": 1
+     }
+    ]
+   },
+   "madeAt": "2026-12-02T22:52:31.658Z"
   },
   {
    "id": "s-8akbdss3jwwkjlg8ihfe1i8t0",
@@ -6423,7 +5267,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.486Z"
+   "madeAt": "2026-12-02T22:52:31.659Z"
   },
   {
    "id": "s-4bexswxta0yd7ni212hds6044",
@@ -6495,7 +5339,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.486Z"
+   "madeAt": "2026-12-02T22:52:31.659Z"
   },
   {
    "id": "s-7yqe6eq5a5knpkp6hi7eypyqc",
@@ -6567,7 +5411,79 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.486Z"
+   "madeAt": "2026-12-02T22:52:31.660Z"
+  },
+  {
+   "id": "s-2kwc8g46am0gpj71ysfjpme50",
+   "lg": "scottish-premiership",
+   "ko": "2026-12-05T17:30:00Z",
+   "day": "2026-12-05",
+   "home": {
+    "id": "st-mirren",
+    "name": "St. Mirren",
+    "pts": 8,
+    "br": {
+     "form": 2.5,
+     "venueForm": 4.5,
+     "position": 0,
+     "h2h": 1
+    },
+    "form": "LLLWDLLLLW",
+    "venue": "DWWDLLWDLL",
+    "pos": 11,
+    "gf": 1,
+    "ga": 2.5
+   },
+   "away": {
+    "id": "heart-of-midlothian",
+    "name": "Heart of Midlothian",
+    "pts": 18,
+    "br": {
+     "form": 6,
+     "venueForm": 5,
+     "position": 4,
+     "h2h": 3
+    },
+    "form": "LDWLWDLWWW",
+    "venue": "WDLLWLDLWW",
+    "pos": 3,
+    "gf": 2.9,
+    "ga": 1.9
+   },
+   "h2hPlayed": 5,
+   "pick": "A",
+   "margin": 10,
+   "xg": [
+    1.45,
+    2.7
+   ],
+   "goals": 4.15,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "A",
+    "margin": 2,
+    "pts": [
+     4,
+     6
+    ],
+    "br": [
+     {
+      "form": 1,
+      "venueForm": 1,
+      "position": 0,
+      "h2h": 1,
+      "home": 3
+     },
+     {
+      "form": 3,
+      "venueForm": 2,
+      "position": 6,
+      "h2h": 3
+     }
+    ]
+   },
+   "madeAt": "2026-12-02T22:52:31.660Z"
   },
   {
    "id": "s-57s32jq6prz7t3jxzaketqfis",
@@ -6584,31 +5500,31 @@
      "position": 0,
      "h2h": 1
     },
-    "form": "DWLLLDLWLW",
+    "form": "WLLLDLWLWD",
     "venue": "DWDDLDLLWW",
     "pos": 15,
-    "gf": 1,
-    "ga": 1.4
+    "gf": 1.1,
+    "ga": 1.5
    },
    "away": {
     "id": "brighton-and-hove-albion",
     "name": "Brighton & Hove Albion",
-    "pts": 16.3,
+    "pts": 15.8,
     "br": {
      "form": 6.5,
-     "venueForm": 4.5,
+     "venueForm": 4,
      "position": 3.3,
      "h2h": 2
     },
-    "form": "DWWWWLWWLL",
-    "venue": "WDLLLWWLWL",
-    "pos": 3,
-    "gf": 1.9,
-    "ga": 0.6
+    "form": "WWWWLWWLLD",
+    "venue": "DLLLWWLWLD",
+    "pos": 4,
+    "gf": 1.8,
+    "ga": 0.5
    },
    "h2hPlayed": 3,
    "pick": "A",
-   "margin": 6.3,
+   "margin": 5.8,
    "xg": [
     0.8,
     1.65
@@ -6633,85 +5549,13 @@
      },
      {
       "form": 2,
-      "venueForm": 3,
+      "venueForm": 2,
       "position": 5,
       "h2h": 2
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.486Z"
-  },
-  {
-   "id": "s-2kwc8g46am0gpj71ysfjpme50",
-   "lg": "scottish-premiership",
-   "ko": "2026-12-05T17:30:00Z",
-   "day": "2026-12-05",
-   "home": {
-    "id": "st-mirren",
-    "name": "St. Mirren",
-    "pts": 7,
-    "br": {
-     "form": 1.5,
-     "venueForm": 4.5,
-     "position": 0,
-     "h2h": 1
-    },
-    "form": "LLLLWDLLLL",
-    "venue": "DWWDLLWDLL",
-    "pos": 11,
-    "gf": 0.6,
-    "ga": 2.5
-   },
-   "away": {
-    "id": "heart-of-midlothian",
-    "name": "Heart of Midlothian",
-    "pts": 18,
-    "br": {
-     "form": 6,
-     "venueForm": 5,
-     "position": 4,
-     "h2h": 3
-    },
-    "form": "WLDWLWDLWW",
-    "venue": "WDLLWLDLWW",
-    "pos": 3,
-    "gf": 2.7,
-    "ga": 1.9
-   },
-   "h2hPlayed": 5,
-   "pick": "A",
-   "margin": 11,
-   "xg": [
-    1.25,
-    2.6
-   ],
-   "goals": 3.85,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "A",
-    "margin": 3,
-    "pts": [
-     3,
-     6
-    ],
-    "br": [
-     {
-      "form": 0,
-      "venueForm": 1,
-      "position": 0,
-      "h2h": 1,
-      "home": 3
-     },
-     {
-      "form": 3,
-      "venueForm": 2,
-      "position": 6,
-      "h2h": 3
-     }
-    ]
-   },
-   "madeAt": "2026-12-02T07:38:25.486Z"
+   "madeAt": "2026-12-02T22:52:31.660Z"
   },
   {
    "id": "s-5yhqj2vk3prf862lb83k8ox78",
@@ -6783,7 +5627,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.486Z"
+   "madeAt": "2026-12-02T22:52:31.660Z"
   },
   {
    "id": "s-8b7fzcxho9jrxln5drpsi0aac",
@@ -6809,35 +5653,35 @@
    "away": {
     "id": "real-sociedad",
     "name": "Real Sociedad",
-    "pts": 12.3,
+    "pts": 11.3,
     "br": {
-     "form": 6,
+     "form": 5,
      "venueForm": 4,
      "position": 1.3,
      "h2h": 1
     },
-    "form": "WLWWWWLWLL",
+    "form": "LWWWWLWLLL",
     "venue": "LDDLLWWWLL",
     "pos": 6,
-    "gf": 2.2,
-    "ga": 2.1
+    "gf": 1.9,
+    "ga": 2.3
    },
    "h2hPlayed": 4,
-   "pick": "D",
-   "margin": 0.7,
+   "pick": "H",
+   "margin": 1.7,
    "xg": [
-    1.8,
-    1.65
+    1.9,
+    1.5
    ],
-   "goals": 3.45,
+   "goals": 3.4,
    "over": true,
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 3,
+    "margin": 4,
     "pts": [
      6,
-     3
+     2
     ],
     "br": [
      {
@@ -6848,14 +5692,14 @@
       "home": 3
      },
      {
-      "form": 2,
+      "form": 1,
       "venueForm": 3,
       "position": 2,
       "h2h": 1
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.486Z"
+   "madeAt": "2026-12-02T22:52:31.660Z"
   },
   {
    "id": "s-4c1p070daz1gvt4pp76tuo5xw",
@@ -6927,7 +5771,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.486Z"
+   "madeAt": "2026-12-02T22:52:31.660Z"
   },
   {
    "id": "s-80kg75jp2euysptw1uh3vf5sk",
@@ -6999,7 +5843,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.486Z"
+   "madeAt": "2026-12-02T22:52:31.660Z"
   },
   {
    "id": "s-55pp8b8cyxpiy72sczz29b384",
@@ -7016,8 +5860,8 @@
      "position": 0,
      "h2h": 0
     },
-    "form": "DDWDLDWLWW",
-    "venue": "DDWDWDWLWW",
+    "form": "DWDLDWLWWD",
+    "venue": "DWDWDWLWWD",
     "pos": 6,
     "gf": 2,
     "ga": 1
@@ -7025,35 +5869,35 @@
    "away": {
     "id": "manchester-city",
     "name": "Manchester City",
-    "pts": 15.5,
+    "pts": 16.2,
     "br": {
      "form": 6,
      "venueForm": 6.5,
-     "position": 1,
+     "position": 1.7,
      "h2h": 2
     },
-    "form": "WWWWWLLLDD",
+    "form": "WWWWLLLDDW",
     "venue": "WWDDWWWLLD",
     "pos": 2,
-    "gf": 1.8,
+    "gf": 1.9,
     "ga": 1.4
    },
    "h2hPlayed": 3,
    "pick": "A",
-   "margin": 2.5,
+   "margin": 3.2,
    "xg": [
     1.7,
-    1.4
+    1.45
    ],
-   "goals": 3.1,
+   "goals": 3.15,
    "over": true,
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 5.25,
+    "margin": 3.75,
     "pts": [
      6,
-     0.75
+     2.25
     ],
     "br": [
      {
@@ -7064,14 +5908,14 @@
       "home": 3
      },
      {
-      "form": 0,
+      "form": 1,
       "venueForm": 2,
-      "position": 1.5,
+      "position": 2.5,
       "h2h": 2
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.486Z"
+   "madeAt": "2026-12-02T22:52:31.660Z"
   },
   {
    "id": "s-899teboe6godfwrf7hshk1tzo",
@@ -7081,18 +5925,18 @@
    "home": {
     "id": "barcelona",
     "name": "Barcelona",
-    "pts": 29.7,
+    "pts": 30.7,
     "br": {
      "form": 9,
      "venueForm": 9,
-     "position": 8.7,
+     "position": 9.7,
      "h2h": 3
     },
-    "form": "WWWWWLWWWW",
-    "venue": "WWWWWWWLWW",
+    "form": "WWWWLWWWWW",
+    "venue": "WWWWWWLWWW",
     "pos": 1,
-    "gf": 3.9,
-    "ga": 1.4
+    "gf": 3.7,
+    "ga": 1.3
    },
    "away": {
     "id": "celta-vigo",
@@ -7112,26 +5956,26 @@
    },
    "h2hPlayed": 4,
    "pick": "H",
-   "margin": 21.7,
+   "margin": 22.7,
    "xg": [
-    2.45,
-    1.25
+    2.35,
+    1.2
    ],
-   "goals": 3.7,
+   "goals": 3.55,
    "over": true,
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 13.5,
+    "margin": 15.25,
     "pts": [
-     13.5,
+     15.25,
      0
     ],
     "br": [
      {
-      "form": 4,
+      "form": 5,
       "venueForm": 4,
-      "position": 13,
+      "position": 14.5,
       "h2h": 3,
       "home": 3
      },
@@ -7145,9 +5989,9 @@
    },
    "banker": {
     "side": "H",
-    "gap": 13.5
+    "gap": 15.25
    },
-   "madeAt": "2026-12-02T07:38:25.486Z"
+   "madeAt": "2026-12-02T22:52:31.660Z"
   },
   {
    "id": "s-4agz3o1qkuyfkjk41ko99rvo4",
@@ -7219,7 +6063,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-02T07:38:25.486Z"
+   "madeAt": "2026-12-02T22:52:31.660Z"
   }
  ],
  "review": {
@@ -10740,27 +9584,27 @@
   ]
  },
  "overall": {
-  "n": 306,
-  "correct": 153,
-  "ouN": 306,
-  "ouCorrect": 172,
-  "pct": 50,
-  "ouPct": 56.2
+  "n": 322,
+  "correct": 164,
+  "ouN": 322,
+  "ouCorrect": 183,
+  "pct": 50.9,
+  "ouPct": 56.8
  },
  "overallTuned": {
-  "n": 306,
-  "correct": 157,
-  "ouN": 306,
-  "ouCorrect": 172,
-  "pct": 51.3,
-  "ouPct": 56.2
+  "n": 322,
+  "correct": 167,
+  "ouN": 322,
+  "ouCorrect": 183,
+  "pct": 51.9,
+  "ouPct": 56.8
  },
  "overallBankers": {
-  "n": 71,
-  "correct": 54,
-  "ouN": 71,
-  "ouCorrect": 36,
-  "pct": 76.1,
+  "n": 73,
+  "correct": 56,
+  "ouN": 73,
+  "ouCorrect": 37,
+  "pct": 76.7,
   "ouPct": 50.7
  }
 }

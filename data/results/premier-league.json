@@ -789,5 +789,13 @@
 {"id":"s-4ziiy3aasjo4n1tb3ebo2qmfo","ko":"2026-11-29T14:05:00Z","h":"fulham","hn":"Fulham","a":"afc-bournemouth","an":"Bournemouth","hs":1,"as":2},
 {"id":"s-517yiaqo5ate11vb50dzqjxg4","ko":"2026-11-29T14:05:00Z","h":"sunderland","hn":"Sunderland","a":"tottenham-hotspur","an":"Tottenham Hotspur","hs":0,"as":2},
 {"id":"s-4y511icl4rh1gdodgh8yfyuj8","ko":"2026-11-29T16:30:00Z","h":"arsenal","hn":"Arsenal","a":"manchester-city","an":"Manchester City","hs":2,"as":2},
-{"id":"s-52xqxvu7y7hc67mvhinj4cums","ko":"2026-12-01T20:00:00Z","h":"coventry-city","hn":"Coventry City","a":"ipswich-town","an":"Ipswich Town","hs":2,"as":0}
+{"id":"s-52xqxvu7y7hc67mvhinj4cums","ko":"2026-12-01T20:00:00Z","h":"coventry-city","hn":"Coventry City","a":"ipswich-town","an":"Ipswich Town","hs":2,"as":0},
+{"id":"s-52lc0z39gxa6uopeg4xcflwd0","ko":"2026-12-02T19:30:00Z","h":"chelsea","hn":"Chelsea","a":"crystal-palace","an":"Crystal Palace","hs":2,"as":1},
+{"id":"s-53a27wjesgizejpszo91w3fo4","ko":"2026-12-02T19:30:00Z","h":"hull-city","hn":"Hull City","a":"nottingham-forest","an":"Nottingham Forest","hs":1,"as":1},
+{"id":"s-53mk1jiw224x1ku63z2bp06j8","ko":"2026-12-02T19:30:00Z","h":"liverpool","hn":"Liverpool","a":"sunderland","an":"Sunderland","hs":2,"as":1},
+{"id":"s-53z04m6lha8l3b3g8jf19xes4","ko":"2026-12-02T19:30:00Z","h":"manchester-city","hn":"Manchester City","a":"leeds-united","an":"Leeds United","hs":2,"as":0},
+{"id":"s-51k68t843d19lpl1nszm2fs44","ko":"2026-12-02T20:15:00Z","h":"afc-bournemouth","hn":"Bournemouth","a":"brighton-and-hove-albion","an":"Brighton & Hove Albion","hs":0,"as":0},
+{"id":"s-51wjt0puoi72ifaitud1stslw","ko":"2026-12-02T20:15:00Z","h":"aston-villa","hn":"Aston Villa","a":"everton","an":"Everton","hs":2,"as":1},
+{"id":"s-528zl2icfwoc7korh1rbw9d04","ko":"2026-12-02T20:15:00Z","h":"brentford","hn":"Brentford","a":"arsenal","an":"Arsenal","hs":1,"as":1},
+{"id":"s-54bt4z6uy616ht0uuwwsierro","ko":"2026-12-02T20:15:00Z","h":"newcastle-united","hn":"Newcastle United","a":"manchester-united","an":"Manchester United","hs":2,"as":1}
 ]
