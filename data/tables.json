@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "generatedAt": "2026-12-03T07:38:34.742Z",
+ "generatedAt": "2026-12-03T22:52:25.114Z",
  "tables": {
   "premier-league": [
    {
@@ -109,6 +109,21 @@
     "name": "Leeds United"
    },
    {
+    "team": "tottenham-hotspur",
+    "P": 13,
+    "W": 5,
+    "D": 4,
+    "L": 4,
+    "GF": 15,
+    "GA": 12,
+    "GD": 3,
+    "Pts": 19,
+    "pos": 8,
+    "divisionSize": 20,
+    "div": 1,
+    "name": "Tottenham Hotspur"
+   },
+   {
     "team": "chelsea",
     "P": 13,
     "W": 6,
@@ -118,7 +133,7 @@
     "GA": 24,
     "GD": 0,
     "Pts": 19,
-    "pos": 8,
+    "pos": 9,
     "divisionSize": 20,
     "div": 1,
     "name": "Chelsea"
@@ -133,7 +148,7 @@
     "GA": 19,
     "GD": -1,
     "Pts": 19,
-    "pos": 9,
+    "pos": 10,
     "divisionSize": 20,
     "div": 1,
     "name": "Newcastle United"
@@ -148,25 +163,10 @@
     "GA": 14,
     "GD": 3,
     "Pts": 18,
-    "pos": 10,
-    "divisionSize": 20,
-    "div": 1,
-    "name": "Hull City"
-   },
-   {
-    "team": "tottenham-hotspur",
-    "P": 12,
-    "W": 5,
-    "D": 3,
-    "L": 4,
-    "GF": 14,
-    "GA": 11,
-    "GD": 3,
-    "Pts": 18,
     "pos": 11,
     "divisionSize": 20,
     "div": 1,
-    "name": "Tottenham Hotspur"
+    "name": "Hull City"
    },
    {
     "team": "aston-villa",
@@ -229,6 +229,21 @@
     "name": "Nottingham Forest"
    },
    {
+    "team": "fulham",
+    "P": 13,
+    "W": 2,
+    "D": 6,
+    "L": 5,
+    "GF": 13,
+    "GA": 16,
+    "GD": -3,
+    "Pts": 12,
+    "pos": 16,
+    "divisionSize": 20,
+    "div": 1,
+    "name": "Fulham"
+   },
+   {
     "team": "ipswich-town",
     "P": 13,
     "W": 3,
@@ -238,25 +253,10 @@
     "GA": 26,
     "GD": -9,
     "Pts": 12,
-    "pos": 16,
-    "divisionSize": 20,
-    "div": 1,
-    "name": "Ipswich Town"
-   },
-   {
-    "team": "fulham",
-    "P": 12,
-    "W": 2,
-    "D": 5,
-    "L": 5,
-    "GF": 12,
-    "GA": 15,
-    "GD": -3,
-    "Pts": 11,
     "pos": 17,
     "divisionSize": 20,
     "div": 1,
-    "name": "Fulham"
+    "name": "Ipswich Town"
    },
    {
     "team": "sunderland",

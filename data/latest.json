@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T07:38:34.743Z",
+ "generatedAt": "2026-12-03T22:52:25.115Z",
  "today": "2026-12-03",
  "window": [
   "2026-12-03",
@@ -114,78 +114,6 @@
  },
  "upcoming": [
   {
-   "id": "s-54o6696j9950up6ebiks6ip78",
-   "lg": "premier-league",
-   "ko": "2026-12-03T20:00:00Z",
-   "day": "2026-12-03",
-   "home": {
-    "id": "tottenham-hotspur",
-    "name": "Tottenham Hotspur",
-    "pts": 14.3,
-    "br": {
-     "form": 6.5,
-     "venueForm": 5.5,
-     "position": 2.3,
-     "h2h": 0
-    },
-    "form": "DDLDWWWLWW",
-    "venue": "LDDWLDLWWW",
-    "pos": 11,
-    "gf": 1.4,
-    "ga": 0.6
-   },
-   "away": {
-    "id": "fulham",
-    "name": "Fulham",
-    "pts": 11,
-    "br": {
-     "form": 4.5,
-     "venueForm": 3.5,
-     "position": 0,
-     "h2h": 3
-    },
-    "form": "LDDLWWDDDL",
-    "venue": "LDLDLDLWDD",
-    "pos": 17,
-    "gf": 1,
-    "ga": 1.1
-   },
-   "h2hPlayed": 4,
-   "pick": "H",
-   "margin": 3.3,
-   "xg": [
-    1.25,
-    0.8
-   ],
-   "goals": 2.05,
-   "over": false,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 7.75,
-    "pts": [
-     8.75,
-     1
-    ],
-    "br": [
-     {
-      "form": 4,
-      "venueForm": 3,
-      "position": 3.5,
-      "h2h": 0,
-      "home": 3
-     },
-     {
-      "form": 1,
-      "venueForm": 1,
-      "position": 0,
-      "h2h": 3
-     }
-    ]
-   },
-   "madeAt": "2026-12-03T07:38:34.723Z"
-  },
-  {
    "id": "s-3aabjwac2w874lpbz3b4ka3v8",
    "lg": "scottish-championship",
    "ko": "2026-12-04T19:30:00Z",
@@ -255,7 +183,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.723Z"
+   "madeAt": "2026-12-03T22:52:25.078Z"
   },
   {
    "id": "s-5xaassgqs3zdxksnpgf6ylxck",
@@ -327,7 +255,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.723Z"
+   "madeAt": "2026-12-03T22:52:25.078Z"
   },
   {
    "id": "s-33pdnqwocmrldr4gt5s8i7hg4",
@@ -399,7 +327,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.724Z"
+   "madeAt": "2026-12-03T22:52:25.079Z"
   },
   {
    "id": "s-7y4bgjo0wdehhxl7gcf1qrvh0",
@@ -471,7 +399,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.724Z"
+   "madeAt": "2026-12-03T22:52:25.079Z"
   },
   {
    "id": "s-925f1gh5td36kaxqkxbraeec4",
@@ -543,7 +471,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.723Z"
+   "madeAt": "2026-12-03T22:52:25.079Z"
   },
   {
    "id": "s-2fbr0zet60ejrjj1i92i6s844",
@@ -615,7 +543,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.724Z"
+   "madeAt": "2026-12-03T22:52:25.080Z"
   },
   {
    "id": "s-88b0djej9uejr5eq9nlwoo1lg",
@@ -687,7 +615,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.724Z"
+   "madeAt": "2026-12-03T22:52:25.080Z"
   },
   {
    "id": "s-4cd36k3ax9jwa3xa9tx6fpjis",
@@ -763,7 +691,7 @@
     "side": "H",
     "gap": 10
    },
-   "madeAt": "2026-12-03T07:38:34.725Z"
+   "madeAt": "2026-12-03T22:52:25.081Z"
   },
   {
    "id": "s-2crm6i1lg5krzwigzxl0t6zh0",
@@ -835,7 +763,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.725Z"
+   "madeAt": "2026-12-03T22:52:25.082Z"
   },
   {
    "id": "s-2d3367qpmvrystk19gc1bahhw",
@@ -907,7 +835,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.725Z"
+   "madeAt": "2026-12-03T22:52:25.082Z"
   },
   {
    "id": "s-2ecvkn15bnodn5321w6zbbbis",
@@ -983,7 +911,7 @@
     "side": "H",
     "gap": 10
    },
-   "madeAt": "2026-12-03T07:38:34.725Z"
+   "madeAt": "2026-12-03T22:52:25.082Z"
   },
   {
    "id": "s-2fys7fvnqc9mx2rbtoofpz190",
@@ -1055,7 +983,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.725Z"
+   "madeAt": "2026-12-03T22:52:25.082Z"
   },
   {
    "id": "s-5624cul5b9zx5jb207e8ea51w",
@@ -1074,7 +1002,7 @@
     },
     "form": "DLWWLWLLLW",
     "venue": "LLWWDWLWLW",
-    "pos": 8,
+    "pos": 9,
     "gf": 1.6,
     "ga": 1.7
    },
@@ -1127,7 +1055,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.725Z"
+   "madeAt": "2026-12-03T22:52:25.081Z"
   },
   {
    "id": "s-93g6uray48kaxzds635519nv8",
@@ -1199,7 +1127,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.726Z"
+   "madeAt": "2026-12-03T22:52:25.083Z"
   },
   {
    "id": "s-8a8vsrlr6d5gym2m98r1rzrpw",
@@ -1271,7 +1199,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.726Z"
+   "madeAt": "2026-12-03T22:52:25.083Z"
   },
   {
    "id": "s-809aeswxyryzmvxuslfeysf84",
@@ -1343,7 +1271,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.726Z"
+   "madeAt": "2026-12-03T22:52:25.083Z"
   },
   {
    "id": "s-5xl5cz0h5xjr3623wux6acr2s",
@@ -1419,7 +1347,7 @@
     "side": "H",
     "gap": 8.25
    },
-   "madeAt": "2026-12-03T07:38:34.726Z"
+   "madeAt": "2026-12-03T22:52:25.083Z"
   },
   {
    "id": "s-5xvu1fd88zc2fy0tvkccevndg",
@@ -1495,7 +1423,7 @@
     "side": "H",
     "gap": 9.25
    },
-   "madeAt": "2026-12-03T07:38:34.726Z"
+   "madeAt": "2026-12-03T22:52:25.083Z"
   },
   {
    "id": "s-5y6g0vi6u5g6n1qmyjevcca38",
@@ -1567,7 +1495,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.726Z"
+   "madeAt": "2026-12-03T22:52:25.083Z"
   },
   {
    "id": "s-5ysj2vbxdi0aycqls8bg9zd3o",
@@ -1639,7 +1567,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.726Z"
+   "madeAt": "2026-12-03T22:52:25.083Z"
   },
   {
    "id": "s-5z3bhcluq1y33jcd0y9q2drf8",
@@ -1711,7 +1639,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.726Z"
+   "madeAt": "2026-12-03T22:52:25.084Z"
   },
   {
    "id": "s-1gcyeki0gnekrkw5lw0emb6z8",
@@ -1783,7 +1711,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.727Z"
+   "madeAt": "2026-12-03T22:52:25.085Z"
   },
   {
    "id": "s-1gdg34knsb6zlretf6nzor504",
@@ -1855,7 +1783,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.727Z"
+   "madeAt": "2026-12-03T22:52:25.085Z"
   },
   {
    "id": "s-1goed4l2rn971d49qx348ca38",
@@ -1927,7 +1855,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.727Z"
+   "madeAt": "2026-12-03T22:52:25.085Z"
   },
   {
    "id": "s-1gzq7fvj98awaonbrfmg5lfdg",
@@ -2003,7 +1931,7 @@
     "side": "H",
     "gap": 8.75
    },
-   "madeAt": "2026-12-03T07:38:34.727Z"
+   "madeAt": "2026-12-03T22:52:25.085Z"
   },
   {
    "id": "s-1hazbbj0backpfq9ty4xkmwic",
@@ -2075,7 +2003,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.727Z"
+   "madeAt": "2026-12-03T22:52:25.085Z"
   },
   {
    "id": "s-1hmb9mez9r8b64ugxiftgm1p0",
@@ -2151,7 +2079,7 @@
     "side": "H",
     "gap": 10.75
    },
-   "madeAt": "2026-12-03T07:38:34.728Z"
+   "madeAt": "2026-12-03T22:52:25.086Z"
   },
   {
    "id": "s-1hxpccwyjsoxx90ab1df4991w",
@@ -2227,7 +2155,7 @@
     "side": "H",
     "gap": 9
    },
-   "madeAt": "2026-12-03T07:38:34.728Z"
+   "madeAt": "2026-12-03T22:52:25.086Z"
   },
   {
    "id": "s-1i9spz33p3p13b9i20hnzp8gk",
@@ -2299,7 +2227,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.728Z"
+   "madeAt": "2026-12-03T22:52:25.086Z"
   },
   {
    "id": "s-1ilaxmhob63obn63vfb6wack4",
@@ -2371,7 +2299,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.728Z"
+   "madeAt": "2026-12-03T22:52:25.086Z"
   },
   {
    "id": "s-1iwmg56cnz4tyzlrc0fr0ygwk",
@@ -2443,7 +2371,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.728Z"
+   "madeAt": "2026-12-03T22:52:25.086Z"
   },
   {
    "id": "s-1j7xecuwjq7l195bherqaos2c",
@@ -2515,7 +2443,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.728Z"
+   "madeAt": "2026-12-03T22:52:25.086Z"
   },
   {
    "id": "s-1jj7m37f4uzce0uzfejpomfx0",
@@ -2587,7 +2515,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.728Z"
+   "madeAt": "2026-12-03T22:52:25.086Z"
   },
   {
    "id": "s-1juzjpuwuj9w3zwgbzccl7k0k",
@@ -2663,7 +2591,7 @@
     "side": "H",
     "gap": 8.5
    },
-   "madeAt": "2026-12-03T07:38:34.728Z"
+   "madeAt": "2026-12-03T22:52:25.086Z"
   },
   {
    "id": "s-1zov085980rq9jvuhhc5pgn4k",
@@ -2735,7 +2663,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.727Z"
+   "madeAt": "2026-12-03T22:52:25.084Z"
   },
   {
    "id": "s-2dpxpxwl98hmwy46val56nuvo",
@@ -2807,7 +2735,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.726Z"
+   "madeAt": "2026-12-03T22:52:25.084Z"
   },
   {
    "id": "s-2e1e9xbjky9mk5c8ycqwfy0ic",
@@ -2879,7 +2807,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.726Z"
+   "madeAt": "2026-12-03T22:52:25.084Z"
   },
   {
    "id": "s-2eoid4g9ziqx2fubodklnejo4",
@@ -2951,7 +2879,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.726Z"
+   "madeAt": "2026-12-03T22:52:25.084Z"
   },
   {
    "id": "s-2f07hehl4rcpdsmsw2ckmxjbo",
@@ -3023,7 +2951,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.727Z"
+   "madeAt": "2026-12-03T22:52:25.084Z"
   },
   {
    "id": "s-2fn9gmv4tow3h4rq53oi516vo",
@@ -3095,7 +3023,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.727Z"
+   "madeAt": "2026-12-03T22:52:25.084Z"
   },
   {
    "id": "s-2fw43yqncb5zbi6fgn9fh4ftg",
@@ -3167,7 +3095,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.727Z"
+   "madeAt": "2026-12-03T22:52:25.085Z"
   },
   {
    "id": "s-2gadcsq61bl0u7zwgtbbtq238",
@@ -3239,7 +3167,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.727Z"
+   "madeAt": "2026-12-03T22:52:25.084Z"
   },
   {
    "id": "s-2j6bu6rn2mchcaots8s3gmj2s",
@@ -3311,7 +3239,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.728Z"
+   "madeAt": "2026-12-03T22:52:25.086Z"
   },
   {
    "id": "s-2jir62p8iudt40tsf0u7x9ct0",
@@ -3387,7 +3315,7 @@
     "side": "H",
     "gap": 8.25
    },
-   "madeAt": "2026-12-03T07:38:34.728Z"
+   "madeAt": "2026-12-03T22:52:25.086Z"
   },
   {
    "id": "s-2jv58wlm028pnzzuv2jd73b4k",
@@ -3459,7 +3387,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.728Z"
+   "madeAt": "2026-12-03T22:52:25.087Z"
   },
   {
    "id": "s-2kjyrhz5e4iid6mhy2tpl8rh0",
@@ -3531,7 +3459,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.728Z"
+   "madeAt": "2026-12-03T22:52:25.087Z"
   },
   {
    "id": "s-340ptt3grb0641fc2x7lzlxxw",
@@ -3603,7 +3531,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.729Z"
+   "madeAt": "2026-12-03T22:52:25.088Z"
   },
   {
    "id": "s-34bw7nma7720ussp884fw5bmc",
@@ -3675,7 +3603,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.729Z"
+   "madeAt": "2026-12-03T22:52:25.088Z"
   },
   {
    "id": "s-34n3yd5pr6fcz9z6mf58aioes",
@@ -3747,7 +3675,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.729Z"
+   "madeAt": "2026-12-03T22:52:25.088Z"
   },
   {
    "id": "s-34ybydh3p9xtw4t2by76wi2ok",
@@ -3819,7 +3747,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.729Z"
+   "madeAt": "2026-12-03T22:52:25.088Z"
   },
   {
    "id": "s-39zgci6n5183v4tt1a5fiuy38",
@@ -3891,7 +3819,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.728Z"
+   "madeAt": "2026-12-03T22:52:25.087Z"
   },
   {
    "id": "s-3alc3d9ib5zm1aybu3ywy1fdg",
@@ -3963,7 +3891,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.728Z"
+   "madeAt": "2026-12-03T22:52:25.087Z"
   },
   {
    "id": "s-3aw7mhu646z5qhirphvyzhyxg",
@@ -4035,7 +3963,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.728Z"
+   "madeAt": "2026-12-03T22:52:25.087Z"
   },
   {
    "id": "s-3b76y9fggm1re6z8c70juwaac",
@@ -4107,7 +4035,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.728Z"
+   "madeAt": "2026-12-03T22:52:25.087Z"
   },
   {
    "id": "s-3h2pdcknd6pfd4iv0d82fk3kk",
@@ -4179,7 +4107,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.728Z"
+   "madeAt": "2026-12-03T22:52:25.087Z"
   },
   {
    "id": "s-3hfh7c7bghhoxi7qvbtczyfis",
@@ -4251,7 +4179,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.729Z"
+   "madeAt": "2026-12-03T22:52:25.087Z"
   },
   {
    "id": "s-3hs95ruykojkjh3can6h1a0ic",
@@ -4323,7 +4251,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.729Z"
+   "madeAt": "2026-12-03T22:52:25.087Z"
   },
   {
    "id": "s-3i54fvfzremgarl69fi809ij8",
@@ -4395,7 +4323,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.729Z"
+   "madeAt": "2026-12-03T22:52:25.087Z"
   },
   {
    "id": "s-3ii2fppar75fddbl7i8wt2uxg",
@@ -4471,7 +4399,7 @@
     "side": "H",
     "gap": 10.5
    },
-   "madeAt": "2026-12-03T07:38:34.729Z"
+   "madeAt": "2026-12-03T22:52:25.087Z"
   },
   {
    "id": "s-550j9jxj63vkn3k11wf338gt0",
@@ -4506,7 +4434,7 @@
     },
     "form": "DLDLDDLWWD",
     "venue": "LDLWWDLLLW",
-    "pos": 10,
+    "pos": 11,
     "gf": 1.4,
     "ga": 1.4
    },
@@ -4543,7 +4471,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.726Z"
+   "madeAt": "2026-12-03T22:52:25.084Z"
   },
   {
    "id": "s-55daddblcrppejid4vu4aoaok",
@@ -4615,7 +4543,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.726Z"
+   "madeAt": "2026-12-03T22:52:25.084Z"
   },
   {
    "id": "s-56qzrrgzz1b8tzdpgvac7ehas",
@@ -4650,7 +4578,7 @@
     },
     "form": "WLWLDDLLDL",
     "venue": "WDDLWLLDLL",
-    "pos": 16,
+    "pos": 17,
     "gf": 1.3,
     "ga": 1.8
    },
@@ -4691,7 +4619,7 @@
     "side": "H",
     "gap": 8
    },
-   "madeAt": "2026-12-03T07:38:34.726Z"
+   "madeAt": "2026-12-03T22:52:25.084Z"
   },
   {
    "id": "s-573b0ixr5iimdkxglz3jrkmj8",
@@ -4763,7 +4691,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.726Z"
+   "madeAt": "2026-12-03T22:52:25.084Z"
   },
   {
    "id": "s-92h3x4p86y3rmjacfzogqp6ac",
@@ -4835,7 +4763,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.727Z"
+   "madeAt": "2026-12-03T22:52:25.085Z"
   },
   {
    "id": "s-943moujx31bcwf5nz5y23zfv8",
@@ -4907,7 +4835,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.727Z"
+   "madeAt": "2026-12-03T22:52:25.085Z"
   },
   {
    "id": "s-94f7r1oanp7y1ufy85x5cnh1w",
@@ -4979,7 +4907,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.727Z"
+   "madeAt": "2026-12-03T22:52:25.085Z"
   },
   {
    "id": "s-952kk0sl2wbotg8q0bikmtul0",
@@ -5051,7 +4979,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.727Z"
+   "madeAt": "2026-12-03T22:52:25.085Z"
   },
   {
    "id": "s-95ea1ffyv6mi5nom8uc297uac",
@@ -5123,7 +5051,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.727Z"
+   "madeAt": "2026-12-03T22:52:25.085Z"
   },
   {
    "id": "s-95q184rbs5dwd6disdp4bwzdg",
@@ -5195,7 +5123,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.727Z"
+   "madeAt": "2026-12-03T22:52:25.085Z"
   },
   {
    "id": "s-8akbdss3jwwkjlg8ihfe1i8t0",
@@ -5267,7 +5195,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.729Z"
+   "madeAt": "2026-12-03T22:52:25.088Z"
   },
   {
    "id": "s-4bexswxta0yd7ni212hds6044",
@@ -5339,7 +5267,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.729Z"
+   "madeAt": "2026-12-03T22:52:25.088Z"
   },
   {
    "id": "s-7yqe6eq5a5knpkp6hi7eypyqc",
@@ -5411,7 +5339,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.729Z"
+   "madeAt": "2026-12-03T22:52:25.088Z"
   },
   {
    "id": "s-2kwc8g46am0gpj71ysfjpme50",
@@ -5483,7 +5411,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.729Z"
+   "madeAt": "2026-12-03T22:52:25.088Z"
   },
   {
    "id": "s-57s32jq6prz7t3jxzaketqfis",
@@ -5555,7 +5483,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.729Z"
+   "madeAt": "2026-12-03T22:52:25.088Z"
   },
   {
    "id": "s-5yhqj2vk3prf862lb83k8ox78",
@@ -5627,7 +5555,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.729Z"
+   "madeAt": "2026-12-03T22:52:25.089Z"
   },
   {
    "id": "s-8b7fzcxho9jrxln5drpsi0aac",
@@ -5699,7 +5627,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.729Z"
+   "madeAt": "2026-12-03T22:52:25.089Z"
   },
   {
    "id": "s-4c1p070daz1gvt4pp76tuo5xw",
@@ -5771,7 +5699,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.729Z"
+   "madeAt": "2026-12-03T22:52:25.089Z"
   },
   {
    "id": "s-80kg75jp2euysptw1uh3vf5sk",
@@ -5843,7 +5771,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.729Z"
+   "madeAt": "2026-12-03T22:52:25.089Z"
   },
   {
    "id": "s-55pp8b8cyxpiy72sczz29b384",
@@ -5915,7 +5843,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.729Z"
+   "madeAt": "2026-12-03T22:52:25.089Z"
   },
   {
    "id": "s-899teboe6godfwrf7hshk1tzo",
@@ -5991,7 +5919,7 @@
     "side": "H",
     "gap": 15.25
    },
-   "madeAt": "2026-12-03T07:38:34.729Z"
+   "madeAt": "2026-12-03T22:52:25.089Z"
   },
   {
    "id": "s-4agz3o1qkuyfkjk41ko99rvo4",
@@ -6063,7 +5991,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.729Z"
+   "madeAt": "2026-12-03T22:52:25.089Z"
   },
   {
    "id": "s-7z1bzzp0jbt9db7dbctqjabys",
@@ -6135,7 +6063,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.729Z"
+   "madeAt": "2026-12-03T22:52:25.089Z"
   },
   {
    "id": "s-2deiq5np3kkn6lj1p11m6ritw",
@@ -6207,7 +6135,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.730Z"
+   "madeAt": "2026-12-03T22:52:25.090Z"
   },
   {
    "id": "s-89xbfsdapl3wbbjlorhaxhzbo",
@@ -6279,7 +6207,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.730Z"
+   "madeAt": "2026-12-03T22:52:25.090Z"
   },
   {
    "id": "s-56eihtaseixzywyqswi67r95g",
@@ -6289,11 +6217,11 @@
    "home": {
     "id": "everton",
     "name": "Everton",
-    "pts": 15,
+    "pts": 14.7,
     "br": {
      "form": 4.5,
      "venueForm": 5.5,
-     "position": 2,
+     "position": 1.7,
      "h2h": 3
     },
     "form": "DWDLLWWLDL",
@@ -6305,53 +6233,53 @@
    "away": {
     "id": "fulham",
     "name": "Fulham",
-    "pts": 8,
+    "pts": 9,
     "br": {
-     "form": 4.5,
-     "venueForm": 3.5,
+     "form": 5,
+     "venueForm": 4,
      "position": 0,
      "h2h": 0
     },
-    "form": "LDDLWWDDDL",
-    "venue": "LDLDLDLWDD",
-    "pos": 17,
-    "gf": 1,
-    "ga": 1.1
+    "form": "DDLWWDDDLD",
+    "venue": "DLDLDLWDDD",
+    "pos": 16,
+    "gf": 0.9,
+    "ga": 0.9
    },
    "h2hPlayed": 3,
    "pick": "H",
-   "margin": 7,
+   "margin": 5.7,
    "xg": [
-    1,
-    1.2
+    0.9,
+    1.15
    ],
-   "goals": 2.2,
+   "goals": 2.05,
    "over": false,
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 5.5,
+    "margin": 6.25,
     "pts": [
-     6.5,
-     1
+     6.25,
+     0
     ],
     "br": [
      {
       "form": 2,
       "venueForm": 2,
-      "position": 3,
+      "position": 2.5,
       "h2h": 3,
       "home": 3
      },
      {
-      "form": 1,
+      "form": 0,
       "venueForm": 1,
       "position": 0,
       "h2h": 0
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.730Z"
+   "madeAt": "2026-12-03T22:52:25.090Z"
   },
   {
    "id": "s-57fn4z2q2jhbwena9qk8fg3ro",
@@ -6370,7 +6298,7 @@
     },
     "form": "LWLLWLDDWW",
     "venue": "LWWDDWLLDW",
-    "pos": 9,
+    "pos": 10,
     "gf": 1.2,
     "ga": 1.5
    },
@@ -6423,7 +6351,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.730Z"
+   "madeAt": "2026-12-03T22:52:25.090Z"
   },
   {
    "id": "s-7znaif5zqkr67myr0p37t3o5w",
@@ -6499,7 +6427,7 @@
     "side": "H",
     "gap": 9.25
    },
-   "madeAt": "2026-12-03T07:38:34.730Z"
+   "madeAt": "2026-12-03T22:52:25.090Z"
   },
   {
    "id": "s-5zeq258quuthcfn4a5cmqaal0",
@@ -6571,7 +6499,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.730Z"
+   "madeAt": "2026-12-03T22:52:25.090Z"
   },
   {
    "id": "s-88mmeto6ws7bv6ys2ok9ccxsk",
@@ -6643,7 +6571,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.730Z"
+   "madeAt": "2026-12-03T22:52:25.090Z"
   },
   {
    "id": "s-4a5njwzco4huayr2va0r1r6dw",
@@ -6715,7 +6643,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.730Z"
+   "madeAt": "2026-12-03T22:52:25.090Z"
   },
   {
    "id": "s-4bqevhozv0ewwzhgkyn56m9zo",
@@ -6787,7 +6715,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.730Z"
+   "madeAt": "2026-12-03T22:52:25.091Z"
   },
   {
    "id": "s-584lckogb2y11cgn9r6svik9g",
@@ -6797,27 +6725,27 @@
    "home": {
     "id": "tottenham-hotspur",
     "name": "Tottenham Hotspur",
-    "pts": 12,
+    "pts": 12.5,
     "br": {
      "form": 6.5,
-     "venueForm": 5.5,
+     "venueForm": 6,
      "position": 0,
      "h2h": 0
     },
-    "form": "DDLDWWWLWW",
-    "venue": "LDDWLDLWWW",
-    "pos": 11,
-    "gf": 1.4,
-    "ga": 0.6
+    "form": "DLDWWWLWWD",
+    "venue": "DDWLDLWWWD",
+    "pos": 8,
+    "gf": 1.5,
+    "ga": 0.7
    },
    "away": {
     "id": "arsenal",
     "name": "Arsenal",
-    "pts": 21.5,
+    "pts": 21.2,
     "br": {
      "form": 7.5,
      "venueForm": 7,
-     "position": 4,
+     "position": 3.7,
      "h2h": 3
     },
     "form": "WLWWWWWDDD",
@@ -6828,24 +6756,24 @@
    },
    "h2hPlayed": 3,
    "pick": "A",
-   "margin": 9.5,
+   "margin": 8.7,
    "xg": [
-    1.15,
-    1
+    1.2,
+    1.05
    ],
-   "goals": 2.15,
+   "goals": 2.25,
    "over": false,
    "thin": false,
    "tuned": {
     "pick": "H",
-    "margin": 2,
+    "margin": 1.25,
     "pts": [
-     7,
-     5
+     6,
+     4.75
     ],
     "br": [
      {
-      "form": 4,
+      "form": 3,
       "venueForm": 3,
       "position": 0,
       "h2h": 0,
@@ -6854,12 +6782,12 @@
      {
       "form": 2,
       "venueForm": 2,
-      "position": 6,
+      "position": 5.5,
       "h2h": 3
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.730Z"
+   "madeAt": "2026-12-03T22:52:25.091Z"
   },
   {
    "id": "s-5zpd5otokidqp851vucn2vndg",
@@ -6931,7 +6859,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.730Z"
+   "madeAt": "2026-12-03T22:52:25.091Z"
   },
   {
    "id": "s-7zcci6l0zzbkirre5zful9ct0",
@@ -7003,7 +6931,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.730Z"
+   "madeAt": "2026-12-03T22:52:25.091Z"
   },
   {
    "id": "s-89ldb64cyvajqwqekq1s60pas",
@@ -7075,7 +7003,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.730Z"
+   "madeAt": "2026-12-03T22:52:25.091Z"
   },
   {
    "id": "s-4as96isjoxfu40nal8xissw7o",
@@ -7147,7 +7075,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.730Z"
+   "madeAt": "2026-12-03T22:52:25.091Z"
   },
   {
    "id": "s-7zybf5vl8yomk7txslcpj14wk",
@@ -7223,7 +7151,7 @@
     "side": "H",
     "gap": 11.5
    },
-   "madeAt": "2026-12-03T07:38:34.730Z"
+   "madeAt": "2026-12-03T22:52:25.091Z"
   },
   {
    "id": "s-88y96g5j79u39pdy72if6jc44",
@@ -7295,7 +7223,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.730Z"
+   "madeAt": "2026-12-03T22:52:25.091Z"
   },
   {
    "id": "s-4b3ky5fdl3bfzpfz6g0c7c74k",
@@ -7367,7 +7295,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-03T07:38:34.730Z"
+   "madeAt": "2026-12-03T22:52:25.091Z"
   }
  ],
  "review": {
@@ -11076,20 +11004,20 @@
   ]
  },
  "overall": {
-  "n": 322,
+  "n": 323,
   "correct": 164,
-  "ouN": 322,
-  "ouCorrect": 183,
-  "pct": 50.9,
-  "ouPct": 56.8
+  "ouN": 323,
+  "ouCorrect": 184,
+  "pct": 50.8,
+  "ouPct": 57
  },
  "overallTuned": {
-  "n": 322,
+  "n": 323,
   "correct": 167,
-  "ouN": 322,
-  "ouCorrect": 183,
-  "pct": 51.9,
-  "ouPct": 56.8
+  "ouN": 323,
+  "ouCorrect": 184,
+  "pct": 51.7,
+  "ouPct": 57
  },
  "overallBankers": {
   "n": 73,
