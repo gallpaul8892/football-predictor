@@ -805,5 +805,8 @@
 {"id":"s-56qzrrgzz1b8tzdpgvac7ehas","ko":"2026-12-05T15:00:00Z","h":"leeds-united","hn":"Leeds United","a":"ipswich-town","an":"Ipswich Town","hs":2,"as":1},
 {"id":"s-573b0ixr5iimdkxglz3jrkmj8","ko":"2026-12-05T16:35:00Z","h":"manchester-united","hn":"Manchester United","a":"coventry-city","an":"Coventry City","hs":3,"as":1},
 {"id":"s-57s32jq6prz7t3jxzaketqfis","ko":"2026-12-05T17:30:00Z","h":"nottingham-forest","hn":"Nottingham Forest","a":"brighton-and-hove-albion","an":"Brighton & Hove Albion","hs":0,"as":0},
-{"id":"s-55pp8b8cyxpiy72sczz29b384","ko":"2026-12-05T20:00:00Z","h":"brentford","hn":"Brentford","a":"manchester-city","an":"Manchester City","hs":1,"as":1}
+{"id":"s-55pp8b8cyxpiy72sczz29b384","ko":"2026-12-05T20:00:00Z","h":"brentford","hn":"Brentford","a":"manchester-city","an":"Manchester City","hs":1,"as":1},
+{"id":"s-56eihtaseixzywyqswi67r95g","ko":"2026-12-06T14:00:00Z","h":"everton","hn":"Everton","a":"fulham","an":"Fulham","hs":2,"as":2},
+{"id":"s-57fn4z2q2jhbwena9qk8fg3ro","ko":"2026-12-06T14:00:00Z","h":"newcastle-united","hn":"Newcastle United","a":"sunderland","an":"Sunderland","hs":0,"as":1},
+{"id":"s-584lckogb2y11cgn9r6svik9g","ko":"2026-12-06T16:30:00Z","h":"tottenham-hotspur","hn":"Tottenham Hotspur","a":"arsenal","an":"Arsenal","hs":1,"as":1}
 ]

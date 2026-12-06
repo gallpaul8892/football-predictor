@@ -793,5 +793,9 @@
 {"id":"s-7y4bgjo0wdehhxl7gcf1qrvh0","ko":"2026-12-04T19:45:00Z","h":"bologna","hn":"Bologna","a":"roma","an":"Roma","hs":1,"as":0},
 {"id":"s-809aeswxyryzmvxuslfeysf84","ko":"2026-12-05T14:00:00Z","h":"monza","hn":"Monza","a":"como","an":"Como","hs":2,"as":0},
 {"id":"s-7yqe6eq5a5knpkp6hi7eypyqc","ko":"2026-12-05T17:00:00Z","h":"frosinone","hn":"Frosinone","a":"inter-milan","an":"Inter Milan","hs":4,"as":4},
-{"id":"s-80kg75jp2euysptw1uh3vf5sk","ko":"2026-12-05T19:45:00Z","h":"napoli","hn":"Napoli","a":"lecce","an":"Lecce","hs":0,"as":1}
+{"id":"s-80kg75jp2euysptw1uh3vf5sk","ko":"2026-12-05T19:45:00Z","h":"napoli","hn":"Napoli","a":"lecce","an":"Lecce","hs":0,"as":1},
+{"id":"s-7z1bzzp0jbt9db7dbctqjabys","ko":"2026-12-06T11:30:00Z","h":"genoa","hn":"Genoa","a":"torino","an":"Torino","hs":2,"as":2},
+{"id":"s-7znaif5zqkr67myr0p37t3o5w","ko":"2026-12-06T14:00:00Z","h":"lazio","hn":"Lazio","a":"atalanta","an":"Atalanta","hs":2,"as":2},
+{"id":"s-7zcci6l0zzbkirre5zful9ct0","ko":"2026-12-06T17:00:00Z","h":"juventus","hn":"Juventus","a":"udinese","an":"Udinese","hs":4,"as":0},
+{"id":"s-7zybf5vl8yomk7txslcpj14wk","ko":"2026-12-06T19:45:00Z","h":"milan","hn":"AC Milan","a":"parma","an":"Parma","hs":1,"as":0}
 ]
