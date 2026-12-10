@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "generatedAt": "2026-12-10T07:32:23.316Z",
+ "generatedAt": "2026-12-10T22:52:07.507Z",
  "tables": {
   "premier-league": [
    {
@@ -728,6 +728,21 @@
     "name": "Luton Town"
    },
    {
+    "team": "leicester-city",
+    "P": 18,
+    "W": 8,
+    "D": 5,
+    "L": 5,
+    "GF": 27,
+    "GA": 23,
+    "GD": 4,
+    "Pts": 29,
+    "pos": 5,
+    "divisionSize": 24,
+    "div": 1,
+    "name": "Leicester City"
+   },
+   {
     "team": "bradford-city",
     "P": 17,
     "W": 7,
@@ -737,22 +752,22 @@
     "GA": 13,
     "GD": 5,
     "Pts": 28,
-    "pos": 5,
+    "pos": 6,
     "divisionSize": 24,
     "div": 1,
     "name": "Bradford City"
    },
    {
     "team": "sheffield-wednesday",
-    "P": 18,
+    "P": 19,
     "W": 7,
     "D": 6,
-    "L": 5,
+    "L": 6,
     "GF": 29,
-    "GA": 21,
-    "GD": 8,
+    "GA": 23,
+    "GD": 6,
     "Pts": 27,
-    "pos": 6,
+    "pos": 7,
     "divisionSize": 24,
     "div": 1,
     "name": "Sheffield Wednesday"
@@ -767,7 +782,7 @@
     "GA": 25,
     "GD": 1,
     "Pts": 27,
-    "pos": 7,
+    "pos": 8,
     "divisionSize": 24,
     "div": 1,
     "name": "Cambridge United"
@@ -782,25 +797,10 @@
     "GA": 17,
     "GD": 10,
     "Pts": 26,
-    "pos": 8,
-    "divisionSize": 24,
-    "div": 1,
-    "name": "Leyton Orient"
-   },
-   {
-    "team": "leicester-city",
-    "P": 17,
-    "W": 7,
-    "D": 5,
-    "L": 5,
-    "GF": 25,
-    "GA": 23,
-    "GD": 2,
-    "Pts": 26,
     "pos": 9,
     "divisionSize": 24,
     "div": 1,
-    "name": "Leicester City"
+    "name": "Leyton Orient"
    },
    {
     "team": "reading",

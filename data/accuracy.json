@@ -1,14 +1,14 @@
 {
  "overall": {
-  "n": 462,
-  "correct": 225,
-  "ouN": 462,
+  "n": 463,
+  "correct": 226,
+  "ouN": 463,
   "ouCorrect": 261,
-  "pct": 48.7,
-  "ouPct": 56.5
+  "pct": 48.8,
+  "ouPct": 56.4
  },
  "actualDist": {
-  "H": 192,
+  "H": 193,
   "D": 121,
   "A": 149
  },
@@ -46,12 +46,12 @@
    "ouPct": 63.6
   },
   "league-one": {
-   "n": 41,
-   "correct": 18,
-   "ouN": 41,
+   "n": 42,
+   "correct": 19,
+   "ouN": 42,
    "ouCorrect": 21,
-   "pct": 43.9,
-   "ouPct": 51.2
+   "pct": 45.2,
+   "ouPct": 50
   },
   "spanish-la-liga": {
    "n": 33,
@@ -128,12 +128,12 @@
  },
  "byPick": {
   "H": {
-   "n": 240,
-   "correct": 130,
-   "ouN": 240,
+   "n": 241,
+   "correct": 131,
+   "ouN": 241,
    "ouCorrect": 131,
-   "pct": 54.2,
-   "ouPct": 54.6
+   "pct": 54.4,
+   "ouPct": 54.4
   },
   "D": {
    "n": 31,
@@ -186,12 +186,12 @@
    "ouPct": 64.4
   },
   "2-3": {
-   "n": 67,
-   "correct": 28,
-   "ouN": 67,
+   "n": 68,
+   "correct": 29,
+   "ouN": 68,
    "ouCorrect": 28,
-   "pct": 41.8,
-   "ouPct": 41.8
+   "pct": 42.6,
+   "ouPct": 41.2
   }
  },
  "byWeek": [
@@ -224,12 +224,12 @@
   },
   {
    "week": "2026-12-07",
-   "n": 40,
-   "correct": 19,
-   "ouN": 40,
+   "n": 41,
+   "correct": 20,
+   "ouN": 41,
    "ouCorrect": 23,
-   "pct": 47.5,
-   "ouPct": 57.5
+   "pct": 48.8,
+   "ouPct": 56.1
   }
  ],
  "byTeam": {
@@ -429,16 +429,16 @@
    "backedPct": null
   },
   "sheffield-wednesday": {
-   "n": 4,
-   "correct": 2,
-   "ouN": 4,
+   "n": 5,
+   "correct": 3,
+   "ouN": 5,
    "ouCorrect": 3,
    "name": "Sheffield Wednesday",
    "lg": "league-one",
    "backedN": 3,
    "backedCorrect": 1,
-   "pct": 50,
-   "ouPct": 75,
+   "pct": 60,
+   "ouPct": 60,
    "backedPct": 33.3
   },
   "athletic-bilbao": {
@@ -1339,17 +1339,17 @@
    "backedPct": 66.7
   },
   "leicester-city": {
-   "n": 4,
-   "correct": 1,
-   "ouN": 4,
+   "n": 5,
+   "correct": 2,
+   "ouN": 5,
    "ouCorrect": 1,
    "name": "Leicester City",
    "lg": "league-one",
-   "backedN": 3,
-   "backedCorrect": 1,
-   "pct": 25,
-   "ouPct": 25,
-   "backedPct": 33.3
+   "backedN": 4,
+   "backedCorrect": 2,
+   "pct": 40,
+   "ouPct": 20,
+   "backedPct": 50
   },
   "leyton-orient": {
    "n": 3,
@@ -3590,15 +3590,15 @@
  },
  "tuned": {
   "overall": {
-   "n": 462,
-   "correct": 234,
-   "ouN": 462,
+   "n": 463,
+   "correct": 235,
+   "ouN": 463,
    "ouCorrect": 261,
-   "pct": 50.6,
-   "ouPct": 56.5
+   "pct": 50.8,
+   "ouPct": 56.4
   },
   "actualDist": {
-   "H": 192,
+   "H": 193,
    "D": 121,
    "A": 149
   },
@@ -3636,12 +3636,12 @@
     "ouPct": 63.6
    },
    "league-one": {
-    "n": 41,
-    "correct": 17,
-    "ouN": 41,
+    "n": 42,
+    "correct": 18,
+    "ouN": 42,
     "ouCorrect": 21,
-    "pct": 41.5,
-    "ouPct": 51.2
+    "pct": 42.9,
+    "ouPct": 50
    },
    "spanish-la-liga": {
     "n": 33,
@@ -3718,12 +3718,12 @@
   },
   "byPick": {
    "H": {
-    "n": 323,
-    "correct": 163,
-    "ouN": 323,
+    "n": 324,
+    "correct": 164,
+    "ouN": 324,
     "ouCorrect": 186,
-    "pct": 50.5,
-    "ouPct": 57.6
+    "pct": 50.6,
+    "ouPct": 57.4
    },
    "A": {
     "n": 120,
@@ -3752,12 +3752,12 @@
     "ouPct": 53.7
    },
    "2-3": {
-    "n": 102,
-    "correct": 47,
-    "ouN": 102,
+    "n": 103,
+    "correct": 48,
+    "ouN": 103,
     "ouCorrect": 59,
-    "pct": 46.1,
-    "ouPct": 57.8
+    "pct": 46.6,
+    "ouPct": 57.3
    },
    "7-10": {
     "n": 111,
@@ -3814,12 +3814,12 @@
    },
    {
     "week": "2026-12-07",
-    "n": 40,
-    "correct": 19,
-    "ouN": 40,
+    "n": 41,
+    "correct": 20,
+    "ouN": 41,
     "ouCorrect": 23,
-    "pct": 47.5,
-    "ouPct": 57.5
+    "pct": 48.8,
+    "ouPct": 56.1
    }
   ],
   "byTeam": {
@@ -4019,16 +4019,16 @@
     "backedPct": null
    },
    "sheffield-wednesday": {
-    "n": 4,
-    "correct": 2,
-    "ouN": 4,
+    "n": 5,
+    "correct": 3,
+    "ouN": 5,
     "ouCorrect": 3,
     "name": "Sheffield Wednesday",
     "lg": "league-one",
     "backedN": 3,
     "backedCorrect": 1,
-    "pct": 50,
-    "ouPct": 75,
+    "pct": 60,
+    "ouPct": 60,
     "backedPct": 33.3
    },
    "athletic-bilbao": {
@@ -4929,17 +4929,17 @@
     "backedPct": 66.7
    },
    "leicester-city": {
-    "n": 4,
-    "correct": 2,
-    "ouN": 4,
+    "n": 5,
+    "correct": 3,
+    "ouN": 5,
     "ouCorrect": 1,
     "name": "Leicester City",
     "lg": "league-one",
-    "backedN": 2,
-    "backedCorrect": 1,
-    "pct": 50,
-    "ouPct": 25,
-    "backedPct": 50
+    "backedN": 3,
+    "backedCorrect": 2,
+    "pct": 60,
+    "ouPct": 20,
+    "backedPct": 66.7
    },
    "leyton-orient": {
     "n": 3,
@@ -9214,5 +9214,5 @@
    }
   }
  },
- "generatedAt": "2026-12-10T07:32:23.312Z"
+ "generatedAt": "2026-12-10T22:52:07.503Z"
 }
