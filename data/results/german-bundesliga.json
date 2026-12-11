@@ -649,5 +649,6 @@
 {"id":"s-5z3bhcluq1y33jcd0y9q2drf8","ko":"2026-12-05T14:30:00Z","h":"union-berlin","hn":"Union Berlin","a":"hamburg","an":"Hamburger SV","hs":1,"as":2},
 {"id":"s-5yhqj2vk3prf862lb83k8ox78","ko":"2026-12-05T17:30:00Z","h":"eintracht-frankfurt","hn":"Eintracht Frankfurt","a":"werder-bremen","an":"Werder Bremen","hs":2,"as":1},
 {"id":"s-5zeq258quuthcfn4a5cmqaal0","ko":"2026-12-06T14:30:00Z","h":"fc-schalke","hn":"Schalke 04","a":"borussia-dortmund","an":"Borussia Dortmund","hs":0,"as":1},
-{"id":"s-5zpd5otokidqp851vucn2vndg","ko":"2026-12-06T16:30:00Z","h":"elversberg","hn":"Elversberg","a":"vfb-stuttgart","an":"Stuttgart","hs":5,"as":2}
+{"id":"s-5zpd5otokidqp851vucn2vndg","ko":"2026-12-06T16:30:00Z","h":"elversberg","hn":"Elversberg","a":"vfb-stuttgart","an":"Stuttgart","hs":5,"as":2},
+{"id":"s-61h6r3039a9jkpjmjqsew7ml0","ko":"2026-12-11T19:30:00Z","h":"hamburg","hn":"Hamburger SV","a":"fc-schalke","an":"Schalke 04","hs":1,"as":3}
 ]
