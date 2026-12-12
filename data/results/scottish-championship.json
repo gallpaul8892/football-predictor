@@ -399,5 +399,9 @@
 {"id":"s-3alc3d9ib5zm1aybu3ywy1fdg","ko":"2026-12-05T15:00:00Z","h":"partick-thistle","hn":"Partick Thistle","a":"dunfermline-athletic","an":"Dunfermline Athletic","hs":1,"as":1},
 {"id":"s-3aw7mhu646z5qhirphvyzhyxg","ko":"2026-12-05T15:00:00Z","h":"queens-park","hn":"Queen's Park","a":"arbroath","an":"Arbroath","hs":1,"as":3},
 {"id":"s-3b76y9fggm1re6z8c70juwaac","ko":"2026-12-05T15:00:00Z","h":"stenhousemuir","hn":"Stenhousemuir","a":"ayr-united","an":"Ayr United","hs":1,"as":0},
-{"id":"s-3bi5323c8d7fyjmtu4o7up6ac","ko":"2026-12-11T19:30:00Z","h":"arbroath","hn":"Arbroath","a":"partick-thistle","an":"Partick Thistle","hs":1,"as":4}
+{"id":"s-3bi5323c8d7fyjmtu4o7up6ac","ko":"2026-12-11T19:30:00Z","h":"arbroath","hn":"Arbroath","a":"partick-thistle","an":"Partick Thistle","hs":1,"as":4},
+{"id":"s-3bt5owf1546dtozej7cfya87o","ko":"2026-12-12T15:00:00Z","h":"ayr-united","hn":"Ayr United","a":"livingston","an":"Livingston","hs":2,"as":0},
+{"id":"s-3c438pysx78kc7p6ekuzizc44","ko":"2026-12-12T15:00:00Z","h":"dunfermline-athletic","hn":"Dunfermline Athletic","a":"stenhousemuir","an":"Stenhousemuir","hs":6,"as":0},
+{"id":"s-3cf2swbunjzz6drp1c9kpt1jo","ko":"2026-12-12T15:00:00Z","h":"inverness-caledonian-thistle","hn":"Inverness CT","a":"queens-park","an":"Queen's Park","hs":3,"as":0},
+{"id":"s-3cq2v1ewtait8bbyyes0g0nbo","ko":"2026-12-12T15:00:00Z","h":"raith-rovers","hn":"Raith Rovers","a":"greenock-morton","an":"Greenock Morton","hs":2,"as":3}
 ]

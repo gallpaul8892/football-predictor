@@ -800,5 +800,8 @@
 {"id":"s-7zybf5vl8yomk7txslcpj14wk","ko":"2026-12-06T19:45:00Z","h":"milan","hn":"AC Milan","a":"parma","an":"Parma","hs":1,"as":0},
 {"id":"s-80veslkcc5wppu1kuoswehv6c","ko":"2026-12-07T17:30:00Z","h":"venezia","hn":"Venezia","a":"sassuolo","an":"Sassuolo","hs":2,"as":1},
 {"id":"s-7yfdf9v2123qtawp1nglgerdg","ko":"2026-12-07T19:45:00Z","h":"fiorentina","hn":"Fiorentina","a":"cagliari","an":"Cagliari","hs":3,"as":1},
-{"id":"s-83xpbyuvywp15jzhanfhm1wr8","ko":"2026-12-11T19:45:00Z","h":"udinese","hn":"Udinese","a":"frosinone","an":"Frosinone","hs":2,"as":3}
+{"id":"s-83xpbyuvywp15jzhanfhm1wr8","ko":"2026-12-11T19:45:00Z","h":"udinese","hn":"Udinese","a":"frosinone","an":"Frosinone","hs":2,"as":3},
+{"id":"s-81hg1i62no2m1417mvjm4wmj8","ko":"2026-12-12T14:00:00Z","h":"cagliari","hn":"Cagliari","a":"venezia","an":"Venezia","hs":0,"as":0},
+{"id":"s-830k50l2qnnoqtv6ix4vfff9w","ko":"2026-12-12T17:00:00Z","h":"lecce","hn":"Lecce","a":"sassuolo","an":"Sassuolo","hs":0,"as":1},
+{"id":"s-81shsh9yv40qliph7tj0j65uc","ko":"2026-12-12T19:45:00Z","h":"como","hn":"Como","a":"bologna","an":"Bologna","hs":2,"as":1}
 ]
