@@ -805,5 +805,9 @@
 {"id":"s-8d5nqhn5aga7qsrd1zdbk0tn8","ko":"2026-12-12T13:00:00Z","h":"levante","hn":"Levante","a":"deportivo-alaves","an":"Alavés","hs":3,"as":3},
 {"id":"s-8efktj2t29kqvjth2b9z6d0k4","ko":"2026-12-12T15:15:00Z","h":"villarreal","hn":"Villarreal","a":"rayo-vallecano","an":"Rayo Vallecano","hs":2,"as":0},
 {"id":"s-8dh5buzq1dxf3jvdl3qoli044","ko":"2026-12-12T17:30:00Z","h":"malaga","hn":"Málaga","a":"barcelona","an":"Barcelona","hs":0,"as":6},
-{"id":"s-8bultrfkt0nvwtcslq0w3chec","ko":"2026-12-12T20:00:00Z","h":"real-betis","hn":"Real Betis","a":"racing-santander","an":"Racing de Santander","hs":1,"as":1}
+{"id":"s-8bultrfkt0nvwtcslq0w3chec","ko":"2026-12-12T20:00:00Z","h":"real-betis","hn":"Real Betis","a":"racing-santander","an":"Racing de Santander","hs":1,"as":1},
+{"id":"s-8bj01o3m2w5h9vq26zxkma9sk","ko":"2026-12-13T13:00:00Z","h":"atletico-madrid","hn":"Atlético Madrid","a":"valencia","an":"Valencia","hs":2,"as":2},
+{"id":"s-8c68c3s0a9yn2tqwwa4wk2qdw","ko":"2026-12-13T15:15:00Z","h":"deportivo-de-la-coruna","hn":"Deportivo de A Coruña","a":"athletic-bilbao","an":"Athletic Club","hs":1,"as":1},
+{"id":"s-8e420zjntziiu5jbw183rfmdw","ko":"2026-12-13T17:30:00Z","h":"real-sociedad","hn":"Real Sociedad","a":"getafe","an":"Getafe","hs":2,"as":0},
+{"id":"s-8dskwn7gakcqy8k519op4pz4k","ko":"2026-12-13T20:00:00Z","h":"real-madrid","hn":"Real Madrid","a":"osasuna","an":"Osasuna","hs":5,"as":0}
 ]
