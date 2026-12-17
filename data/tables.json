@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "generatedAt": "2026-12-17T07:27:26.016Z",
+ "generatedAt": "2026-12-17T22:51:13.422Z",
  "tables": {
   "premier-league": [
    {
@@ -1030,6 +1030,21 @@
   ],
   "league-two": [
    {
+    "team": "salford-city",
+    "P": 20,
+    "W": 11,
+    "D": 4,
+    "L": 5,
+    "GF": 31,
+    "GA": 22,
+    "GD": 9,
+    "Pts": 37,
+    "pos": 1,
+    "divisionSize": 24,
+    "div": 1,
+    "name": "Salford City"
+   },
+   {
     "team": "barnet",
     "P": 18,
     "W": 10,
@@ -1039,25 +1054,10 @@
     "GA": 21,
     "GD": 14,
     "Pts": 36,
-    "pos": 1,
-    "divisionSize": 24,
-    "div": 1,
-    "name": "Barnet"
-   },
-   {
-    "team": "salford-city",
-    "P": 19,
-    "W": 11,
-    "D": 3,
-    "L": 5,
-    "GF": 30,
-    "GA": 21,
-    "GD": 9,
-    "Pts": 36,
     "pos": 2,
     "divisionSize": 24,
     "div": 1,
-    "name": "Salford City"
+    "name": "Barnet"
    },
    {
     "team": "chesterfield",
@@ -1135,6 +1135,21 @@
     "name": "Port Vale"
    },
    {
+    "team": "crewe-alexandra",
+    "P": 20,
+    "W": 6,
+    "D": 10,
+    "L": 4,
+    "GF": 29,
+    "GA": 30,
+    "GD": -1,
+    "Pts": 28,
+    "pos": 8,
+    "divisionSize": 24,
+    "div": 1,
+    "name": "Crewe Alexandra"
+   },
+   {
     "team": "york-city",
     "P": 19,
     "W": 7,
@@ -1144,7 +1159,7 @@
     "GA": 27,
     "GD": 4,
     "Pts": 27,
-    "pos": 8,
+    "pos": 9,
     "divisionSize": 24,
     "div": 1,
     "name": "York City"
@@ -1159,7 +1174,7 @@
     "GA": 21,
     "GD": 3,
     "Pts": 27,
-    "pos": 9,
+    "pos": 10,
     "divisionSize": 24,
     "div": 1,
     "name": "Fleetwood Town"
@@ -1174,25 +1189,10 @@
     "GA": 13,
     "GD": 3,
     "Pts": 27,
-    "pos": 10,
-    "divisionSize": 24,
-    "div": 1,
-    "name": "Exeter City"
-   },
-   {
-    "team": "crewe-alexandra",
-    "P": 19,
-    "W": 6,
-    "D": 9,
-    "L": 4,
-    "GF": 28,
-    "GA": 29,
-    "GD": -1,
-    "Pts": 27,
     "pos": 11,
     "divisionSize": 24,
     "div": 1,
-    "name": "Crewe Alexandra"
+    "name": "Exeter City"
    },
    {
     "team": "gillingham",

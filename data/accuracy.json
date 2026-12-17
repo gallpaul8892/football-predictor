@@ -1,15 +1,15 @@
 {
  "overall": {
-  "n": 574,
+  "n": 575,
   "correct": 280,
-  "ouN": 574,
+  "ouN": 575,
   "ouCorrect": 327,
-  "pct": 48.8,
-  "ouPct": 57
+  "pct": 48.7,
+  "ouPct": 56.9
  },
  "actualDist": {
   "H": 243,
-  "D": 151,
+  "D": 152,
   "A": 180
  },
  "byLeague": {
@@ -70,12 +70,12 @@
    "ouPct": 41.7
   },
   "league-two": {
-   "n": 52,
+   "n": 53,
    "correct": 23,
-   "ouN": 52,
+   "ouN": 53,
    "ouCorrect": 31,
-   "pct": 44.2,
-   "ouPct": 59.6
+   "pct": 43.4,
+   "ouPct": 58.5
   },
   "premier-league": {
    "n": 50,
@@ -144,12 +144,12 @@
    "ouPct": 57.5
   },
   "A": {
-   "n": 240,
+   "n": 241,
    "correct": 108,
-   "ouN": 240,
+   "ouN": 241,
    "ouCorrect": 145,
-   "pct": 45,
-   "ouPct": 60.4
+   "pct": 44.8,
+   "ouPct": 60.2
   }
  },
  "byMargin": {
@@ -186,12 +186,12 @@
    "ouPct": 62.2
   },
   "2-3": {
-   "n": 84,
+   "n": 85,
    "correct": 37,
-   "ouN": 84,
+   "ouN": 85,
    "ouCorrect": 38,
-   "pct": 44,
-   "ouPct": 45.2
+   "pct": 43.5,
+   "ouPct": 44.7
   }
  },
  "byWeek": [
@@ -233,12 +233,12 @@
   },
   {
    "week": "2026-12-14",
-   "n": 12,
+   "n": 13,
    "correct": 6,
-   "ouN": 12,
+   "ouN": 13,
    "ouCorrect": 8,
-   "pct": 50,
-   "ouPct": 66.7
+   "pct": 46.2,
+   "ouPct": 61.5
   }
  ],
  "byTeam": {
@@ -620,16 +620,16 @@
    "backedPct": 50
   },
   "crewe-alexandra": {
-   "n": 4,
+   "n": 5,
    "correct": 0,
-   "ouN": 4,
+   "ouN": 5,
    "ouCorrect": 3,
    "name": "Crewe Alexandra",
    "lg": "league-two",
    "backedN": 2,
    "backedCorrect": 0,
    "pct": 0,
-   "ouPct": 75,
+   "ouPct": 60,
    "backedPct": 0
   },
   "newport-county": {
@@ -1556,17 +1556,17 @@
    "backedPct": 50
   },
   "salford-city": {
-   "n": 4,
+   "n": 5,
    "correct": 1,
-   "ouN": 4,
+   "ouN": 5,
    "ouCorrect": 2,
    "name": "Salford City",
    "lg": "league-two",
-   "backedN": 4,
+   "backedN": 5,
    "backedCorrect": 1,
-   "pct": 25,
-   "ouPct": 50,
-   "backedPct": 25
+   "pct": 20,
+   "ouPct": 40,
+   "backedPct": 20
   },
   "wolverhampton-wanderers": {
    "n": 6,
@@ -3599,16 +3599,16 @@
  },
  "tuned": {
   "overall": {
-   "n": 574,
+   "n": 575,
    "correct": 288,
-   "ouN": 574,
+   "ouN": 575,
    "ouCorrect": 327,
-   "pct": 50.2,
-   "ouPct": 57
+   "pct": 50.1,
+   "ouPct": 56.9
   },
   "actualDist": {
    "H": 243,
-   "D": 151,
+   "D": 152,
    "A": 180
   },
   "byLeague": {
@@ -3669,12 +3669,12 @@
     "ouPct": 41.7
    },
    "league-two": {
-    "n": 52,
+    "n": 53,
     "correct": 24,
-    "ouN": 52,
+    "ouN": 53,
     "ouCorrect": 31,
-    "pct": 46.2,
-    "ouPct": 59.6
+    "pct": 45.3,
+    "ouPct": 58.5
    },
    "premier-league": {
     "n": 50,
@@ -3727,12 +3727,12 @@
   },
   "byPick": {
    "H": {
-    "n": 406,
+    "n": 407,
     "correct": 206,
-    "ouN": 406,
+    "ouN": 407,
     "ouCorrect": 230,
-    "pct": 50.7,
-    "ouPct": 56.7
+    "pct": 50.6,
+    "ouPct": 56.5
    },
    "A": {
     "n": 147,
@@ -3785,12 +3785,12 @@
     "ouPct": 52.3
    },
    "0-1": {
-    "n": 92,
+    "n": 93,
     "correct": 42,
-    "ouN": 92,
+    "ouN": 93,
     "ouCorrect": 60,
-    "pct": 45.7,
-    "ouPct": 65.2
+    "pct": 45.2,
+    "ouPct": 64.5
    }
   },
   "byWeek": [
@@ -3832,12 +3832,12 @@
    },
    {
     "week": "2026-12-14",
-    "n": 12,
+    "n": 13,
     "correct": 5,
-    "ouN": 12,
+    "ouN": 13,
     "ouCorrect": 8,
-    "pct": 41.7,
-    "ouPct": 66.7
+    "pct": 38.5,
+    "ouPct": 61.5
    }
   ],
   "byTeam": {
@@ -4219,16 +4219,16 @@
     "backedPct": 50
    },
    "crewe-alexandra": {
-    "n": 4,
+    "n": 5,
     "correct": 2,
-    "ouN": 4,
+    "ouN": 5,
     "ouCorrect": 3,
     "name": "Crewe Alexandra",
     "lg": "league-two",
-    "backedN": 1,
+    "backedN": 2,
     "backedCorrect": 0,
-    "pct": 50,
-    "ouPct": 75,
+    "pct": 40,
+    "ouPct": 60,
     "backedPct": 0
    },
    "newport-county": {
@@ -5155,16 +5155,16 @@
     "backedPct": 0
    },
    "salford-city": {
-    "n": 4,
+    "n": 5,
     "correct": 2,
-    "ouN": 4,
+    "ouN": 5,
     "ouCorrect": 2,
     "name": "Salford City",
     "lg": "league-two",
     "backedN": 3,
     "backedCorrect": 1,
-    "pct": 50,
-    "ouPct": 50,
+    "pct": 40,
+    "ouPct": 40,
     "backedPct": 33.3
    },
    "wolverhampton-wanderers": {
@@ -9465,5 +9465,5 @@
    }
   }
  },
- "generatedAt": "2026-12-17T07:27:26.014Z"
+ "generatedAt": "2026-12-17T22:51:13.418Z"
 }
