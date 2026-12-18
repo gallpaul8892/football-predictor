@@ -658,5 +658,6 @@
 {"id":"s-616l7l96jnhk746dsys3tmzh0","ko":"2026-12-12T17:30:00Z","h":"borussia-moenchengladbach","hn":"Borussia M'gladbach","a":"eintracht-frankfurt","an":"Eintracht Frankfurt","hs":2,"as":2},
 {"id":"s-60vueqzvcpy0oxhmuz8y5vqqc","ko":"2026-12-13T14:30:00Z","h":"mainz","hn":"Mainz 05","a":"freiburg","an":"Freiburg","hs":1,"as":4},
 {"id":"s-60l9e6ypg3tpds7rzh0ffn5ec","ko":"2026-12-13T16:30:00Z","h":"hoffenheim","hn":"Hoffenheim","a":"bayern-munich","an":"Bayern Munich","hs":3,"as":1},
-{"id":"s-622g5rp6qjpexxo5155x7x8us","ko":"2026-12-13T18:30:00Z","h":"werder-bremen","hn":"Werder Bremen","a":"bayer-leverkusen","an":"Bayer 04 Leverkusen","hs":0,"as":3}
+{"id":"s-622g5rp6qjpexxo5155x7x8us","ko":"2026-12-13T18:30:00Z","h":"werder-bremen","hn":"Werder Bremen","a":"bayer-leverkusen","an":"Bayer 04 Leverkusen","hs":0,"as":3},
+{"id":"s-62nxe3pizss8saelwds3kk1sk","ko":"2026-12-18T19:30:00Z","h":"bayern-munich","hn":"Bayern Munich","a":"werder-bremen","an":"Werder Bremen","hs":2,"as":0}
 ]
