@@ -497,5 +497,9 @@
 {"id":"s-2ll4wty53gof9e6ew39cjnms4","ko":"2026-12-12T15:00:00Z","h":"dundee-united","hn":"Dundee United","a":"st-mirren","an":"St. Mirren","hs":0,"as":2},
 {"id":"s-2lxi48clhgph32epse3oq4pw4","ko":"2026-12-12T15:00:00Z","h":"falkirk","hn":"Falkirk","a":"aberdeen","an":"Aberdeen","hs":0,"as":0},
 {"id":"s-2mmfw1bo2f46degmtrf8us844","ko":"2026-12-12T15:00:00Z","h":"kilmarnock","hn":"Kilmarnock","a":"dundee","an":"Dundee","hs":3,"as":1},
-{"id":"s-2m9zpmbpl2wqiji5a6e5r340k","ko":"2026-12-13T15:00:00Z","h":"heart-of-midlothian","hn":"Heart of Midlothian","a":"motherwell","an":"Motherwell","hs":3,"as":0}
+{"id":"s-2m9zpmbpl2wqiji5a6e5r340k","ko":"2026-12-13T15:00:00Z","h":"heart-of-midlothian","hn":"Heart of Midlothian","a":"motherwell","an":"Motherwell","hs":3,"as":0},
+{"id":"s-2no50wyzjfa6l6c54lqmg3uok","ko":"2026-12-19T15:00:00Z","h":"dundee-united","hn":"Dundee United","a":"kilmarnock","an":"Kilmarnock","hs":1,"as":0},
+{"id":"s-2o0zq1fwqh9kamw5gtx8zzklw","ko":"2026-12-19T15:00:00Z","h":"hibernian","hn":"Hibernian","a":"st-johnstone","an":"St. Johnstone","hs":2,"as":2},
+{"id":"s-2odgbjgro25xwys7iugewjx1w","ko":"2026-12-19T15:00:00Z","h":"motherwell","hn":"Motherwell","a":"dundee","an":"Dundee","hs":2,"as":0},
+{"id":"s-2p2ho3oca0mz1371qshuekmqc","ko":"2026-12-19T15:00:00Z","h":"st-mirren","hn":"St. Mirren","a":"falkirk","an":"Falkirk","hs":2,"as":2}
 ]
