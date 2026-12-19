@@ -92,10 +92,9 @@
   const card = (v, t) => `<div class="stat"><b>${v}</b><span>${t}</span></div>`;
   if (!bt) { el.innerHTML = card('–', 'no data yet'); return; }
   el.innerHTML =
-    card(pct(bt.overall?.pct), `original rules, backtest (${bt.overall?.n ?? 0} games)`) +
-    card(pct(bt.tuned?.overall?.pct), 'tuned model, backtest') +
+    card(pct(bt.tuned?.overall?.pct), `tuned model, backtest (${bt.tuned?.overall?.n ?? 0} games)`) +
     card(pct(bt.bankers?.overall?.pct), `strong favourites win or draw (${bt.bankers?.overall?.n ?? 0} games)`) +
-    card(pct(acc?.overall?.pct), `live record so far (${acc?.overall?.n ?? 0} games)`);
+    card(pct(acc?.tuned?.overall?.pct), `live record so far (${acc?.tuned?.overall?.n ?? 0} games)`);
 })();
 </script>
 </body>
