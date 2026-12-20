@@ -814,5 +814,10 @@
 {"id":"s-8hb1zgl3yiseom806javwyal0","ko":"2026-12-19T13:00:00Z","h":"sevilla","hn":"Sevilla","a":"racing-santander","an":"Racing de Santander","hs":4,"as":0},
 {"id":"s-8hmil9xl18wf7adscnk1h3fh0","ko":"2026-12-19T15:15:00Z","h":"valencia","hn":"Valencia","a":"espanyol","an":"Espanyol","hs":0,"as":2},
 {"id":"s-8go2ruy63a27ybnvm74pc33tg","ko":"2026-12-19T17:30:00Z","h":"osasuna","hn":"Osasuna","a":"villarreal","an":"Villarreal","hs":1,"as":3},
-{"id":"s-8g137bqmypje9ua5dl29c5qms","ko":"2026-12-19T20:00:00Z","h":"barcelona","hn":"Barcelona","a":"real-sociedad","an":"Real Sociedad","hs":3,"as":0}
+{"id":"s-8g137bqmypje9ua5dl29c5qms","ko":"2026-12-19T20:00:00Z","h":"barcelona","hn":"Barcelona","a":"real-sociedad","an":"Real Sociedad","hs":3,"as":0},
+{"id":"s-8gzh5cxduum2agwzcc5q6tjis","ko":"2026-12-20T13:00:00Z","h":"rayo-vallecano","hn":"Rayo Vallecano","a":"malaga","an":"Málaga","hs":3,"as":2},
+{"id":"s-8fe2gyctv2a1blaaypy1t24us","ko":"2026-12-20T15:15:00Z","h":"celta-vigo","hn":"Celta Vigo","a":"atletico-madrid","an":"Atlético Madrid","hs":0,"as":2},
+{"id":"s-8er2i551wz2o8sg2997wzoopg","ko":"2026-12-20T17:30:00Z","h":"deportivo-alaves","hn":"Alavés","a":"elche","an":"Elche","hs":2,"as":0},
+{"id":"s-8gcmyxs0odoopz7pmdwdby3o4","ko":"2026-12-20T17:30:00Z","h":"getafe","hn":"Getafe","a":"levante","an":"Levante","hs":1,"as":0},
+{"id":"s-8fpianwlbsuud7l6iltqyge8k","ko":"2026-12-20T20:00:00Z","h":"deportivo-de-la-coruna","hn":"Deportivo de A Coruña","a":"real-madrid","an":"Real Madrid","hs":0,"as":3}
 ]
