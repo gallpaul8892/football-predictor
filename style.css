@@ -101,12 +101,7 @@ footer a { color: var(--muted); }
 .example { background: var(--accent-soft); border-radius: var(--radius); padding: 14px 16px; margin: 14px 0; line-height: 1.6; }
 @media (max-width: 720px) { .facts th { width: auto; white-space: normal; } }
 
-/* multi-select league filter */
-.multi { position: relative; min-width: 0; }
-.multi summary { list-style: none; cursor: pointer; font: inherit; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.multi summary::-webkit-details-marker { display: none; }
-.multi summary::after { content: ' ▾'; color: var(--muted); }
-.multi .panel { position: absolute; z-index: 20; top: calc(100% + 4px); left: 0; min-width: 100%; width: max-content; max-width: 90vw; max-height: 60vh; overflow-y: auto; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.15); padding: 4px; }
-.multi .panel label { display: flex; align-items: center; gap: 8px; padding: 8px 10px; cursor: pointer; border-radius: 6px; }
-.multi .panel label:hover { background: var(--accent-soft); }
-.multi .panel input { padding: 0; width: auto; }
+/* league filter: always-visible checkbox list */
+.leagues { display: flex; flex-wrap: wrap; gap: 6px 14px; padding: 8px 0 2px; }
+.leagues label { -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; font-size: 14px; white-space: nowrap; }
+.leagues input[type=checkbox] { -webkit-appearance: checkbox; appearance: auto; width: 20px; height: 20px; min-width: 20px; padding: 0; margin: 0; border: initial; background: initial; accent-color: var(--accent, #2e7d5b); flex: none; }

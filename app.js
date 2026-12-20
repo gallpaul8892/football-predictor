@@ -220,20 +220,14 @@ document.addEventListener('change', e => {
   if (e.target.matches('#acc-min, #bt-min')) renderAccuracy();
   if (e.target.matches('#acc-model, #bt-model')) { chosenModel[e.target.id.split('-')[0]] = e.target.value; renderAccuracy(); }
 });
-const leagueLabel = () => {
-  const n = state.leagues.size;
-  return n === 0 ? 'All leagues' : n === 1 ? (LG[[...state.leagues][0]]?.name || '1 league') : `${n} leagues`;
-};
 $('#league').addEventListener('change', e => {
   const cb = e.target;
   if (cb.dataset.all !== undefined) { state.leagues.clear(); document.querySelectorAll('#league input[data-lg]').forEach(x => (x.checked = false)); }
   else if (cb.dataset.lg) { cb.checked ? state.leagues.add(cb.dataset.lg) : state.leagues.delete(cb.dataset.lg); }
   else return;
   $('#league input[data-all]').checked = state.leagues.size === 0;
-  $('#league summary').textContent = leagueLabel();
   renderAll();
 });
-document.addEventListener('click', e => { if (!e.target.closest('#league')) $('#league').removeAttribute('open'); });
 $('#search').addEventListener('input', e => { state.q = e.target.value; renderAll(); });
 
 (async () => {
@@ -241,7 +235,7 @@ $('#search').addEventListener('input', e => { state.q = e.target.value; renderAl
   D = { latest, accuracy, backtest, tables, runs };
   if (latest) {
     LG = Object.fromEntries(latest.leagues.map(l => [l.key, l]));
-    $('#league .panel').innerHTML = `<label><input type="checkbox" data-all checked> All leagues</label>` + latest.leagues.map(l => `<label><input type="checkbox" data-lg="${l.key}"> ${esc(l.country)} · ${esc(l.name)}</label>`).join('');
+    $('#league').innerHTML = `<label><input type="checkbox" data-all checked> All leagues</label>` + latest.leagues.map(l => `<label><input type="checkbox" data-lg="${l.key}"> ${esc(l.country)} · ${esc(l.name)}</label>`).join('');
     $('#meta').textContent = `English & Scottish leagues · updated ${new Date(latest.generatedAt).toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' })}`;
   } else $('#meta').textContent = 'No data yet';
   renderAll();

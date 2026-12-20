@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Football Predictor — English & Scottish leagues</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <header>
@@ -14,10 +14,10 @@
       <p class="sub" id="meta">Loading…</p>
     </div>
     <div class="filters">
-      <details id="league" class="multi"><summary>All leagues</summary><div class="panel"></div></details>
       <input id="search" type="search" placeholder="Find a team…">
     </div>
   </div>
+  <div class="wrap"><div id="league" class="leagues"></div></div>
   <nav class="wrap tabs" id="tabs">
     <button data-tab="upcoming" class="on">Upcoming</button>
     <button data-tab="review">Last 7 days</button>
@@ -42,7 +42,7 @@
 </main>
 
 <footer class="wrap"><a href="./">Predictions</a> · <a href="how-it-works.html">How the model works</a> · <a href="about.html">About</a><br>Data: BBC Sport scores &amp; fixtures. Predictions are statistics for interest — not betting advice.</footer>
-<script src="app.js"></script>
-<script type="module" src="replay.js"></script>
+<script src="app.js?v=4"></script>
+<script type="module" src="replay.js?v=4"></script>
 </body>
 </html>
