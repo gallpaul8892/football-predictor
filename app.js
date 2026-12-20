@@ -2,7 +2,7 @@
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const pct = v => (v === null || v === undefined ? '–' : `${v}%`);
-const state = { league: '', q: '' };
+const state = { leagues: new Set(), q: '' };
 let D = {};
 let LG = {};
 
@@ -21,7 +21,7 @@ const form = s => `<span class="form">${[...(s || '')].map(c => `<i class="${c}"
 
 function filterPreds(list) {
   const q = state.q.toLowerCase();
-  return list.filter(p => (!state.league || p.lg === state.league) &&
+  return list.filter(p => (!state.leagues.size || state.leagues.has(p.lg)) &&
     (!q || p.home.name?.toLowerCase().includes(q) || p.away.name?.toLowerCase().includes(q)));
 }
 
@@ -70,7 +70,7 @@ function renderUpcoming() {
   }
   html += `
 <p class="muted">Tap a match for the form and goals behind the pick. Picks use the backtest-tuned model.</p>`;
-  if (!list.length) html += `<div class="empty">No fixtures in this window${state.league || state.q ? ' for this filter' : ''}.</div>`;
+  if (!list.length) html += `<div class="empty">No fixtures in this window${state.leagues.size || state.q ? ' for this filter' : ''}.</div>`;
   let day = '', lg = '';
   for (const p of list) {
     if (p.day !== day) { day = p.day; lg = ''; html += `<div class="day">${fmtDay(day)}</div>`; }
@@ -150,7 +150,7 @@ function accuracyView(full, id, intro) {
 
   const q = state.q.toLowerCase();
   const teams = Object.entries(acc.byTeam).map(([tid, t]) => ({ tid, ...t, lgName: LG[t.lg]?.name || t.lg }))
-    .filter(t => t.n >= minN && (!state.league || t.lg === state.league) && (!q || t.name?.toLowerCase().includes(q)));
+    .filter(t => t.n >= minN && (!state.leagues.size || state.leagues.has(t.lg)) && (!q || t.name?.toLowerCase().includes(q)));
   html += `<h3>By team</h3><div class="row"><label>Min. games <input id="${id}-min" type="number" min="1" value="${minN}" style="width:70px"></label>
     <span class="muted">“Backed” = games where the model picked this team to win.</span></div>` +
     sortableTable(id, [
@@ -178,7 +178,7 @@ function renderTables() {
   if (!D.tables) return (el.innerHTML = '');
   let html = `<h2>League tables ${esc(D.tables.season)}</h2><p class="muted">Calculated from the stored results (points deductions aren't included).</p>`;
   for (const lg of D.latest.leagues) {
-    if (state.league && lg.key !== state.league) continue;
+    if (state.leagues.size && !state.leagues.has(lg.key)) continue;
     const rows = D.tables.tables[lg.key] || [];
     const divs = [...new Set(rows.map(r => r.div))];
     for (const d of divs) {
@@ -220,7 +220,20 @@ document.addEventListener('change', e => {
   if (e.target.matches('#acc-min, #bt-min')) renderAccuracy();
   if (e.target.matches('#acc-model, #bt-model')) { chosenModel[e.target.id.split('-')[0]] = e.target.value; renderAccuracy(); }
 });
-$('#league').addEventListener('change', e => { state.league = e.target.value; renderAll(); });
+const leagueLabel = () => {
+  const n = state.leagues.size;
+  return n === 0 ? 'All leagues' : n === 1 ? (LG[[...state.leagues][0]]?.name || '1 league') : `${n} leagues`;
+};
+$('#league').addEventListener('change', e => {
+  const cb = e.target;
+  if (cb.dataset.all !== undefined) { state.leagues.clear(); document.querySelectorAll('#league input[data-lg]').forEach(x => (x.checked = false)); }
+  else if (cb.dataset.lg) { cb.checked ? state.leagues.add(cb.dataset.lg) : state.leagues.delete(cb.dataset.lg); }
+  else return;
+  $('#league input[data-all]').checked = state.leagues.size === 0;
+  $('#league summary').textContent = leagueLabel();
+  renderAll();
+});
+document.addEventListener('click', e => { if (!e.target.closest('#league')) $('#league').removeAttribute('open'); });
 $('#search').addEventListener('input', e => { state.q = e.target.value; renderAll(); });
 
 (async () => {
@@ -228,7 +241,7 @@ $('#search').addEventListener('input', e => { state.q = e.target.value; renderAl
   D = { latest, accuracy, backtest, tables, runs };
   if (latest) {
     LG = Object.fromEntries(latest.leagues.map(l => [l.key, l]));
-    $('#league').innerHTML += latest.leagues.map(l => `<option value="${l.key}">${esc(l.country)} · ${esc(l.name)}</option>`).join('');
+    $('#league .panel').innerHTML = `<label><input type="checkbox" data-all checked> All leagues</label>` + latest.leagues.map(l => `<label><input type="checkbox" data-lg="${l.key}"> ${esc(l.country)} · ${esc(l.name)}</label>`).join('');
     $('#meta').textContent = `English & Scottish leagues · updated ${new Date(latest.generatedAt).toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' })}`;
   } else $('#meta').textContent = 'No data yet';
   renderAll();

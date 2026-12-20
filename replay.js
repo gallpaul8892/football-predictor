@@ -42,7 +42,7 @@ window.renderReplay = async function () {
       graded.push(grade(predict(ctx, { id: m.id, lg, ko: m.ko, day, h: m.h, a: m.a, hn: m.hn, an: m.an }), m.hs, m.as));
     }
   const list = filterPreds(graded).sort((a, b) => a.lg.localeCompare(b.lg) || a.ko.localeCompare(b.ko));
-  if (!list.length) return shell(`<div class="empty">No results stored for ${fmtDay(chosen)}${state.league || state.q ? ' with this filter' : ''}.</div>`);
+  if (!list.length) return shell(`<div class="empty">No results stored for ${fmtDay(chosen)}${state.leagues.size || state.q ? ' with this filter' : ''}.</div>`);
   const all = accuracyAll(list), a = all.overall, t = all.tuned.overall, b = all.bankers.overall;
   let html = `<div class="stats">
     <div class="stat"><b>${t.pct ?? '–'}%</b><span>tuned model (${t.correct}/${t.n})</span></div>
