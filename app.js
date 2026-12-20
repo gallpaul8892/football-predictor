@@ -226,6 +226,8 @@ $('#league').addEventListener('change', e => {
   else if (cb.dataset.lg) { cb.checked ? state.leagues.add(cb.dataset.lg) : state.leagues.delete(cb.dataset.lg); }
   else return;
   $('#league input[data-all]').checked = state.leagues.size === 0;
+  const n = state.leagues.size;
+  $('#league summary').textContent = 'Leagues: ' + (n === 0 ? 'All' : n === 1 ? (LG[[...state.leagues][0]]?.name || '1 selected') : `${n} selected`);
   renderAll();
 });
 $('#search').addEventListener('input', e => { state.q = e.target.value; renderAll(); });
@@ -235,7 +237,7 @@ $('#search').addEventListener('input', e => { state.q = e.target.value; renderAl
   D = { latest, accuracy, backtest, tables, runs };
   if (latest) {
     LG = Object.fromEntries(latest.leagues.map(l => [l.key, l]));
-    $('#league').innerHTML = `<label><input type="checkbox" data-all checked> All leagues</label>` + latest.leagues.map(l => `<label><input type="checkbox" data-lg="${l.key}"> ${esc(l.country)} · ${esc(l.name)}</label>`).join('');
+    $('#league .list').innerHTML = `<label><input type="checkbox" data-all checked> All leagues</label>` + latest.leagues.map(l => `<label><input type="checkbox" data-lg="${l.key}"> ${esc(l.country)} · ${esc(l.name)}</label>`).join('');
     $('#meta').textContent = `English & Scottish leagues · updated ${new Date(latest.generatedAt).toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' })}`;
   } else $('#meta').textContent = 'No data yet';
   renderAll();
