@@ -1,10 +1,10 @@
 {
  "date": "2026-12-21",
- "at": "2026-12-21T07:29:05.971Z",
- "newResults": 0,
- "graded": 0,
- "predicted": 13,
- "totalResults": 11559,
+ "at": "2026-12-21T22:51:40.047Z",
+ "newResults": 4,
+ "graded": 4,
+ "predicted": 9,
+ "totalResults": 11563,
  "week": {
   "n": 135,
   "correct": 69,
@@ -15,10 +15,10 @@
   "bankersPct": 100
  },
  "overall": {
-  "n": 697,
+  "n": 701,
   "pct": 49.2,
-  "ouPct": 57.2,
-  "tunedPct": 50.5,
+  "ouPct": 57.3,
+  "tunedPct": 50.6,
   "bankersN": 120,
   "bankersPct": 82.5
  },
@@ -3193,294 +3193,6 @@
  },
  "predictions": [
   {
-   "id": "s-4heqgm3wbee6g46baq0r1myok",
-   "lg": "portuguese-primeira-liga",
-   "ko": "2026-12-21T18:45:00Z",
-   "day": "2026-12-21",
-   "home": {
-    "id": "cgvbluoerzbzcr7aaxge3wkcv",
-    "name": "Rio Ave",
-    "pts": 6.5,
-    "br": {
-     "form": 3.5,
-     "venueForm": 3,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "LDLWLLLDDW",
-    "venue": "DDLLLDWLLD",
-    "pos": 15,
-    "gf": 1.1,
-    "ga": 2
-   },
-   "away": {
-    "id": "benfica",
-    "name": "Benfica",
-    "pts": 27.8,
-    "br": {
-     "form": 9,
-     "venueForm": 8.5,
-     "position": 8.3,
-     "h2h": 2
-    },
-    "form": "WWLWWWWWWW",
-    "venue": "WDWWWWLWWW",
-    "pos": 2,
-    "gf": 2.7,
-    "ga": 0.9
-   },
-   "h2hPlayed": 3,
-   "pick": "A",
-   "margin": 21.3,
-   "xg": [
-    1,
-    2.35
-   ],
-   "goals": 3.35,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "A",
-    "margin": 7.25,
-    "pts": [
-     4,
-     11.25
-    ],
-    "br": [
-     {
-      "form": 1,
-      "venueForm": 1,
-      "position": 0,
-      "h2h": 0,
-      "home": 3
-     },
-     {
-      "form": 5,
-      "venueForm": 4,
-      "position": 12.5,
-      "h2h": 2
-     }
-    ]
-   },
-   "madeAt": "2026-12-21T07:29:05.949Z"
-  },
-  {
-   "id": "s-5d9p7pp3ad4zdmz8jxoj8azh0",
-   "lg": "premier-league",
-   "ko": "2026-12-21T20:00:00Z",
-   "day": "2026-12-21",
-   "home": {
-    "id": "chelsea",
-    "name": "Chelsea",
-    "pts": 14.3,
-    "br": {
-     "form": 5.5,
-     "venueForm": 6.5,
-     "position": 0.3,
-     "h2h": 2
-    },
-    "form": "WWLWLLLWWD",
-    "venue": "LWWDWLWLWW",
-    "pos": 9,
-    "gf": 2,
-    "ga": 1.5
-   },
-   "away": {
-    "id": "aston-villa",
-    "name": "Aston Villa",
-    "pts": 15,
-    "br": {
-     "form": 7,
-     "venueForm": 6,
-     "position": 0,
-     "h2h": 2
-    },
-    "form": "DWWDDDDWDW",
-    "venue": "LDWLDWWDDW",
-    "pos": 11,
-    "gf": 2.3,
-    "ga": 1.4
-   },
-   "h2hPlayed": 4,
-   "pick": "D",
-   "margin": 0.7,
-   "xg": [
-    1.7,
-    1.9
-   ],
-   "goals": 3.6,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 3.25,
-    "pts": [
-     5.25,
-     2
-    ],
-    "br": [
-     {
-      "form": 2,
-      "venueForm": 3,
-      "position": 0.5,
-      "h2h": 2,
-      "home": 3
-     },
-     {
-      "form": 2,
-      "venueForm": 3,
-      "position": 0,
-      "h2h": 2
-     }
-    ]
-   },
-   "madeAt": "2026-12-21T07:29:05.949Z"
-  },
-  {
-   "id": "s-8f2ndo7yyakubtya5q1a0yuc4",
-   "lg": "spanish-la-liga",
-   "ko": "2026-12-21T20:00:00Z",
-   "day": "2026-12-21",
-   "home": {
-    "id": "athletic-bilbao",
-    "name": "Athletic Club",
-    "pts": 13,
-    "br": {
-     "form": 6,
-     "venueForm": 5,
-     "position": 0,
-     "h2h": 2
-    },
-    "form": "DLWWDLWDWD",
-    "venue": "LDLWDDWWLD",
-    "pos": 8,
-    "gf": 1.9,
-    "ga": 1.1
-   },
-   "away": {
-    "id": "real-betis",
-    "name": "Real Betis",
-    "pts": 14.3,
-    "br": {
-     "form": 6,
-     "venueForm": 6,
-     "position": 2.3,
-     "h2h": 0
-    },
-    "form": "DWLDWWDLWD",
-    "venue": "DLWLWDDWDW",
-    "pos": 4,
-    "gf": 2,
-    "ga": 1.7
-   },
-   "h2hPlayed": 4,
-   "pick": "A",
-   "margin": 1.3,
-   "xg": [
-    1.8,
-    1.55
-   ],
-   "goals": 3.35,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 1.25,
-    "pts": [
-     5,
-     3.75
-    ],
-    "br": [
-     {
-      "form": 2,
-      "venueForm": 2,
-      "position": 0,
-      "h2h": 2,
-      "home": 3
-     },
-     {
-      "form": 2,
-      "venueForm": 2,
-      "position": 3.5,
-      "h2h": 0
-     }
-    ]
-   },
-   "madeAt": "2026-12-21T07:29:05.950Z"
-  },
-  {
-   "id": "s-4grx29h5l5dr8x397zqsx6m1g",
-   "lg": "portuguese-primeira-liga",
-   "ko": "2026-12-21T20:45:00Z",
-   "day": "2026-12-21",
-   "home": {
-    "id": "5c0sf1eaipcxvdw9o22of2jdp",
-    "name": "Famalicão",
-    "pts": 11.5,
-    "br": {
-     "form": 5.5,
-     "venueForm": 6,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "DDWLWLWLWD",
-    "venue": "WDDWLDDLWW",
-    "pos": 10,
-    "gf": 1.8,
-    "ga": 1.7
-   },
-   "away": {
-    "id": "fc-porto",
-    "name": "Porto",
-    "pts": 27.7,
-    "br": {
-     "form": 9.5,
-     "venueForm": 8.5,
-     "position": 7.7,
-     "h2h": 2
-    },
-    "form": "WWWWWWWWDW",
-    "venue": "WWLWWWWWWD",
-    "pos": 1,
-    "gf": 2.5,
-    "ga": 0.9
-   },
-   "h2hPlayed": 4,
-   "pick": "A",
-   "margin": 16.2,
-   "xg": [
-    1.35,
-    2.1
-   ],
-   "goals": 3.45,
-   "over": true,
-   "thin": false,
-   "tuned": {
-    "pick": "A",
-    "margin": 4.75,
-    "pts": [
-     5,
-     9.75
-    ],
-    "br": [
-     {
-      "form": 2,
-      "venueForm": 2,
-      "position": 0,
-      "h2h": 0,
-      "home": 3
-     },
-     {
-      "form": 4,
-      "venueForm": 4,
-      "position": 11.5,
-      "h2h": 2
-     }
-    ]
-   },
-   "madeAt": "2026-12-21T07:29:05.950Z"
-  },
-  {
    "id": "s-4ggonyq5rlzbwhpypxwgxn7dg",
    "lg": "portuguese-primeira-liga",
    "ko": "2026-12-22T18:45:00Z",
@@ -3550,7 +3262,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-21T07:29:05.950Z"
+   "madeAt": "2026-12-21T22:51:40.024Z"
   },
   {
    "id": "s-18byzq89uf3a5noswyudeblzo",
@@ -3622,7 +3334,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-21T07:29:05.950Z"
+   "madeAt": "2026-12-21T22:51:40.025Z"
   },
   {
    "id": "s-4i1iuq76swiwb86idep9khdec",
@@ -3698,7 +3410,7 @@
     "side": "H",
     "gap": 12
    },
-   "madeAt": "2026-12-21T07:29:05.950Z"
+   "madeAt": "2026-12-21T22:51:40.025Z"
   },
   {
    "id": "s-3ek12rcjtoizq8gh85m0d8e1g",
@@ -3770,7 +3482,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-21T07:29:05.951Z"
+   "madeAt": "2026-12-21T22:51:40.025Z"
   },
   {
    "id": "s-3ev0fgnhdyvl4v9vgt0hd92j8",
@@ -3842,7 +3554,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-21T07:29:05.951Z"
+   "madeAt": "2026-12-21T22:51:40.025Z"
   },
   {
    "id": "s-3mgbvz5szgc6u7efrz4gisdn8",
@@ -3914,7 +3626,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-21T07:29:05.951Z"
+   "madeAt": "2026-12-21T22:51:40.025Z"
   },
   {
    "id": "s-3nw762erta73j0lehsryj3b4k",
@@ -3990,7 +3702,7 @@
     "side": "H",
     "gap": 15.75
    },
-   "madeAt": "2026-12-21T07:29:05.951Z"
+   "madeAt": "2026-12-21T22:51:40.026Z"
   },
   {
    "id": "s-38psbxk71rmlq7ql448ry28lw",
@@ -4062,7 +3774,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-21T07:29:05.951Z"
+   "madeAt": "2026-12-21T22:51:40.026Z"
   },
   {
    "id": "s-39c9slc93ap913vw6vy9uo93o",
@@ -4138,7 +3850,7 @@
     "side": "H",
     "gap": 11.75
    },
-   "madeAt": "2026-12-21T07:29:05.952Z"
+   "madeAt": "2026-12-21T22:51:40.026Z"
   }
  ]
 }
