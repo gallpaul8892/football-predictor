@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T07:26:17.466Z",
+ "generatedAt": "2026-12-22T22:51:14.001Z",
  "today": "2026-12-22",
  "window": [
   "2026-12-22",
@@ -113,150 +113,6 @@
   }
  },
  "upcoming": [
-  {
-   "id": "s-4ggonyq5rlzbwhpypxwgxn7dg",
-   "lg": "portuguese-primeira-liga",
-   "ko": "2026-12-22T18:45:00Z",
-   "day": "2026-12-22",
-   "home": {
-    "id": "sporting-braga",
-    "name": "Sporting Braga",
-    "pts": 11.5,
-    "br": {
-     "form": 5,
-     "venueForm": 6.5,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "WDLLLWWDWL",
-    "venue": "WDDDWWLLWW",
-    "pos": 7,
-    "gf": 1.3,
-    "ga": 1.2
-   },
-   "away": {
-    "id": "e7u3mygqhm9cwdarcsm03t6d1",
-    "name": "Académico de Viseu",
-    "pts": 10.5,
-    "br": {
-     "form": 6.5,
-     "venueForm": 4,
-     "position": 0,
-     "h2h": 0
-    },
-    "form": "WWWWWWLLLD",
-    "venue": "DDWWWLL",
-    "pos": 8,
-    "gf": 1.4,
-    "ga": 1.1
-   },
-   "h2hPlayed": 0,
-   "pick": "D",
-   "margin": 1,
-   "xg": [
-    1.2,
-    1.3
-   ],
-   "goals": 2.5,
-   "over": false,
-   "thin": false,
-   "tuned": {
-    "pick": "H",
-    "margin": 5,
-    "pts": [
-     6,
-     1
-    ],
-    "br": [
-     {
-      "form": 3,
-      "venueForm": 3,
-      "position": 0,
-      "h2h": 0,
-      "home": 3
-     },
-     {
-      "form": 1,
-      "venueForm": 3,
-      "position": 0,
-      "h2h": 0
-     }
-    ]
-   },
-   "madeAt": "2026-12-22T07:26:17.446Z"
-  },
-  {
-   "id": "s-18byzq89uf3a5noswyudeblzo",
-   "lg": "league-one",
-   "ko": "2026-12-22T19:45:00Z",
-   "day": "2026-12-22",
-   "home": {
-    "id": "mansfield-town",
-    "name": "Mansfield Town",
-    "pts": 10.5,
-    "br": {
-     "form": 4,
-     "venueForm": 5.5,
-     "position": 0,
-     "h2h": 1
-    },
-    "form": "DWWLDDLLLD",
-    "venue": "WWWDWDLDLL",
-    "pos": 19,
-    "gf": 1.1,
-    "ga": 1.1
-   },
-   "away": {
-    "id": "leyton-orient",
-    "name": "Leyton Orient",
-    "pts": 13.2,
-    "br": {
-     "form": 5.5,
-     "venueForm": 4,
-     "position": 1.7,
-     "h2h": 2
-    },
-    "form": "DWLLWWWWLL",
-    "venue": "LLWWDDLLWL",
-    "pos": 11,
-    "gf": 1.4,
-    "ga": 0.8
-   },
-   "h2hPlayed": 4,
-   "pick": "A",
-   "margin": 2.7,
-   "xg": [
-    0.95,
-    1.25
-   ],
-   "goals": 2.2,
-   "over": false,
-   "thin": false,
-   "tuned": {
-    "pick": "A",
-    "margin": 1.25,
-    "pts": [
-     3,
-     4.25
-    ],
-    "br": [
-     {
-      "form": 0,
-      "venueForm": 0,
-      "position": 0,
-      "h2h": 1,
-      "home": 3
-     },
-     {
-      "form": 3,
-      "venueForm": 1,
-      "position": 2.5,
-      "h2h": 2
-     }
-    ]
-   },
-   "madeAt": "2026-12-22T07:26:17.446Z"
-  },
   {
    "id": "s-4i1iuq76swiwb86idep9khdec",
    "lg": "portuguese-primeira-liga",
@@ -403,7 +259,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-22T07:26:17.447Z"
+   "madeAt": "2026-12-22T22:51:13.982Z"
   },
   {
    "id": "s-38psbxk71rmlq7ql448ry28lw",
@@ -475,7 +331,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-22T07:26:17.447Z"
+   "madeAt": "2026-12-22T22:51:13.982Z"
   },
   {
    "id": "s-39c9slc93ap913vw6vy9uo93o",
@@ -551,7 +407,7 @@
     "side": "H",
     "gap": 11.75
    },
-   "madeAt": "2026-12-22T07:26:17.447Z"
+   "madeAt": "2026-12-22T22:51:13.982Z"
   },
   {
    "id": "s-3ev0fgnhdyvl4v9vgt0hd92j8",
@@ -623,7 +479,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-22T07:26:17.447Z"
+   "madeAt": "2026-12-22T22:51:13.982Z"
   },
   {
    "id": "s-3mgbvz5szgc6u7efrz4gisdn8",
@@ -695,7 +551,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-22T07:26:17.447Z"
+   "madeAt": "2026-12-22T22:51:13.982Z"
   },
   {
    "id": "s-3nw762erta73j0lehsryj3b4k",
@@ -771,7 +627,7 @@
     "side": "H",
     "gap": 15.75
    },
-   "madeAt": "2026-12-22T07:26:17.447Z"
+   "madeAt": "2026-12-22T22:51:13.982Z"
   }
  ],
  "review": {
@@ -3917,18 +3773,18 @@
   ]
  },
  "overall": {
-  "n": 701,
+  "n": 703,
   "correct": 345,
-  "ouN": 701,
-  "ouCorrect": 402,
-  "pct": 49.2,
+  "ouN": 703,
+  "ouCorrect": 403,
+  "pct": 49.1,
   "ouPct": 57.3
  },
  "overallTuned": {
-  "n": 701,
-  "correct": 355,
-  "ouN": 701,
-  "ouCorrect": 402,
+  "n": 703,
+  "correct": 356,
+  "ouN": 703,
+  "ouCorrect": 403,
   "pct": 50.6,
   "ouPct": 57.3
  },
