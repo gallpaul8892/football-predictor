@@ -1,14 +1,14 @@
 {
  "overall": {
-  "n": 703,
-  "correct": 345,
-  "ouN": 703,
-  "ouCorrect": 403,
+  "n": 704,
+  "correct": 346,
+  "ouN": 704,
+  "ouCorrect": 404,
   "pct": 49.1,
-  "ouPct": 57.3
+  "ouPct": 57.4
  },
  "actualDist": {
-  "H": 295,
+  "H": 296,
   "D": 184,
   "A": 224
  },
@@ -118,22 +118,22 @@
    "ouPct": 52.4
   },
   "portuguese-primeira-liga": {
-   "n": 35,
-   "correct": 17,
-   "ouN": 35,
-   "ouCorrect": 21,
-   "pct": 48.6,
-   "ouPct": 60
+   "n": 36,
+   "correct": 18,
+   "ouN": 36,
+   "ouCorrect": 22,
+   "pct": 50,
+   "ouPct": 61.1
   }
  },
  "byPick": {
   "H": {
-   "n": 359,
-   "correct": 198,
-   "ouN": 359,
-   "ouCorrect": 194,
-   "pct": 55.2,
-   "ouPct": 54
+   "n": 360,
+   "correct": 199,
+   "ouN": 360,
+   "ouCorrect": 195,
+   "pct": 55.3,
+   "ouPct": 54.2
   },
   "D": {
    "n": 56,
@@ -170,12 +170,12 @@
    "ouPct": 57.1
   },
   "11+": {
-   "n": 234,
-   "correct": 135,
-   "ouN": 234,
-   "ouCorrect": 131,
-   "pct": 57.7,
-   "ouPct": 56
+   "n": 235,
+   "correct": 136,
+   "ouN": 235,
+   "ouCorrect": 132,
+   "pct": 57.9,
+   "ouPct": 56.2
   },
   "4-6": {
    "n": 157,
@@ -242,12 +242,12 @@
   },
   {
    "week": "2026-12-21",
-   "n": 6,
-   "correct": 2,
-   "ouN": 6,
-   "ouCorrect": 4,
-   "pct": 33.3,
-   "ouPct": 66.7
+   "n": 7,
+   "correct": 3,
+   "ouN": 7,
+   "ouCorrect": 5,
+   "pct": 42.9,
+   "ouPct": 71.4
   }
  ],
  "byTeam": {
@@ -3463,16 +3463,16 @@
    "backedPct": 50
   },
   "22mo7qbsnyi8wtucpvhgvhw2q": {
-   "n": 3,
-   "correct": 1,
-   "ouN": 3,
-   "ouCorrect": 2,
+   "n": 4,
+   "correct": 2,
+   "ouN": 4,
+   "ouCorrect": 3,
    "name": "Estoril",
    "lg": "portuguese-primeira-liga",
    "backedN": 0,
    "backedCorrect": 0,
-   "pct": 33.3,
-   "ouPct": 66.7,
+   "pct": 50,
+   "ouPct": 75,
    "backedPct": null
   },
   "fc-porto": {
@@ -3489,16 +3489,16 @@
    "backedPct": 75
   },
   "sporting-lisbon": {
-   "n": 3,
-   "correct": 3,
-   "ouN": 3,
-   "ouCorrect": 1,
+   "n": 4,
+   "correct": 4,
+   "ouN": 4,
+   "ouCorrect": 2,
    "name": "Sporting CP",
    "lg": "portuguese-primeira-liga",
-   "backedN": 2,
-   "backedCorrect": 2,
+   "backedN": 3,
+   "backedCorrect": 3,
    "pct": 100,
-   "ouPct": 33.3,
+   "ouPct": 50,
    "backedPct": 100
   },
   "ewsf6evtguu9j7k6js4tlgl89": {
@@ -3608,15 +3608,15 @@
  },
  "tuned": {
   "overall": {
-   "n": 703,
-   "correct": 356,
-   "ouN": 703,
-   "ouCorrect": 403,
-   "pct": 50.6,
-   "ouPct": 57.3
+   "n": 704,
+   "correct": 357,
+   "ouN": 704,
+   "ouCorrect": 404,
+   "pct": 50.7,
+   "ouPct": 57.4
   },
   "actualDist": {
-   "H": 295,
+   "H": 296,
    "D": 184,
    "A": 224
   },
@@ -3726,22 +3726,22 @@
     "ouPct": 52.4
    },
    "portuguese-primeira-liga": {
-    "n": 35,
-    "correct": 15,
-    "ouN": 35,
-    "ouCorrect": 21,
-    "pct": 42.9,
-    "ouPct": 60
+    "n": 36,
+    "correct": 16,
+    "ouN": 36,
+    "ouCorrect": 22,
+    "pct": 44.4,
+    "ouPct": 61.1
    }
   },
   "byPick": {
    "H": {
-    "n": 498,
-    "correct": 251,
-    "ouN": 498,
-    "ouCorrect": 281,
-    "pct": 50.4,
-    "ouPct": 56.4
+    "n": 499,
+    "correct": 252,
+    "ouN": 499,
+    "ouCorrect": 282,
+    "pct": 50.5,
+    "ouPct": 56.5
    },
    "A": {
     "n": 183,
@@ -3786,12 +3786,12 @@
     "ouPct": 57.9
    },
    "11+": {
-    "n": 46,
-    "correct": 27,
-    "ouN": 46,
-    "ouCorrect": 25,
-    "pct": 58.7,
-    "ouPct": 54.3
+    "n": 47,
+    "correct": 28,
+    "ouN": 47,
+    "ouCorrect": 26,
+    "pct": 59.6,
+    "ouPct": 55.3
    },
    "0-1": {
     "n": 112,
@@ -3850,12 +3850,12 @@
    },
    {
     "week": "2026-12-21",
-    "n": 6,
-    "correct": 4,
-    "ouN": 6,
-    "ouCorrect": 4,
-    "pct": 66.7,
-    "ouPct": 66.7
+    "n": 7,
+    "correct": 5,
+    "ouN": 7,
+    "ouCorrect": 5,
+    "pct": 71.4,
+    "ouPct": 71.4
    }
   ],
   "byTeam": {
@@ -7071,16 +7071,16 @@
     "backedPct": 33.3
    },
    "22mo7qbsnyi8wtucpvhgvhw2q": {
-    "n": 3,
-    "correct": 2,
-    "ouN": 3,
-    "ouCorrect": 2,
+    "n": 4,
+    "correct": 3,
+    "ouN": 4,
+    "ouCorrect": 3,
     "name": "Estoril",
     "lg": "portuguese-primeira-liga",
     "backedN": 0,
     "backedCorrect": 0,
-    "pct": 66.7,
-    "ouPct": 66.7,
+    "pct": 75,
+    "ouPct": 75,
     "backedPct": null
    },
    "fc-porto": {
@@ -7097,16 +7097,16 @@
     "backedPct": 75
    },
    "sporting-lisbon": {
-    "n": 3,
-    "correct": 2,
-    "ouN": 3,
-    "ouCorrect": 1,
+    "n": 4,
+    "correct": 3,
+    "ouN": 4,
+    "ouCorrect": 2,
     "name": "Sporting CP",
     "lg": "portuguese-primeira-liga",
-    "backedN": 1,
-    "backedCorrect": 1,
-    "pct": 66.7,
-    "ouPct": 33.3,
+    "backedN": 2,
+    "backedCorrect": 2,
+    "pct": 75,
+    "ouPct": 50,
     "backedPct": 100
    },
    "ewsf6evtguu9j7k6js4tlgl89": {
@@ -7217,15 +7217,15 @@
  },
  "bankers": {
   "overall": {
-   "n": 120,
-   "correct": 99,
-   "ouN": 120,
-   "ouCorrect": 67,
-   "pct": 82.5,
-   "ouPct": 55.8
+   "n": 121,
+   "correct": 100,
+   "ouN": 121,
+   "ouCorrect": 68,
+   "pct": 82.6,
+   "ouPct": 56.2
   },
   "actualDist": {
-   "H": 66,
+   "H": 67,
    "D": 27,
    "A": 27
   },
@@ -7311,12 +7311,12 @@
     "ouPct": 72.7
    },
    "portuguese-primeira-liga": {
-    "n": 6,
-    "correct": 5,
-    "ouN": 6,
-    "ouCorrect": 4,
-    "pct": 83.3,
-    "ouPct": 66.7
+    "n": 7,
+    "correct": 6,
+    "ouN": 7,
+    "ouCorrect": 5,
+    "pct": 85.7,
+    "ouPct": 71.4
    },
    "scottish-league-one": {
     "n": 4,
@@ -7345,12 +7345,12 @@
   },
   "byPick": {
    "H": {
-    "n": 110,
-    "correct": 90,
-    "ouN": 110,
-    "ouCorrect": 62,
-    "pct": 81.8,
-    "ouPct": 56.4
+    "n": 111,
+    "correct": 91,
+    "ouN": 111,
+    "ouCorrect": 63,
+    "pct": 82,
+    "ouPct": 56.8
    },
    "A": {
     "n": 10,
@@ -7363,12 +7363,12 @@
   },
   "byMargin": {
    "11+": {
-    "n": 46,
-    "correct": 36,
-    "ouN": 46,
-    "ouCorrect": 25,
-    "pct": 78.3,
-    "ouPct": 54.3
+    "n": 47,
+    "correct": 37,
+    "ouN": 47,
+    "ouCorrect": 26,
+    "pct": 78.7,
+    "ouPct": 55.3
    },
    "7-10": {
     "n": 74,
@@ -7424,6 +7424,15 @@
     "ouCorrect": 8,
     "pct": 100,
     "ouPct": 72.7
+   },
+   {
+    "week": "2026-12-21",
+    "n": 1,
+    "correct": 1,
+    "ouN": 1,
+    "ouCorrect": 1,
+    "pct": 100,
+    "ouPct": 100
    }
   ],
   "byTeam": {
@@ -8988,16 +8997,16 @@
     "backedPct": 100
    },
    "22mo7qbsnyi8wtucpvhgvhw2q": {
-    "n": 1,
-    "correct": 1,
-    "ouN": 1,
-    "ouCorrect": 0,
+    "n": 2,
+    "correct": 2,
+    "ouN": 2,
+    "ouCorrect": 1,
     "name": "Estoril",
     "lg": "portuguese-primeira-liga",
     "backedN": 0,
     "backedCorrect": 0,
     "pct": 100,
-    "ouPct": 0,
+    "ouPct": 50,
     "backedPct": null
    },
    "rangers": {
@@ -9027,14 +9036,14 @@
     "backedPct": null
    },
    "sporting-lisbon": {
-    "n": 1,
-    "correct": 1,
-    "ouN": 1,
-    "ouCorrect": 1,
+    "n": 2,
+    "correct": 2,
+    "ouN": 2,
+    "ouCorrect": 2,
     "name": "Sporting CP",
     "lg": "portuguese-primeira-liga",
-    "backedN": 1,
-    "backedCorrect": 1,
+    "backedN": 2,
+    "backedCorrect": 2,
     "pct": 100,
     "ouPct": 100,
     "backedPct": 100
@@ -9574,5 +9583,5 @@
    }
   }
  },
- "generatedAt": "2026-12-22T22:51:13.996Z"
+ "generatedAt": "2026-12-23T07:28:05.702Z"
 }
