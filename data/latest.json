@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-24T22:52:35.613Z",
- "today": "2026-12-24",
+ "generatedAt": "2026-12-25T07:26:54.713Z",
+ "today": "2026-12-25",
  "window": [
-  "2026-12-24",
-  "2026-12-27"
+  "2026-12-25",
+  "2026-12-28"
  ],
  "leagues": [
   {
@@ -183,7 +183,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.592Z"
+   "madeAt": "2026-12-25T07:26:54.692Z"
   },
   {
    "id": "s-2si4at741vdp2d6nxhbbgja50",
@@ -259,7 +259,7 @@
     "side": "H",
     "gap": 9.25
    },
-   "madeAt": "2026-12-24T22:52:35.591Z"
+   "madeAt": "2026-12-25T07:26:54.691Z"
   },
   {
    "id": "s-2ur1z4cl8ab6h0zcod3w6tl3o",
@@ -331,7 +331,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.591Z"
+   "madeAt": "2026-12-25T07:26:54.691Z"
   },
   {
    "id": "s-5ffrow0svll0h4kpb0z4e347o",
@@ -403,7 +403,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.591Z"
+   "madeAt": "2026-12-25T07:26:54.691Z"
   },
   {
    "id": "s-9dwb0vkhvoa272sss6bpgvm6s",
@@ -475,7 +475,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.592Z"
+   "madeAt": "2026-12-25T07:26:54.692Z"
   },
   {
    "id": "s-9ev3excwd5cv61rbyf1uyy7tg",
@@ -547,7 +547,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.592Z"
+   "madeAt": "2026-12-25T07:26:54.692Z"
   },
   {
    "id": "s-1rqu0dvo6obwntmjgla2mf578",
@@ -619,7 +619,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.592Z"
+   "madeAt": "2026-12-25T07:26:54.692Z"
   },
   {
    "id": "s-1s25u4wemy39rnty2rn00hogk",
@@ -691,7 +691,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-1sdfrcaxszw68g2a5jx7diolw",
@@ -763,7 +763,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-1sonc5bsrmnj1b5m3y69ljk7o",
@@ -835,7 +835,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-1szwed8icjuqkqyusmh8tb0us",
@@ -907,7 +907,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-1tng5gbuz7wtrwpqhuae02cyc",
@@ -983,7 +983,7 @@
     "side": "H",
     "gap": 9.5
    },
-   "madeAt": "2026-12-24T22:52:35.596Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-1tymb2wpvxkjw8rett04ix7h0",
@@ -1055,7 +1055,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.596Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-1uahpen0u6uw1439vvyzhhyj8",
@@ -1127,7 +1127,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.596Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-1um0ziduohoc3p4nbopig3od0",
@@ -1203,7 +1203,7 @@
     "side": "H",
     "gap": 8
    },
-   "madeAt": "2026-12-24T22:52:35.596Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
   },
   {
    "id": "s-1uxdxi6lf9ykavmeigmg8o1lg",
@@ -1275,7 +1275,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.596Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
   },
   {
    "id": "s-1v8lt04ijwkmh9bmvg6ub4kyc",
@@ -1347,7 +1347,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.596Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
   },
   {
    "id": "s-2kycn0rmxtcmbtdxeoyd1ugwk",
@@ -1419,7 +1419,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.594Z"
+   "madeAt": "2026-12-25T07:26:54.694Z"
   },
   {
    "id": "s-2l9y2u7mvb02g25w4uda3wjkk",
@@ -1491,7 +1491,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.594Z"
+   "madeAt": "2026-12-25T07:26:54.694Z"
   },
   {
    "id": "s-2lm4vjf9zqz5aprdy5yz2hv6c",
@@ -1563,7 +1563,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.594Z"
+   "madeAt": "2026-12-25T07:26:54.694Z"
   },
   {
    "id": "s-2lxl9cibhwejti1n50dbax6ok",
@@ -1639,7 +1639,7 @@
     "side": "H",
     "gap": 13.75
    },
-   "madeAt": "2026-12-24T22:52:35.594Z"
+   "madeAt": "2026-12-25T07:26:54.694Z"
   },
   {
    "id": "s-2m9e2zcte10pgiffbcbue5pg4",
@@ -1711,7 +1711,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.594Z"
+   "madeAt": "2026-12-25T07:26:54.694Z"
   },
   {
    "id": "s-2ml3hy3i6avhmracrscsy2e50",
@@ -1787,7 +1787,7 @@
     "side": "H",
     "gap": 9.25
    },
-   "madeAt": "2026-12-24T22:52:35.594Z"
+   "madeAt": "2026-12-25T07:26:54.694Z"
   },
   {
    "id": "s-2mwnuo5nzqzl14l2dctvs7pqs",
@@ -1859,7 +1859,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.594Z"
+   "madeAt": "2026-12-25T07:26:54.694Z"
   },
   {
    "id": "s-2n8b8w7sl9y290z2j4qmkg4d0",
@@ -1931,7 +1931,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.594Z"
+   "madeAt": "2026-12-25T07:26:54.694Z"
   },
   {
    "id": "s-2njxnnwegxmefhlh33mym9vkk",
@@ -2003,7 +2003,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.594Z"
+   "madeAt": "2026-12-25T07:26:54.694Z"
   },
   {
    "id": "s-2nvhdexussf4f0w2fo1ywxfro",
@@ -2079,7 +2079,7 @@
     "side": "H",
     "gap": 9.5
    },
-   "madeAt": "2026-12-24T22:52:35.594Z"
+   "madeAt": "2026-12-25T07:26:54.694Z"
   },
   {
    "id": "s-2o72cd4vqpva1c4bv0e53p0k4",
@@ -2151,7 +2151,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.594Z"
+   "madeAt": "2026-12-25T07:26:54.694Z"
   },
   {
    "id": "s-2oijto4369u8gkmd785ijqntg",
@@ -2223,7 +2223,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.594Z"
+   "madeAt": "2026-12-25T07:26:54.694Z"
   },
   {
    "id": "s-2okhjpm3igql0asgt8d2ruhas",
@@ -2295,7 +2295,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-2owg4bbhriwlzcnh2n6ishkic",
@@ -2367,7 +2367,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-2p8j9vqfnj04j590phzkdtzis",
@@ -2439,7 +2439,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-2pevxt30q803rd1w7lmnnp7o4",
@@ -2515,7 +2515,7 @@
     "side": "H",
     "gap": 10.75
    },
-   "madeAt": "2026-12-24T22:52:35.596Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
   },
   {
    "id": "s-2pkg11ub4zsthurniyvd02tjo",
@@ -2591,7 +2591,7 @@
     "side": "H",
     "gap": 10.5
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-2pr98ijn0kioaeqpjwrbomec4",
@@ -2663,7 +2663,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.596Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
   },
   {
    "id": "s-2pwcg0me5cz25dwwlvuujz384",
@@ -2735,7 +2735,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-2q3nntl573qmyd4t6xcgvb9xw",
@@ -2807,7 +2807,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.596Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
   },
   {
    "id": "s-2q89oi70nfswxm1d1mrb9npjo",
@@ -2879,7 +2879,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-2qk644nq4hwu0n5g48yntm0pg",
@@ -2951,7 +2951,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-2qw2t8q6ufgkg37aoxa3ix89g",
@@ -3023,7 +3023,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-2r4x43geppd2vie6wit4oqexg",
@@ -3095,7 +3095,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.596Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
   },
   {
    "id": "s-2r7zp0er1s7awnybagmkvidxw",
@@ -3167,7 +3167,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-2rk55gsmu3km6pxdpqvsdy0wk",
@@ -3239,7 +3239,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-2rw35ra8356j22cui4ub9lc7o",
@@ -3311,7 +3311,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-2s6huzqwy2ywb2xsoowlz1u6s",
@@ -3383,7 +3383,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.592Z"
+   "madeAt": "2026-12-25T07:26:54.692Z"
   },
   {
    "id": "s-2s823n5eo8q0i8wy03e56ii38",
@@ -3455,7 +3455,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-2stlixvo5hvekddqcweok44yc",
@@ -3527,7 +3527,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.592Z"
+   "madeAt": "2026-12-25T07:26:54.694Z"
   },
   {
    "id": "s-2t51vvt8rb9bjqsfvtb80knx0",
@@ -3599,7 +3599,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.594Z"
+   "madeAt": "2026-12-25T07:26:54.694Z"
   },
   {
    "id": "s-2tgfu7kc682ld108nzv1vmej8",
@@ -3671,7 +3671,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.594Z"
+   "madeAt": "2026-12-25T07:26:54.694Z"
   },
   {
    "id": "s-2ts0ofhot4b43p48qwb16ufx0",
@@ -3743,7 +3743,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.594Z"
+   "madeAt": "2026-12-25T07:26:54.694Z"
   },
   {
    "id": "s-2u3k9zgs8g5zrxwzc6ojqv95g",
@@ -3815,7 +3815,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.594Z"
+   "madeAt": "2026-12-25T07:26:54.694Z"
   },
   {
    "id": "s-2ufisjzhtthwa8h0056zyskr8",
@@ -3887,7 +3887,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.594Z"
+   "madeAt": "2026-12-25T07:26:54.694Z"
   },
   {
    "id": "s-2v2jk4wadjrus7ofhdksh0wlw",
@@ -3959,7 +3959,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.594Z"
+   "madeAt": "2026-12-25T07:26:54.694Z"
   },
   {
    "id": "s-2vdyw49ahcplb43i8cya97uac",
@@ -4031,7 +4031,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.594Z"
+   "madeAt": "2026-12-25T07:26:54.694Z"
   },
   {
    "id": "s-2vpohttangt09vrc56zen7xuc",
@@ -4103,7 +4103,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.594Z"
+   "madeAt": "2026-12-25T07:26:54.694Z"
   },
   {
    "id": "s-38eloksks4bt35t3z90u202dw",
@@ -4175,7 +4175,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.596Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
   },
   {
    "id": "s-391024jcs4j9u7x0enlw1op3o",
@@ -4247,7 +4247,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.596Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
   },
   {
    "id": "s-39ngpen7z0fbfg1w0mylhti50",
@@ -4319,7 +4319,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.596Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
   },
   {
    "id": "s-3f5z3mtixvbe2002tt96dfdas",
@@ -4395,7 +4395,7 @@
     "side": "H",
     "gap": 10
    },
-   "madeAt": "2026-12-24T22:52:35.596Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
   },
   {
    "id": "s-3fgyji29rfohqzb7mfdsil05w",
@@ -4467,7 +4467,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.596Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
   },
   {
    "id": "s-3frxz2f9pzag212g5g70eygic",
@@ -4543,7 +4543,7 @@
     "side": "H",
     "gap": 15.25
    },
-   "madeAt": "2026-12-24T22:52:35.596Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
   },
   {
    "id": "s-3mta1tzmkuxm2bhj8pvcszitw",
@@ -4615,7 +4615,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.596Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
   },
   {
    "id": "s-3n69t4sky60vurntnmw400zys",
@@ -4691,7 +4691,7 @@
     "side": "H",
     "gap": 10.75
    },
-   "madeAt": "2026-12-24T22:52:35.596Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
   },
   {
    "id": "s-3njbkcu2tksn75r2zz20f7od0",
@@ -4763,7 +4763,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.596Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
   },
   {
    "id": "s-5gh2922vm05hyo8y0y5o4s6xg",
@@ -4835,7 +4835,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.592Z"
+   "madeAt": "2026-12-25T07:26:54.692Z"
   },
   {
    "id": "s-5gtu6qmzu4mcv4iiv79gp6az8",
@@ -4907,7 +4907,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.592Z"
+   "madeAt": "2026-12-25T07:26:54.692Z"
   },
   {
    "id": "s-5hiibs83bel1lssctvx4hgg0k",
@@ -4979,7 +4979,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.592Z"
+   "madeAt": "2026-12-25T07:26:54.692Z"
   },
   {
    "id": "s-5ijft6cqa328msiqynqry2exg",
@@ -5051,7 +5051,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.592Z"
+   "madeAt": "2026-12-25T07:26:54.692Z"
   },
   {
    "id": "s-9e7xjbjib9tv5qdjtxjioj9ck",
@@ -5123,7 +5123,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-9ejji7lx5w0a8to85k82i6k9g",
@@ -5199,7 +5199,7 @@
     "side": "H",
     "gap": 12
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-9f6o7wwjg45yahhyblyw6to9g",
@@ -5271,7 +5271,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-9fi692gespnqglaihpikzlvkk",
@@ -5343,7 +5343,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-9ftqoqruwu2tirmst6diwxfro",
@@ -5415,7 +5415,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-9g5ap5nyrvppaou1r5s5nqu50",
@@ -5487,7 +5487,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-9gh0ttkrbw9wvs7m0rs388vmc",
@@ -5559,7 +5559,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-9gsn582e1lfn6lz0idqon2w44",
@@ -5631,7 +5631,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-9h47z8iw8ukctd6ax1wq6e6fo",
@@ -5707,7 +5707,7 @@
     "side": "H",
     "gap": 8.25
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-9hfvoohpvx1mgi95wqx5nx2j8",
@@ -5779,7 +5779,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.595Z"
+   "madeAt": "2026-12-25T07:26:54.695Z"
   },
   {
    "id": "s-5h67xupg12axj9m0v6e9t4ro4",
@@ -5851,7 +5851,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.596Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
   },
   {
    "id": "s-2qsiaus69efotjvm73c2vrdw4",
@@ -5923,7 +5923,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.596Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
   },
   {
    "id": "s-5i74bt2qby9nu2j4gxiauo1zo",
@@ -5995,7 +5995,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.596Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
   },
   {
    "id": "s-2qg1b6dngn3tljpoff90wocno",
@@ -6071,7 +6071,7 @@
     "side": "H",
     "gap": 9.25
    },
-   "madeAt": "2026-12-24T22:52:35.596Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
   },
   {
    "id": "s-5fsam5dr4sedvr99z8il9rfv8",
@@ -6143,7 +6143,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.597Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
   },
   {
    "id": "s-4kacsmrw0apjterfgtswregic",
@@ -6215,7 +6215,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.597Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
   },
   {
    "id": "s-5hus55kbhcz9ubuaihuqahudw",
@@ -6287,7 +6287,7 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.597Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
   },
   {
    "id": "s-5g4ndt2olustigl6demznb95g",
@@ -6359,27 +6359,1699 @@
      }
     ]
    },
-   "madeAt": "2026-12-24T22:52:35.597Z"
+   "madeAt": "2026-12-25T07:26:54.696Z"
+  },
+  {
+   "id": "s-9i37iccu8bc8lp93z52cwzxuc",
+   "lg": "national-league",
+   "ko": "2026-12-28T15:00:00Z",
+   "day": "2026-12-28",
+   "home": {
+    "id": "altrincham",
+    "name": "Altrincham",
+    "pts": 12.5,
+    "br": {
+     "form": 4.5,
+     "venueForm": 8,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "WDLLLWDDLW",
+    "venue": "WWWWWDLWDW",
+    "pos": 9,
+    "gf": 1.2,
+    "ga": 1.5
+   },
+   "away": {
+    "id": "barrow",
+    "name": "Barrow",
+    "pts": 16.2,
+    "br": {
+     "form": 8,
+     "venueForm": 7.5,
+     "position": 0.7,
+     "h2h": 0
+    },
+    "form": "WWWDWLWWWD",
+    "venue": "DDLWWWWWWD",
+    "pos": 8,
+    "gf": 1.8,
+    "ga": 0.9
+   },
+   "h2hPlayed": 0,
+   "pick": "A",
+   "margin": 3.7,
+   "xg": [
+    1.05,
+    1.65
+   ],
+   "goals": 2.7,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 1.5,
+    "pts": [
+     5,
+     3.5
+    ],
+    "br": [
+     {
+      "form": 2,
+      "venueForm": 2,
+      "position": 0,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 3,
+      "venueForm": 4,
+      "position": 1,
+      "h2h": 0
+     }
+    ]
+   },
+   "madeAt": "2026-12-25T07:26:54.697Z"
+  },
+  {
+   "id": "s-9irbi0b0ht609o4okkuut91qs",
+   "lg": "national-league",
+   "ko": "2026-12-28T15:00:00Z",
+   "day": "2026-12-28",
+   "home": {
+    "id": "carlisle-united",
+    "name": "Carlisle United",
+    "pts": 20.7,
+    "br": {
+     "form": 8.5,
+     "venueForm": 6.5,
+     "position": 4.7,
+     "h2h": 1
+    },
+    "form": "DWWWWWLWWW",
+    "venue": "WDDLDWWLWW",
+    "pos": 3,
+    "gf": 2.3,
+    "ga": 0.8
+   },
+   "away": {
+    "id": "hartlepool-united",
+    "name": "Hartlepool United",
+    "pts": 10,
+    "br": {
+     "form": 5.5,
+     "venueForm": 3.5,
+     "position": 0,
+     "h2h": 1
+    },
+    "form": "WLLDWWLWDD",
+    "venue": "LLLLWLLWWD",
+    "pos": 18,
+    "gf": 1.7,
+    "ga": 1.4
+   },
+   "h2hPlayed": 2,
+   "pick": "H",
+   "margin": 10.7,
+   "xg": [
+    1.85,
+    1.25
+   ],
+   "goals": 3.1,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 8.5,
+    "pts": [
+     10.5,
+     2
+    ],
+    "br": [
+     {
+      "form": 4,
+      "venueForm": 4,
+      "position": 7,
+      "h2h": 1,
+      "home": 3
+     },
+     {
+      "form": 2,
+      "venueForm": 2,
+      "position": 0,
+      "h2h": 1
+     }
+    ]
+   },
+   "banker": {
+    "side": "H",
+    "gap": 8.5
+   },
+   "madeAt": "2026-12-25T07:26:54.697Z"
+  },
+  {
+   "id": "s-9hrhebwzm13zxhaxje7y2hz4k",
+   "lg": "national-league",
+   "ko": "2026-12-28T15:00:00Z",
+   "day": "2026-12-28",
+   "home": {
+    "id": "afc-fylde",
+    "name": "Fylde",
+    "pts": 22.3,
+    "br": {
+     "form": 6.5,
+     "venueForm": 5.5,
+     "position": 9.3,
+     "h2h": 1
+    },
+    "form": "WLWWWDLLWW",
+    "venue": "WDLLWWWLLW",
+    "pos": 7,
+    "gf": 1.9,
+    "ga": 1.7
+   },
+   "away": {
+    "id": "gateshead",
+    "name": "Gateshead",
+    "pts": 3.5,
+    "br": {
+     "form": 2.5,
+     "venueForm": 1,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "LLLLLWLWDL",
+    "venue": "LLLLLLLWLL",
+    "pos": 24,
+    "gf": 1,
+    "ga": 2
+   },
+   "h2hPlayed": 2,
+   "pick": "H",
+   "margin": 18.8,
+   "xg": [
+    1.95,
+    1.35
+   ],
+   "goals": 3.3,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 10,
+    "pts": [
+     12,
+     2
+    ],
+    "br": [
+     {
+      "form": 2,
+      "venueForm": 3,
+      "position": 14,
+      "h2h": 1,
+      "home": 3
+     },
+     {
+      "form": 2,
+      "venueForm": 1,
+      "position": 0,
+      "h2h": 0
+     }
+    ]
+   },
+   "banker": {
+    "side": "H",
+    "gap": 10
+   },
+   "madeAt": "2026-12-25T07:26:54.697Z"
+  },
+  {
+   "id": "s-9j31ju85adhejh9nczrqvo4yc",
+   "lg": "national-league",
+   "ko": "2026-12-28T15:00:00Z",
+   "day": "2026-12-28",
+   "home": {
+    "id": "halifax",
+    "name": "Halifax Town",
+    "pts": 21.2,
+    "br": {
+     "form": 6.5,
+     "venueForm": 8,
+     "position": 6.7,
+     "h2h": 0
+    },
+    "form": "WDLWDWWLDW",
+    "venue": "WWWDDWLWWW",
+    "pos": 10,
+    "gf": 2.2,
+    "ga": 1.2
+   },
+   "away": {
+    "id": "scunthorpe-united",
+    "name": "Scunthorpe United",
+    "pts": 4.5,
+    "br": {
+     "form": 2,
+     "venueForm": 1.5,
+     "position": 0,
+     "h2h": 1
+    },
+    "form": "LLLLDLLWLD",
+    "venue": "LLWLLLLLLD",
+    "pos": 23,
+    "gf": 1.5,
+    "ga": 2.3
+   },
+   "h2hPlayed": 2,
+   "pick": "H",
+   "margin": 16.7,
+   "xg": [
+    2.25,
+    1.35
+   ],
+   "goals": 3.6,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 10,
+    "pts": [
+     11,
+     1
+    ],
+    "br": [
+     {
+      "form": 3,
+      "venueForm": 4,
+      "position": 10,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 1,
+      "venueForm": 0,
+      "position": 0,
+      "h2h": 1
+     }
+    ]
+   },
+   "banker": {
+    "side": "H",
+    "gap": 10
+   },
+   "madeAt": "2026-12-25T07:26:54.697Z"
+  },
+  {
+   "id": "s-9jqa3h1wxj6nc5r9mewga58us",
+   "lg": "national-league",
+   "ko": "2026-12-28T15:00:00Z",
+   "day": "2026-12-28",
+   "home": {
+    "id": "hornchurch",
+    "name": "Hornchurch",
+    "pts": 10,
+    "br": {
+     "form": 3,
+     "venueForm": 7,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "LLLWLDWLLD",
+    "venue": "WLWWWLWDWD",
+    "pos": 15,
+    "gf": 1,
+    "ga": 1.8
+   },
+   "away": {
+    "id": "boreham-wood",
+    "name": "Boreham Wood",
+    "pts": 24.7,
+    "br": {
+     "form": 8,
+     "venueForm": 8,
+     "position": 8.7,
+     "h2h": 0
+    },
+    "form": "WWWWDWWWDL",
+    "venue": "WWDWWWWDWL",
+    "pos": 1,
+    "gf": 2.6,
+    "ga": 1.3
+   },
+   "h2hPlayed": 0,
+   "pick": "A",
+   "margin": 14.7,
+   "xg": [
+    1.15,
+    2.2
+   ],
+   "goals": 3.35,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "A",
+    "margin": 5.5,
+    "pts": [
+     4,
+     9.5
+    ],
+    "br": [
+     {
+      "form": 1,
+      "venueForm": 2,
+      "position": 0,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 3,
+      "venueForm": 3,
+      "position": 13,
+      "h2h": 0
+     }
+    ]
+   },
+   "madeAt": "2026-12-25T07:26:54.697Z"
+  },
+  {
+   "id": "s-9k1y6r8kezq03abf35rbx2uxg",
+   "lg": "national-league",
+   "ko": "2026-12-28T15:00:00Z",
+   "day": "2026-12-28",
+   "home": {
+    "id": "sutton-united",
+    "name": "Sutton United",
+    "pts": 8.5,
+    "br": {
+     "form": 4,
+     "venueForm": 4.5,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "LLWWLWDLDL",
+    "venue": "WLLWDLWLWL",
+    "pos": 14,
+    "gf": 1,
+    "ga": 1.4
+   },
+   "away": {
+    "id": "southend-united",
+    "name": "Southend United",
+    "pts": 17.8,
+    "br": {
+     "form": 5.5,
+     "venueForm": 6,
+     "position": 4.3,
+     "h2h": 2
+    },
+    "form": "DDLWLWWDWL",
+    "venue": "DDWDWDLWWL",
+    "pos": 2,
+    "gf": 2,
+    "ga": 1.8
+   },
+   "h2hPlayed": 3,
+   "pick": "A",
+   "margin": 9.3,
+   "xg": [
+    1.4,
+    1.7
+   ],
+   "goals": 3.1,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "A",
+    "margin": 2.25,
+    "pts": [
+     4,
+     6.25
+    ],
+    "br": [
+     {
+      "form": 1,
+      "venueForm": 2,
+      "position": 0,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 3,
+      "venueForm": 2,
+      "position": 6.5,
+      "h2h": 2
+     }
+    ]
+   },
+   "madeAt": "2026-12-25T07:26:54.697Z"
+  },
+  {
+   "id": "s-9kdpj8dic5ts8n7li4gm0x9g4",
+   "lg": "national-league",
+   "ko": "2026-12-28T15:00:00Z",
+   "day": "2026-12-28",
+   "home": {
+    "id": "tamworth",
+    "name": "Tamworth",
+    "pts": 8.5,
+    "br": {
+     "form": 3,
+     "venueForm": 5.5,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "LWLLLWLDLD",
+    "venue": "WDWWLWLLDD",
+    "pos": 21,
+    "gf": 1.2,
+    "ga": 1.8
+   },
+   "away": {
+    "id": "kidderminster-harriers",
+    "name": "Kidderminster Harriers",
+    "pts": 11.8,
+    "br": {
+     "form": 4,
+     "venueForm": 5.5,
+     "position": 2.3,
+     "h2h": 0
+    },
+    "form": "DLDLDDLWLW",
+    "venue": "WWDLDDLLWW",
+    "pos": 13,
+    "gf": 1.1,
+    "ga": 1.4
+   },
+   "h2hPlayed": 0,
+   "pick": "A",
+   "margin": 3.3,
+   "xg": [
+    1.3,
+    1.45
+   ],
+   "goals": 2.75,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 0.25,
+    "pts": [
+     4,
+     3.75
+    ],
+    "br": [
+     {
+      "form": 1,
+      "venueForm": 1,
+      "position": 0,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 2,
+      "venueForm": 2,
+      "position": 3.5,
+      "h2h": 0
+     }
+    ]
+   },
+   "madeAt": "2026-12-25T07:26:54.697Z"
+  },
+  {
+   "id": "s-9l1138g45t7119lrd8lu129lg",
+   "lg": "national-league",
+   "ko": "2026-12-28T15:00:00Z",
+   "day": "2026-12-28",
+   "home": {
+    "id": "woking",
+    "name": "Woking",
+    "pts": 11,
+    "br": {
+     "form": 5,
+     "venueForm": 5,
+     "position": 0,
+     "h2h": 1
+    },
+    "form": "LWLWLWLLWW",
+    "venue": "WDWDLLLWLW",
+    "pos": 11,
+    "gf": 1.7,
+    "ga": 2
+   },
+   "away": {
+    "id": "yeovil-town",
+    "name": "Yeovil Town",
+    "pts": 18,
+    "br": {
+     "form": 6,
+     "venueForm": 7,
+     "position": 3,
+     "h2h": 2
+    },
+    "form": "WLWLDWWLDW",
+    "venue": "DWLDWWWLWW",
+    "pos": 5,
+    "gf": 2.1,
+    "ga": 1.5
+   },
+   "h2hPlayed": 4,
+   "pick": "A",
+   "margin": 7,
+   "xg": [
+    1.6,
+    2.05
+   ],
+   "goals": 3.65,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 0.75,
+    "pts": [
+     6,
+     5.25
+    ],
+    "br": [
+     {
+      "form": 3,
+      "venueForm": 2,
+      "position": 0,
+      "h2h": 1,
+      "home": 3
+     },
+     {
+      "form": 3,
+      "venueForm": 4,
+      "position": 4.5,
+      "h2h": 2
+     }
+    ]
+   },
+   "madeAt": "2026-12-25T07:26:54.697Z"
+  },
+  {
+   "id": "s-9lcs6dydl0qubqoqtj0kt2rro",
+   "lg": "national-league",
+   "ko": "2026-12-28T15:00:00Z",
+   "day": "2026-12-28",
+   "home": {
+    "id": "worthing",
+    "name": "Worthing",
+    "pts": 15.5,
+    "br": {
+     "form": 5.5,
+     "venueForm": 7,
+     "position": 3,
+     "h2h": 0
+    },
+    "form": "WDLDWLDWLW",
+    "venue": "LDWWWDLWWW",
+    "pos": 6,
+    "gf": 1.8,
+    "ga": 1.9
+   },
+   "away": {
+    "id": "aldershot-town",
+    "name": "Aldershot Town",
+    "pts": 6.5,
+    "br": {
+     "form": 4,
+     "venueForm": 2.5,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "LLWLWLWLWL",
+    "venue": "DWLLLLLLWL",
+    "pos": 12,
+    "gf": 1.1,
+    "ga": 1.7
+   },
+   "h2hPlayed": 0,
+   "pick": "H",
+   "margin": 9,
+   "xg": [
+    1.75,
+    1.5
+   ],
+   "goals": 3.25,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 5.25,
+    "pts": [
+     7.25,
+     2
+    ],
+    "br": [
+     {
+      "form": 2,
+      "venueForm": 3,
+      "position": 4.5,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 2,
+      "venueForm": 1,
+      "position": 0,
+      "h2h": 0
+     }
+    ]
+   },
+   "madeAt": "2026-12-25T07:26:54.697Z"
+  },
+  {
+   "id": "s-1vjqx1q9nogqtdnjesjptzl04",
+   "lg": "national-league-ns",
+   "ko": "2026-12-28T15:00:00Z",
+   "day": "2026-12-28",
+   "home": {
+    "id": "afc-telford-united",
+    "name": "AFC Telford United",
+    "pts": 14.5,
+    "br": {
+     "form": 8,
+     "venueForm": 5.5,
+     "position": 0,
+     "h2h": 1
+    },
+    "form": "DWWWWWDWWL",
+    "venue": "DLWLWDWWDL",
+    "pos": 8,
+    "gf": 2,
+    "ga": 1.3
+   },
+   "away": {
+    "id": "macclesfield-town",
+    "name": "Macclesfield",
+    "pts": 11.5,
+    "br": {
+     "form": 5,
+     "venueForm": 5.5,
+     "position": 1,
+     "h2h": 0
+    },
+    "form": "LWWLWDLWDL",
+    "venue": "WDWLDWWLDL",
+    "pos": 6,
+    "gf": 1.3,
+    "ga": 1.5
+   },
+   "h2hPlayed": 2,
+   "pick": "H",
+   "margin": 3,
+   "xg": [
+    1.75,
+    1.3
+   ],
+   "goals": 3.05,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 4.25,
+    "pts": [
+     6,
+     1.75
+    ],
+    "br": [
+     {
+      "form": 3,
+      "venueForm": 2,
+      "position": 0,
+      "h2h": 1,
+      "home": 3
+     },
+     {
+      "form": 1,
+      "venueForm": 2,
+      "position": 1.5,
+      "h2h": 0
+     }
+    ]
+   },
+   "madeAt": "2026-12-25T07:26:54.697Z"
+  },
+  {
+   "id": "s-1vv13mgxjdnaa20nqxn6ra784",
+   "lg": "national-league-ns",
+   "ko": "2026-12-28T15:00:00Z",
+   "day": "2026-12-28",
+   "home": {
+    "id": "ak5dt76kb6ops1gue1xtxqspg",
+    "name": "Bedford Town",
+    "pts": 9.5,
+    "br": {
+     "form": 2.5,
+     "venueForm": 5,
+     "position": 0,
+     "h2h": 2
+    },
+    "form": "WLLLLDLDLD",
+    "venue": "WWWDWLLLDL",
+    "pos": 16,
+    "gf": 1.3,
+    "ga": 2.1
+   },
+   "away": {
+    "id": "kings-lynn-town",
+    "name": "King's Lynn Town",
+    "pts": 11.8,
+    "br": {
+     "form": 4.5,
+     "venueForm": 5,
+     "position": 2.3,
+     "h2h": 0
+    },
+    "form": "DLWWLWDLDL",
+    "venue": "WLWWDLWLLD",
+    "pos": 11,
+    "gf": 1,
+    "ga": 1.4
+   },
+   "h2hPlayed": 2,
+   "pick": "A",
+   "margin": 2.3,
+   "xg": [
+    1.35,
+    1.55
+   ],
+   "goals": 2.9,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 0.25,
+    "pts": [
+     3,
+     2.75
+    ],
+    "br": [
+     {
+      "form": 0,
+      "venueForm": 0,
+      "position": 0,
+      "h2h": 2,
+      "home": 3
+     },
+     {
+      "form": 1,
+      "venueForm": 1,
+      "position": 3.5,
+      "h2h": 0
+     }
+    ]
+   },
+   "madeAt": "2026-12-25T07:26:54.697Z"
+  },
+  {
+   "id": "s-1w67hbvec784lsf906ztyifpw",
+   "lg": "national-league-ns",
+   "ko": "2026-12-28T15:00:00Z",
+   "day": "2026-12-28",
+   "home": {
+    "id": "buxton",
+    "name": "Buxton",
+    "pts": 18.3,
+    "br": {
+     "form": 5.5,
+     "venueForm": 6.5,
+     "position": 4.3,
+     "h2h": 2
+    },
+    "form": "WWWDLLLLWW",
+    "venue": "LWWWDWWLLW",
+    "pos": 10,
+    "gf": 1.8,
+    "ga": 1.6
+   },
+   "away": {
+    "id": "7kti8xufzgpomf98040szjwig",
+    "name": "Radcliffe",
+    "pts": 6.5,
+    "br": {
+     "form": 3,
+     "venueForm": 2.5,
+     "position": 0,
+     "h2h": 1
+    },
+    "form": "WLDLLLLLDW",
+    "venue": "LLLLWWLLLD",
+    "pos": 22,
+    "gf": 1.1,
+    "ga": 2.1
+   },
+   "h2hPlayed": 3,
+   "pick": "H",
+   "margin": 11.8,
+   "xg": [
+    1.95,
+    1.35
+   ],
+   "goals": 3.3,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 7.25,
+    "pts": [
+     8.25,
+     1
+    ],
+    "br": [
+     {
+      "form": 2,
+      "venueForm": 3,
+      "position": 6.5,
+      "h2h": 2,
+      "home": 3
+     },
+     {
+      "form": 1,
+      "venueForm": 1,
+      "position": 0,
+      "h2h": 1
+     }
+    ]
+   },
+   "madeAt": "2026-12-25T07:26:54.697Z"
+  },
+  {
+   "id": "s-1wicgjzr0blwtpw88q7hkbr4k",
+   "lg": "national-league-ns",
+   "ko": "2026-12-28T15:00:00Z",
+   "day": "2026-12-28",
+   "home": {
+    "id": "egbbr8zcuo2pmfdbibuqfluhg",
+    "name": "Hednesford Town",
+    "pts": 18,
+    "br": {
+     "form": 7.5,
+     "venueForm": 7.5,
+     "position": 3,
+     "h2h": 0
+    },
+    "form": "WLWWWWDLWW",
+    "venue": "DWLWWWWWLW",
+    "pos": 4,
+    "gf": 1.7,
+    "ga": 0.6
+   },
+   "away": {
+    "id": "chorley",
+    "name": "Chorley",
+    "pts": 10,
+    "br": {
+     "form": 5,
+     "venueForm": 5,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "WLLWLDWWDL",
+    "venue": "WDLLWLWLWD",
+    "pos": 13,
+    "gf": 1.7,
+    "ga": 1.4
+   },
+   "h2hPlayed": 0,
+   "pick": "H",
+   "margin": 8,
+   "xg": [
+    1.55,
+    1.15
+   ],
+   "goals": 2.7,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 6.25,
+    "pts": [
+     8.25,
+     2
+    ],
+    "br": [
+     {
+      "form": 3,
+      "venueForm": 4,
+      "position": 4.5,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 2,
+      "venueForm": 2,
+      "position": 0,
+      "h2h": 0
+     }
+    ]
+   },
+   "madeAt": "2026-12-25T07:26:54.697Z"
+  },
+  {
+   "id": "s-1wtlctgr98rrdwra135o39250",
+   "lg": "national-league-ns",
+   "ko": "2026-12-28T15:00:00Z",
+   "day": "2026-12-28",
+   "home": {
+    "id": "eyb1box7vynoi1c4px82tuwda",
+    "name": "Merthyr Town",
+    "pts": 8.5,
+    "br": {
+     "form": 3.5,
+     "venueForm": 5,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "LLDWLWLDLD",
+    "venue": "DDWLDLWWLD",
+    "pos": 17,
+    "gf": 1.4,
+    "ga": 2.2
+   },
+   "away": {
+    "id": "brackley-town",
+    "name": "Brackley Town",
+    "pts": 12,
+    "br": {
+     "form": 5.5,
+     "venueForm": 4.5,
+     "position": 2,
+     "h2h": 0
+    },
+    "form": "LDWLDWWDLW",
+    "venue": "LDLLLDWDWW",
+    "pos": 15,
+    "gf": 1.5,
+    "ga": 1.5
+   },
+   "h2hPlayed": 0,
+   "pick": "A",
+   "margin": 3.5,
+   "xg": [
+    1.45,
+    1.85
+   ],
+   "goals": 3.3,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "A",
+    "margin": 0.5,
+    "pts": [
+     4,
+     4.5
+    ],
+    "br": [
+     {
+      "form": 1,
+      "venueForm": 2,
+      "position": 0,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 3,
+      "venueForm": 3,
+      "position": 3,
+      "h2h": 0
+     }
+    ]
+   },
+   "madeAt": "2026-12-25T07:26:54.697Z"
+  },
+  {
+   "id": "s-1x4qwptza7qyqw945fgyq2nmc",
+   "lg": "national-league-ns",
+   "ko": "2026-12-28T15:00:00Z",
+   "day": "2026-12-28",
+   "home": {
+    "id": "morecambe",
+    "name": "Morecambe",
+    "pts": 15.8,
+    "br": {
+     "form": 6.5,
+     "venueForm": 8,
+     "position": 1.3,
+     "h2h": 0
+    },
+    "form": "WWLDWLDDWW",
+    "venue": "LWWWWWDWDW",
+    "pos": 7,
+    "gf": 2.1,
+    "ga": 1.9
+   },
+   "away": {
+    "id": "94hvwr1tqq3o6yp6ex4dhnsb0",
+    "name": "Marine",
+    "pts": 9.5,
+    "br": {
+     "form": 5.5,
+     "venueForm": 4,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "LLWDWDWDLW",
+    "venue": "WLLWLLWDDL",
+    "pos": 12,
+    "gf": 2,
+    "ga": 1.5
+   },
+   "h2hPlayed": 0,
+   "pick": "H",
+   "margin": 6.3,
+   "xg": [
+    1.8,
+    1.95
+   ],
+   "goals": 3.75,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 4,
+    "pts": [
+     6,
+     2
+    ],
+    "br": [
+     {
+      "form": 2,
+      "venueForm": 3,
+      "position": 2,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 2,
+      "venueForm": 1,
+      "position": 0,
+      "h2h": 0
+     }
+    ]
+   },
+   "madeAt": "2026-12-25T07:26:54.697Z"
+  },
+  {
+   "id": "s-1xg1meh58t2qa6dn22843aadw",
+   "lg": "national-league-ns",
+   "ko": "2026-12-28T15:00:00Z",
+   "day": "2026-12-28",
+   "home": {
+    "id": "oxford-city",
+    "name": "Oxford City",
+    "pts": 13,
+    "br": {
+     "form": 5,
+     "venueForm": 5,
+     "position": 0,
+     "h2h": 3
+    },
+    "form": "WLDLWLLDWW",
+    "venue": "DLWDWLLWLW",
+    "pos": 5,
+    "gf": 1.2,
+    "ga": 1.2
+   },
+   "away": {
+    "id": "hereford-united",
+    "name": "Hereford",
+    "pts": 14.8,
+    "br": {
+     "form": 5.5,
+     "venueForm": 7,
+     "position": 1.3,
+     "h2h": 1
+    },
+    "form": "LWDWLWWLWL",
+    "venue": "WWWDWWDLWL",
+    "pos": 3,
+    "gf": 1.6,
+    "ga": 1.3
+   },
+   "h2hPlayed": 4,
+   "pick": "A",
+   "margin": 1.8,
+   "xg": [
+    1.25,
+    1.4
+   ],
+   "goals": 2.65,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 1,
+    "pts": [
+     5,
+     4
+    ],
+    "br": [
+     {
+      "form": 2,
+      "venueForm": 2,
+      "position": 0,
+      "h2h": 3,
+      "home": 3
+     },
+     {
+      "form": 3,
+      "venueForm": 2,
+      "position": 2,
+      "h2h": 1
+     }
+    ]
+   },
+   "madeAt": "2026-12-25T07:26:54.697Z"
+  },
+  {
+   "id": "s-1xrcfphl0ouky0lgzypo3u4no",
+   "lg": "national-league-ns",
+   "ko": "2026-12-28T15:00:00Z",
+   "day": "2026-12-28",
+   "home": {
+    "id": "5f1ehzv2z1o1q6ds7td0svjkt",
+    "name": "Scarborough Athletic",
+    "pts": 7,
+    "br": {
+     "form": 3,
+     "venueForm": 4,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "LLDLLWLDWL",
+    "venue": "WWLDLDLWLL",
+    "pos": 19,
+    "gf": 1,
+    "ga": 1.8
+   },
+   "away": {
+    "id": "cht6tk02wdayxe1byqherg83x",
+    "name": "Worksop Town",
+    "pts": 14.8,
+    "br": {
+     "form": 6,
+     "venueForm": 4.5,
+     "position": 3.3,
+     "h2h": 1
+    },
+    "form": "DWLWLWWLDW",
+    "venue": "LLWLDDLWDW",
+    "pos": 9,
+    "gf": 2.2,
+    "ga": 1
+   },
+   "h2hPlayed": 2,
+   "pick": "A",
+   "margin": 7.8,
+   "xg": [
+    1,
+    2
+   ],
+   "goals": 3,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "A",
+    "margin": 0.5,
+    "pts": [
+     5,
+     5.5
+    ],
+    "br": [
+     {
+      "form": 2,
+      "venueForm": 1,
+      "position": 0,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 3,
+      "venueForm": 2,
+      "position": 5,
+      "h2h": 1
+     }
+    ]
+   },
+   "madeAt": "2026-12-25T07:26:54.697Z"
+  },
+  {
+   "id": "s-1ydwxbmxdvaegu4rq3vg9iiac",
+   "lg": "national-league-ns",
+   "ko": "2026-12-28T15:00:00Z",
+   "day": "2026-12-28",
+   "home": {
+    "id": "southport",
+    "name": "Southport",
+    "pts": 8.5,
+    "br": {
+     "form": 2.5,
+     "venueForm": 5,
+     "position": 0,
+     "h2h": 1
+    },
+    "form": "LLDLLDLWDL",
+    "venue": "WDWLWDLLDD",
+    "pos": 23,
+    "gf": 0.6,
+    "ga": 1.5
+   },
+   "away": {
+    "id": "chester",
+    "name": "Chester",
+    "pts": 25.3,
+    "br": {
+     "form": 8,
+     "venueForm": 7,
+     "position": 9.3,
+     "h2h": 1
+    },
+    "form": "WLWWWWWDDW",
+    "venue": "WDDLLWWWWW",
+    "pos": 2,
+    "gf": 2.4,
+    "ga": 0.8
+   },
+   "h2hPlayed": 4,
+   "pick": "A",
+   "margin": 16.8,
+   "xg": [
+    0.7,
+    1.95
+   ],
+   "goals": 2.65,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "A",
+    "margin": 6,
+    "pts": [
+     4,
+     10
+    ],
+    "br": [
+     {
+      "form": 1,
+      "venueForm": 0,
+      "position": 0,
+      "h2h": 1,
+      "home": 3
+     },
+     {
+      "form": 3,
+      "venueForm": 5,
+      "position": 14,
+      "h2h": 1
+     }
+    ]
+   },
+   "madeAt": "2026-12-25T07:26:54.697Z"
+  },
+  {
+   "id": "s-1yp7mkpcwalf8etisrvp8qqs4",
+   "lg": "national-league-ns",
+   "ko": "2026-12-28T15:00:00Z",
+   "day": "2026-12-28",
+   "home": {
+    "id": "epp5e0tdrfg221sjkvhtza1y7",
+    "name": "Spalding United",
+    "pts": 15.3,
+    "br": {
+     "form": 5,
+     "venueForm": 8,
+     "position": 2.3,
+     "h2h": 0
+    },
+    "form": "DWLDWLDWDL",
+    "venue": "DWWWDWDWWD",
+    "pos": 14,
+    "gf": 1.6,
+    "ga": 1.6
+   },
+   "away": {
+    "id": "1e0ypoakip3j8mypq2ltkk3w",
+    "name": "Harborough Town",
+    "pts": 4.5,
+    "br": {
+     "form": 3,
+     "venueForm": 1.5,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "LDDLLWDDLL",
+    "venue": "DLLLLDDLLL",
+    "pos": 20,
+    "gf": 1.2,
+    "ga": 1.9
+   },
+   "h2hPlayed": 0,
+   "pick": "H",
+   "margin": 10.8,
+   "xg": [
+    1.75,
+    1.4
+   ],
+   "goals": 3.15,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 4.75,
+    "pts": [
+     5.75,
+     1
+    ],
+    "br": [
+     {
+      "form": 1,
+      "venueForm": 3,
+      "position": 3.5,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 1,
+      "venueForm": 0,
+      "position": 0,
+      "h2h": 0
+     }
+    ]
+   },
+   "madeAt": "2026-12-25T07:26:54.697Z"
+  },
+  {
+   "id": "s-1z0h80cu1esm5q48yz0hxekus",
+   "lg": "national-league-ns",
+   "ko": "2026-12-28T15:00:00Z",
+   "day": "2026-12-28",
+   "home": {
+    "id": "spennymoor-town",
+    "name": "Spennymoor Town",
+    "pts": 5.5,
+    "br": {
+     "form": 3,
+     "venueForm": 2.5,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "LWLLDLWLLD",
+    "venue": "LDLDLWLDLL",
+    "pos": 24,
+    "gf": 0.9,
+    "ga": 2.2
+   },
+   "away": {
+    "id": "azomsqg7on2zlrav2rju7h1xr",
+    "name": "Hebburn Town",
+    "pts": 9.5,
+    "br": {
+     "form": 3,
+     "venueForm": 3.5,
+     "position": 3,
+     "h2h": 0
+    },
+    "form": "LDDLDDDDLL",
+    "venue": "DWLLDDLDDL",
+    "pos": 18,
+    "gf": 0.9,
+    "ga": 1.7
+   },
+   "h2hPlayed": 0,
+   "pick": "A",
+   "margin": 4,
+   "xg": [
+    1.3,
+    1.55
+   ],
+   "goals": 2.85,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 1.75,
+    "pts": [
+     4,
+     2.25
+    ],
+    "br": [
+     {
+      "form": 1,
+      "venueForm": 1,
+      "position": 0,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 0,
+      "venueForm": 0,
+      "position": 4.5,
+      "h2h": 0
+     }
+    ]
+   },
+   "madeAt": "2026-12-25T07:26:54.697Z"
+  },
+  {
+   "id": "s-4jc9pwg2d7snjpvinu2n55zx0",
+   "lg": "portuguese-primeira-liga",
+   "ko": "2026-12-28T18:00:00Z",
+   "day": "2026-12-28",
+   "home": {
+    "id": "7kfx3xpj2c2wxinsyi16i9gaz",
+    "name": "Marítimo",
+    "pts": 2.5,
+    "br": {
+     "form": 1,
+     "venueForm": 1.5,
+     "position": 0,
+     "h2h": 0
+    },
+    "form": "LLDLLLLLLD",
+    "venue": "WDLLLLL",
+    "pos": 17,
+    "gf": 0.8,
+    "ga": 2.4
+   },
+   "away": {
+    "id": "sporting-braga",
+    "name": "Sporting Braga",
+    "pts": 14,
+    "br": {
+     "form": 5,
+     "venueForm": 4,
+     "position": 5,
+     "h2h": 0
+    },
+    "form": "DLLLWWDWLW",
+    "venue": "LDDWLDLWDL",
+    "pos": 5,
+    "gf": 1.5,
+    "ga": 1.4
+   },
+   "h2hPlayed": 0,
+   "pick": "A",
+   "margin": 11.5,
+   "xg": [
+    1.1,
+    1.95
+   ],
+   "goals": 3.05,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "A",
+    "margin": 3.75,
+    "pts": [
+     3,
+     6.75
+    ],
+    "br": [
+     {
+      "form": 0,
+      "venueForm": 0,
+      "position": 0,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 3,
+      "venueForm": 1,
+      "position": 7.5,
+      "h2h": 0
+     }
+    ]
+   },
+   "madeAt": "2026-12-25T07:26:54.697Z"
+  },
+  {
+   "id": "s-4j0zdfeif4lua1yp1q9sbkv84",
+   "lg": "portuguese-primeira-liga",
+   "ko": "2026-12-28T18:45:00Z",
+   "day": "2026-12-28",
+   "home": {
+    "id": "bwt8yfk8rkcwiwyr0mopd7wqd",
+    "name": "Gil Vicente",
+    "pts": 11.3,
+    "br": {
+     "form": 6,
+     "venueForm": 5,
+     "position": 0.3,
+     "h2h": 0
+    },
+    "form": "DWWLDWWLLW",
+    "venue": "WLWWLDLDWL",
+    "pos": 6,
+    "gf": 1.1,
+    "ga": 1
+   },
+   "away": {
+    "id": "dich5v7sw466smbqap0d9rbyj",
+    "name": "Arouca",
+    "pts": 10.5,
+    "br": {
+     "form": 5,
+     "venueForm": 4.5,
+     "position": 0,
+     "h2h": 1
+    },
+    "form": "LDWWWLDLDD",
+    "venue": "LWWLDDWLLD",
+    "pos": 7,
+    "gf": 1,
+    "ga": 1
+   },
+   "h2hPlayed": 4,
+   "pick": "D",
+   "margin": 0.8,
+   "xg": [
+    1.05,
+    1
+   ],
+   "goals": 2.05,
+   "over": false,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 6.25,
+    "pts": [
+     6.25,
+     0
+    ],
+    "br": [
+     {
+      "form": 3,
+      "venueForm": 1,
+      "position": 0.5,
+      "h2h": 0,
+      "home": 3
+     },
+     {
+      "form": 0,
+      "venueForm": 1,
+      "position": 0,
+      "h2h": 1
+     }
+    ]
+   },
+   "madeAt": "2026-12-25T07:26:54.697Z"
+  },
+  {
+   "id": "s-4jyx0josuxcyjchkbrqo4yfbo",
+   "lg": "portuguese-primeira-liga",
+   "ko": "2026-12-28T20:45:00Z",
+   "day": "2026-12-28",
+   "home": {
+    "id": "fc-porto",
+    "name": "Porto",
+    "pts": 31.2,
+    "br": {
+     "form": 9.5,
+     "venueForm": 10,
+     "position": 8.7,
+     "h2h": 3
+    },
+    "form": "WWWWWWWDWW",
+    "venue": "WWWWWWWWWW",
+    "pos": 1,
+    "gf": 2.7,
+    "ga": 1.1
+   },
+   "away": {
+    "id": "99xu9ofwhlbp0lg1j4eiplgrg",
+    "name": "Nacional",
+    "pts": 9,
+    "br": {
+     "form": 4.5,
+     "venueForm": 3.5,
+     "position": 0,
+     "h2h": 1
+    },
+    "form": "LLLWLWWLWD",
+    "venue": "LWLDLLLLWW",
+    "pos": 11,
+    "gf": 0.9,
+    "ga": 1.7
+   },
+   "h2hPlayed": 4,
+   "pick": "H",
+   "margin": 22.2,
+   "xg": [
+    2.2,
+    1
+   ],
+   "goals": 3.2,
+   "over": true,
+   "thin": false,
+   "tuned": {
+    "pick": "H",
+    "margin": 10.5,
+    "pts": [
+     13.5,
+     3
+    ],
+    "br": [
+     {
+      "form": 4,
+      "venueForm": 5,
+      "position": 13,
+      "h2h": 3,
+      "home": 3
+     },
+     {
+      "form": 3,
+      "venueForm": 2,
+      "position": 0,
+      "h2h": 1
+     }
+    ]
+   },
+   "banker": {
+    "side": "H",
+    "gap": 10.5
+   },
+   "madeAt": "2026-12-25T07:26:54.697Z"
   }
  ],
  "review": {
-  "from": "2026-12-17",
-  "to": "2026-12-23",
+  "from": "2026-12-18",
+  "to": "2026-12-24",
   "summary": {
-   "n": 136,
+   "n": 135,
    "correct": 68,
-   "ouN": 136,
+   "ouN": 135,
    "ouCorrect": 79,
-   "pct": 50,
-   "ouPct": 58.1
+   "pct": 50.4,
+   "ouPct": 58.5
   },
   "tuned": {
-   "n": 136,
+   "n": 135,
    "correct": 70,
-   "ouN": 136,
+   "ouN": 135,
    "ouCorrect": 79,
-   "pct": 51.5,
-   "ouPct": 58.1
+   "pct": 51.9,
+   "ouPct": 58.5
   },
   "bankers": {
    "n": 13,
@@ -6390,14 +8062,6 @@
    "ouPct": 69.2
   },
   "byLeague": {
-   "league-two": {
-    "n": 12,
-    "correct": 4,
-    "ouN": 12,
-    "ouCorrect": 6,
-    "pct": 33.3,
-    "ouPct": 50
-   },
    "italian-serie-a": {
     "n": 10,
     "correct": 5,
@@ -6445,6 +8109,14 @@
     "ouCorrect": 5,
     "pct": 41.7,
     "ouPct": 41.7
+   },
+   "league-two": {
+    "n": 11,
+    "correct": 4,
+    "ouN": 11,
+    "ouCorrect": 6,
+    "pct": 36.4,
+    "ouPct": 54.5
    },
    "premier-league": {
     "n": 10,
@@ -6504,28 +8176,6 @@
    }
   },
   "matches": [
-   {
-    "id": "s-2l7zh2rbmsq4tcl116473rlsk",
-    "lg": "league-two",
-    "day": "2026-12-17",
-    "home": "Crewe Alexandra",
-    "away": "Salford City",
-    "pick": "A",
-    "margin": 2.5,
-    "result": [
-     1,
-     1
-    ],
-    "outcome": "D",
-    "correct": false,
-    "over": true,
-    "ouCorrect": false,
-    "tuned": {
-     "pick": "H",
-     "margin": 0.75,
-     "correct": false
-    }
-   },
    {
     "id": "s-84uuc3jiytnj1ma1i4vibvg2c",
     "lg": "italian-serie-a",
